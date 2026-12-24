@@ -189,6 +189,8 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
  .panes b{font-size:.95rem}
  .zoom-label{margin-top:11px}
 }
+.episodes p strong{display:block;color:#605c54;font-size:.87rem;font-weight:650;line-height:1.5;margin-bottom:3px}
+.episodes p+p{margin-top:14px}
 </style>
 </head>
 <body id="top">
@@ -236,18 +238,18 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <section class="examples light" id="topics"><div class="wrap pair">
 <div><p class="tag">진료과별 숏폼 예시</p>
 <h2>우리 병원 이야기는<br>어떻게 영상이 될까요?</h2>
-<p>제목을 눌러 보세요. 원장님이 카메라 앞에서 하실 말씀을 짧게 써 봤습니다.</p>
-<p>실제 네 편의 주제와 구성은 원장님이 어떤 분들에게 무슨 이야기를 전하고 싶으신지 듣고 나서 정합니다.</p>
+<p>환자분의 질문을 자막으로 띄우고 원장님이 답하는 형식으로 대화를 써 봤습니다. 질문을 누르면 이어지는 대사가 보입니다.</p>
+<p>네 편을 어떤 주제로, 어떻게 풀어갈지는 원장님과 상의해 정합니다.</p>
 </div>
 <div class="episodes">
-<details open name="episode"><summary><span>01</span><b><small>정형외과</small>“지난주에 찍은 MRI, 여기서 또 찍어야 돼요?”</b></summary>
-<div><p>“일주일 전에 찍으셨는데 또 찍자고 하면 저라도 망설여지죠. 우선 가져오신 영상을 같이 볼게요. 지금 아픈 곳을 이 영상으로 확인할 수 있는지, 지난주에 찍고 나서 증상이 달라지진 않았는지부터요.”</p></div></details>
-<details name="episode"><summary><span>02</span><b><small>안과</small>라식 상담하다가 제가 퇴근 시간을 묻는 이유</b></summary>
-<div><p>“운전하시냐고 여쭤보면 두 분 다 ‘네’라고 하세요. 그런데 한 분은 주말 낮에만 잠깐 운전하시고, 다른 한 분은 매일 밤 열 시에 고속도로를 타고 퇴근하세요.”</p><a class="jump" href="#sample">안과 편 스토리보드 보기 ↓</a></div></details>
-<details name="episode"><summary><span>03</span><b><small>피부과</small>“다음 주가 제 결혼식인데, 이 점 하나만 빼면 안 돼요?”</b></summary>
-<div><p>“본식 사진에 점이 보일까 봐 오셨잖아요. 그런데 막상 예식 날 이 자리에 테이프를 붙이고 계셔야 한다면, 어느 쪽이 더 신경 쓰이실까요?”</p></div></details>
-<details name="episode"><summary><span>04</span><b><small>치과</small>충치는 여섯 개인데, 오늘은 두 개만 치료하는 이유</b></summary>
-<div><p>“왼쪽이 작년 사진이고 오른쪽이 오늘 찍은 거예요. 이 두 군데, 작년보다 커진 거 보이세요? 나머지 네 군데는 작년이랑 거의 똑같아요. 그래서 오늘은 이 두 개만 치료하자고 말씀드린 거예요.”</p></div></details>
+<details open name="episode"><summary><span>01</span><b><small>정형외과</small>“허리 MRI요, 다른 데서 찍은 거 가져가도 돼요?”</b></summary>
+<div><p><strong>환자</strong>“지난주에 찍었는데 병원 옮기면 또 찍어야 되나 해서요.”</p><p><strong>원장님</strong>“찍으신 거 먼저 볼게요. 지난주에 찍을 때랑 지금이랑, 아픈 데는 똑같으세요?”</p></div></details>
+<details name="episode"><summary><span>02</span><b><small>안과</small>“저 그날 검사만 하는데도 차 갖고 가면 안 돼요?”</b></summary>
+<div><p><strong>환자</strong>“라식 검사 예약했는데요. 문자에 운전하지 말라고 돼 있어서요.”</p><p><strong>원장님</strong>“네, 검사만 받으시는 날도요. 오실 때보다 집에 가실 때가 문제거든요.”</p><a class="jump" href="#sample">안과 편 스토리보드 보기 ↓</a></div></details>
+<details name="episode"><summary><span>03</span><b><small>피부과</small>“점 뺀 데 붙인 거, 화장할 때 잠깐 떼도 돼요?”</b></summary>
+<div><p><strong>환자</strong>“내일 친구 결혼식이라서요. 화장 지우고 새로 붙이면 안 되나 해서…”</p><p><strong>원장님</strong>“점 빼신 지 며칠 되셨어요? 지금도 테이프 안쪽에 진물이 좀 차요?”</p></div></details>
+<details name="episode"><summary><span>04</span><b><small>치과</small>“저번 치과에선 여섯 개랬는데, 세 개만 하면 돼요?”</b></summary>
+<div><p><strong>환자</strong>“그럼 나머지 세 개는 그냥 놔둬도 되는 거예요?”</p><p><strong>원장님</strong>“그 세 개가 어디인지 사진으로 같이 보실래요? 왜 지금은 지켜보자고 했는지 하나씩 짚어드릴게요.”</p></div></details>
 </div>
 </div></section>
 <section class="board" id="storyboard" aria-labelledby="board-title">
@@ -311,7 +313,7 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <path d="M33 106l10 6m32-6-10 6" stroke-width="2" stroke="#3e4f5b"/></g>
 </g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/></g><g fill="#fffdf5" font-size="7.5" text-anchor="middle" font-weight="800" letter-spacing="-.25">
  <rect x="9" y="116" width="83" height="21" rx="3" fill="#131412" fill-opacity=".92"/>
- <text x="50.5" y="124.5">라식 상담인데</text><text x="50.5" y="133.6">몇 시에 퇴근하세요?</text></g><g fill="#fffdf5" stroke="#fffdf5" stroke-width="1.1" stroke-linecap="round"><path stroke="none" d="M0 145h108v47H0z" fill="#181715" opacity=".48"/>
+ <text x="50.5" y="124.5">검사만 하는데도</text><text x="50.5" y="133.6">차 갖고 가면 안 돼요?</text></g><g fill="#fffdf5" stroke="#fffdf5" stroke-width="1.1" stroke-linecap="round"><path stroke="none" d="M0 145h108v47H0z" fill="#181715" opacity=".48"/>
 <circle cx="100" cy="103" r="4" fill="none"/><path d="M100 121l-4-4q-2.5-4 1-5 2-.4 3 1 1-1.4 3-1 3.5 1 1 5z" fill="none"/>
 <path d="M96 131q0-3.7 4-3.7t4 3.7q0 4-4 4l-3 1 .5-2q-1.5-.6-1.5-3zm.5 11h7v8l-3.5-2-3.5 2z" fill="none"/>
 <circle cx="12" cy="158" r="4" fill="none"/><path d="M20 158h27M8 169h61M8 175h42" stroke-width="2.1" opacity=".8"/></g></svg></div>
@@ -321,7 +323,7 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <p id="zoom-help">왼쪽 점선 안이 오른쪽에 보입니다. 배율과 자막 위치는 이 영상의 편집 예시입니다.</p>
 </div></div>
 <div class="sheet" id="sample">
-<div class="strip"><span>안과 편 · 스토리보드 예시</span><h3>라식 상담하다가 제가 퇴근 시간을 묻는 이유</h3></div>
+<div class="strip"><span>안과 편 · 스토리보드 예시</span><h3>“저 그날 검사만 하는데도 차 갖고 가면 안 돼요?”</h3></div>
 <div class="one-take">
 <div class="angle"><svg class="frame" role="img" aria-label="머리 위와 양옆이 넉넉하고 허리까지 보이는 원본" viewBox="0 0 108 192" xmlns="http://www.w3.org/2000/svg"><rect width="108" height="192" fill="#ece4d6"/>
 <path d="M0 0h24v140H0z" fill="#fbf7eb"/><path d="M5 0v140m7-140v140m7-140v140" stroke="#eee8dc" stroke-width="2"/>
@@ -344,13 +346,13 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <path d="M33 106l10 6m32-6-10 6" stroke-width="2" stroke="#3e4f5b"/></g>
 </g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/><path fill="none" stroke="#21221e" stroke-width=".55" opacity=".24" d="M36 0v192M72 0v192M0 64h108M0 128h108"/></svg><div><h4>정면 고정</h4><p>처음부터 끝까지 이 구도 그대로 말씀해 주세요.</p></div></div>
 <div class="lines"><h4>원장님 말씀 예시</h4>
-<p>“라식 상담하러 오셨는데 제가 몇 시에 퇴근하시냐고 물어보면 다들 고개를 갸웃하세요.</p>
-<p>운전하시냐고 여쭤보면 두 분 다 ‘네’라고 하세요. 그런데 한 분은 주말 낮에만 잠깐 운전하시고, 다른 한 분은 매일 밤 열 시에 고속도로를 타고 퇴근하세요.</p>
-<p>두 번째 분한테는 밤에 마주 오는 차의 불빛이 지금도 번져 보이는지, 수술 후 야간 운전에서 가장 걱정되는 게 뭔지 여쭤봐요. 매일 그 길로 집에 가셔야 하니까요.”</p></div>
+<p>“네, 검사만 받으시는 날도요. 오실 때보다 집에 가실 때가 문제거든요.</p>
+<p>라식 검사할 때 동공을 키우는 안약을 넣는 경우가 있어요. 그러면 검사가 다 끝나도 한동안 눈이 부시고 앞이 뿌옇게 보일 수 있어요.</p>
+<p>그래서 검사 예약하실 때부터 차는 두고 오시라고 말씀드리는 거예요.”</p></div>
 <div class="edit-notes"><h4>라스트아더 편집 메모</h4>
-<p>첫 화면에 ‘라식 상담인데, 몇 시에 퇴근하세요?’를 띄웁니다. 두 분이 똑같이 ‘네’라고 답하는 대목에서 원장님 얼굴을 살짝 확대합니다.</p>
-<p>‘주말 낮’에는 한산한 도로를, ‘밤 10시’에는 맞은편 차의 불빛이 보이는 고속도로를 보여줍니다. 마지막 한마디에서 원장님 얼굴로 돌아옵니다.</p>
-<p>도로 영상은 저희가 준비합니다.</p></div>
+<p>차 키를 집어 드는 장면에 ‘검사만 하는데도 차 갖고 가면 안 돼요?’를 자막으로 넣습니다.</p>
+<p>원장님 얼굴로 전환하고 ‘집에 가실 때’라는 말에 맞춰 화면을 살짝 확대합니다.</p>
+<p>차 키 영상과 질문 자막은 저희가 준비합니다. 원장님은 답변만 찍어 주세요.</p></div>
 </div></div>
 <p class="board-note">대본을 외우거나 한 번에 다 말씀하실 필요는 없어요. 말이 꼬이면 녹화는 켜 둔 채 잠깐 쉬었다가 그 문장부터 다시 말씀해 주세요. 중간에 쉬거나 다시 말한 부분은 저희가 편집합니다.</p>
 <details class="tips"><summary>촬영 전 휴대폰 설정과 테스트 방법</summary>
