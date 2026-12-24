@@ -191,6 +191,14 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 }
 .episodes p strong{display:block;color:#605c54;font-size:.87rem;font-weight:650;line-height:1.5;margin-bottom:3px}
 .episodes p+p{margin-top:14px}
+
+.examples blockquote{margin:1.1em 0 1em;border-left:3px solid #e8673c;padding:1px 0 1px .85em;line-height:1.5;color:#8e3213;font-size:clamp(1.1rem,1.6vw,1.36rem);font-weight:730;letter-spacing:-.045em;text-wrap:pretty}
+.episodes .interview{font-weight:600;color:#211e18;line-height:1.55}
+.episodes .interview strong{color:#993615}
+.episodes .custom{font-size:.94rem;line-height:1.62;margin:18px 0 0}
+.episodes p strong{margin-bottom:5px}
+.process .pair>div p strong{display:block;color:#201e19;margin-bottom:5px}
+@media (max-width:800px){.examples .wrap{padding-block:44px}.examples h2+p,.examples p+p{margin-top:12px}.examples .wrap>div+div{margin-top:16px}}
 </style>
 </head>
 <body id="top">
@@ -237,19 +245,22 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 </div></section>
 <section class="examples light" id="topics"><div class="wrap pair">
 <div><p class="tag">진료과별 숏폼 예시</p>
-<h2>우리 병원 이야기는<br>어떻게 영상이 될까요?</h2>
-<p>환자분의 질문을 자막으로 띄우고 원장님이 답하는 형식으로 대화를 써 봤습니다. 질문을 누르면 이어지는 대사가 보입니다.</p>
-<p>네 편을 어떤 주제로, 어떻게 풀어갈지는 원장님과 상의해 정합니다.</p>
+<h2>“이 원장님한테 한번<br>진료받아 보고 싶다.”</h2>
+<p>영상을 다 본 환자분이 이런 생각을 하셨으면 합니다.</p>
+<p>‘백내장 초기 증상이 뭔가요?’라고 여쭤보면 백내장에 대해 알 수 있습니다. 저는 원장님께 한 가지 더 여쭤봅니다.</p>
+<blockquote>“어떤 분께는 수술을 권하시고, 어떤 분께는 좀 더 지켜보자고 하세요?”</blockquote>
+<p>그 이유를 듣다 보면 원장님이 진료할 때 뭘 가장 중요하게 여기시는지 알 수 있거든요.</p>
 </div>
 <div class="episodes">
-<details open name="episode"><summary><span>01</span><b><small>정형외과</small>“허리 MRI요, 다른 데서 찍은 거 가져가도 돼요?”</b></summary>
-<div><p><strong>환자</strong>“지난주에 찍었는데 병원 옮기면 또 찍어야 되나 해서요.”</p><p><strong>원장님</strong>“찍으신 거 먼저 볼게요. 지난주에 찍을 때랑 지금이랑, 아픈 데는 똑같으세요?”</p></div></details>
-<details name="episode"><summary><span>02</span><b><small>안과</small>“저 그날 검사만 하는데도 차 갖고 가면 안 돼요?”</b></summary>
-<div><p><strong>환자</strong>“라식 검사 예약했는데요. 문자에 운전하지 말라고 돼 있어서요.”</p><p><strong>원장님</strong>“네, 검사만 받으시는 날도요. 오실 때보다 집에 가실 때가 문제거든요.”</p><a class="jump" href="#sample">안과 편 스토리보드 보기 ↓</a></div></details>
-<details name="episode"><summary><span>03</span><b><small>피부과</small>“점 뺀 데 붙인 거, 화장할 때 잠깐 떼도 돼요?”</b></summary>
-<div><p><strong>환자</strong>“내일 친구 결혼식이라서요. 화장 지우고 새로 붙이면 안 되나 해서…”</p><p><strong>원장님</strong>“점 빼신 지 며칠 되셨어요? 지금도 테이프 안쪽에 진물이 좀 차요?”</p></div></details>
-<details name="episode"><summary><span>04</span><b><small>치과</small>“저번 치과에선 여섯 개랬는데, 세 개만 하면 돼요?”</b></summary>
-<div><p><strong>환자</strong>“그럼 나머지 세 개는 그냥 놔둬도 되는 거예요?”</p><p><strong>원장님</strong>“그 세 개가 어디인지 사진으로 같이 보실래요? 왜 지금은 지켜보자고 했는지 하나씩 짚어드릴게요.”</p></div></details>
+<details open name="episode"><summary><span>01</span><b><small>안과</small>“백내장 수술, 한 군데선 하라는데 다른 데선 아직이래요. 어떡하죠?”</b></summary>
+<div><p class="interview"><strong>제가 원장님께 드릴 질문</strong>시력이 비슷한 두 분 중 한 분께만 수술을 권하신다면, 어떤 차이 때문일까요?</p><p><strong>영상 속 원장님 말씀 예시</strong>“저는 ‘불편한 거 없으세요?’ 하고 여쭤본 다음에 하나 더 물어봐요. ‘눈 때문에 요즘 안 하게 된 일은 없으세요?’ ‘아, 밤엔 운전 안 하죠. 불빛이 번져서요.’ 이렇게 답하시면 얘기가 달라져요. 잘 보여서 불편이 없는 건지, 불편한 일을 아예 그만두신 건지 알아야 하거든요.”</p><a class="jump" href="#sample">안과 편 전체 스토리보드 보기 ↓</a></div></details>
+<details name="episode"><summary><span>02</span><b><small>정형외과</small>“허리디스크가 터졌다는데요. 이젠 별로 안 아파도 수술해야 돼요?”</b></summary>
+<div><p class="interview"><strong>제가 원장님께 드릴 질문</strong>통증이 줄었다는 환자분께도 수술을 서둘러야 할 때가 있나요?</p><p><strong>영상 속 원장님 말씀 예시</strong>“저는 ‘덜 아파요’ 다음에 ‘걷는 건 어떠세요?’ 하고 여쭤봐요. 통증도 줄고 다리 힘도 괜찮으면 수술 없이 경과를 볼 수 있어요. 그런데 자꾸 발끝이 걸리고 발목 힘이 점점 빠진다면, 바로 진찰해서 수술이 필요한지 서둘러 판단해야 합니다.”</p></div></details>
+<details name="episode"><summary><span>03</span><b><small>피부과</small>“흉터 때문에 왔는데, 오늘은 레이저 안 해요?”</b></summary>
+<div><p class="interview"><strong>제가 원장님께 드릴 질문</strong>거울을 볼 때마다 흉터가 제일 신경 쓰인다는 분께 치료 순서를 어떻게 설명하세요?</p><p><strong>영상 속 원장님 말씀 예시</strong>“저는 거울을 같이 보면서 여쭤봐요. ‘여기 오목하게 파인 자리, 지난달에도 있었어요?’ 지금도 큰 여드름이 올라올 때마다 새로 흉터가 생긴다면, 그걸 막는 게 먼저예요. 염증이 가라앉으면 남은 흉터를 보면서 어떤 치료가 맞을지 정하죠.”</p></div></details>
+<details name="episode"><summary><span>04</span><b><small>치과</small>“이 어금니 꼭 빼야 돼요? 신경치료해서 좀 더 쓰면 안 돼요?”</b></summary>
+<div><p class="interview"><strong>제가 원장님께 드릴 질문</strong>어떻게든 이를 살리고 싶다는 분께도 발치를 권하신다면, 그 이유를 어떻게 보여주세요?</p><p><strong>영상 속 원장님 말씀 예시</strong>“저는 사진을 놓고 충치를 다 걷어내면 어느 부분이 남을지 짚어드려요. 신경치료를 해도 그 위에 씌울 크라운을 받쳐 줄 치아가 필요하거든요. 그만큼 남길 수 있다면 살릴 방법부터 찾고, 뿌리 깊이 썩어서 그게 어렵다면 발치를 상의합니다.”</p></div></details>
+<p class="custom">위 대화는 기획 예시입니다. 실제 영상의 주제와 형식은 원장님과 상의해 정하고, 대본에는 원장님의 진료 기준과 말투를 담습니다.</p>
 </div>
 </div></section>
 <section class="board" id="storyboard" aria-labelledby="board-title">
@@ -313,7 +324,7 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <path d="M33 106l10 6m32-6-10 6" stroke-width="2" stroke="#3e4f5b"/></g>
 </g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/></g><g fill="#fffdf5" font-size="7.5" text-anchor="middle" font-weight="800" letter-spacing="-.25">
  <rect x="9" y="116" width="83" height="21" rx="3" fill="#131412" fill-opacity=".92"/>
- <text x="50.5" y="124.5">검사만 하는데도</text><text x="50.5" y="133.6">차 갖고 가면 안 돼요?</text></g><g fill="#fffdf5" stroke="#fffdf5" stroke-width="1.1" stroke-linecap="round"><path stroke="none" d="M0 145h108v47H0z" fill="#181715" opacity=".48"/>
+ <text x="50.5" y="124.5">눈 때문에 요즘</text><text x="50.5" y="133.6">안 하게 된 일은요?</text></g><g fill="#fffdf5" stroke="#fffdf5" stroke-width="1.1" stroke-linecap="round"><path stroke="none" d="M0 145h108v47H0z" fill="#181715" opacity=".48"/>
 <circle cx="100" cy="103" r="4" fill="none"/><path d="M100 121l-4-4q-2.5-4 1-5 2-.4 3 1 1-1.4 3-1 3.5 1 1 5z" fill="none"/>
 <path d="M96 131q0-3.7 4-3.7t4 3.7q0 4-4 4l-3 1 .5-2q-1.5-.6-1.5-3zm.5 11h7v8l-3.5-2-3.5 2z" fill="none"/>
 <circle cx="12" cy="158" r="4" fill="none"/><path d="M20 158h27M8 169h61M8 175h42" stroke-width="2.1" opacity=".8"/></g></svg></div>
@@ -323,7 +334,7 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <p id="zoom-help">왼쪽 점선 안이 오른쪽에 보입니다. 배율과 자막 위치는 이 영상의 편집 예시입니다.</p>
 </div></div>
 <div class="sheet" id="sample">
-<div class="strip"><span>안과 편 · 스토리보드 예시</span><h3>“저 그날 검사만 하는데도 차 갖고 가면 안 돼요?”</h3></div>
+<div class="strip"><span>안과 편 · 스토리보드 예시</span><h3>“백내장 수술, 한 군데선 하라는데 다른 데선 아직이래요. 어떡하죠?”</h3></div>
 <div class="one-take">
 <div class="angle"><svg class="frame" role="img" aria-label="머리 위와 양옆이 넉넉하고 허리까지 보이는 원본" viewBox="0 0 108 192" xmlns="http://www.w3.org/2000/svg"><rect width="108" height="192" fill="#ece4d6"/>
 <path d="M0 0h24v140H0z" fill="#fbf7eb"/><path d="M5 0v140m7-140v140m7-140v140" stroke="#eee8dc" stroke-width="2"/>
@@ -346,13 +357,14 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <path d="M33 106l10 6m32-6-10 6" stroke-width="2" stroke="#3e4f5b"/></g>
 </g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/><path fill="none" stroke="#21221e" stroke-width=".55" opacity=".24" d="M36 0v192M72 0v192M0 64h108M0 128h108"/></svg><div><h4>정면 고정</h4><p>처음부터 끝까지 이 구도 그대로 말씀해 주세요.</p></div></div>
 <div class="lines"><h4>원장님 말씀 예시</h4>
-<p>“네, 검사만 받으시는 날도요. 오실 때보다 집에 가실 때가 문제거든요.</p>
-<p>라식 검사할 때 동공을 키우는 안약을 넣는 경우가 있어요. 그러면 검사가 다 끝나도 한동안 눈이 부시고 앞이 뿌옇게 보일 수 있어요.</p>
-<p>그래서 검사 예약하실 때부터 차는 두고 오시라고 말씀드리는 거예요.”</p></div>
+<p>“백내장 수술 얘기가 나오면 저는 두 가지를 여쭤봐요. ‘요즘 뭐가 제일 불편하세요?’ 그리고 ‘눈 때문에 요즘 안 하게 된 일은 없으세요?’</p>
+<p>‘별로 불편한 게 없어요’ 하시던 분이 그제야 ‘아, 밤엔 운전 안 하죠. 불빛이 번져서요’ 하실 때가 있어요.</p>
+<p>안경을 바꾸고 다시 편하게 생활하신다면 좀 더 지켜보자고 말씀드려요. 반면 매일 퇴근길에 운전을 해야 하는 분이 백내장 때문에 차를 두고 다니신다면, 수술로 얼마나 나아질지, 어떤 위험이 있을지 함께 따져봅니다.</p>
+<p>그때 제가 제일 궁금한 건 이거예요. ‘눈이 좀 더 편해지면 뭘 다시 하고 싶으세요?’”</p></div>
 <div class="edit-notes"><h4>라스트아더 편집 메모</h4>
-<p>차 키를 집어 드는 장면에 ‘검사만 하는데도 차 갖고 가면 안 돼요?’를 자막으로 넣습니다.</p>
-<p>원장님 얼굴로 전환하고 ‘집에 가실 때’라는 말에 맞춰 화면을 살짝 확대합니다.</p>
-<p>차 키 영상과 질문 자막은 저희가 준비합니다. 원장님은 답변만 찍어 주세요.</p></div>
+<p>첫 화면에 ‘백내장 수술, 어디선 하라는데 어디선 아직이래요’를 띄웁니다.</p>
+<p>‘별로 없어요’와 ‘밤엔 운전 안 하죠’를 차례로 보여줍니다. 잠시 해 질 무렵 주차장에 세워 둔 차를 비춥니다.</p>
+<p>마지막 질문에서 원장님 얼굴을 살짝 당기고 한 박자 쉬어 갑니다. 보조 영상과 자막은 저희가 준비합니다.</p></div>
 </div></div>
 <p class="board-note">대본을 외우거나 한 번에 다 말씀하실 필요는 없어요. 말이 꼬이면 녹화는 켜 둔 채 잠깐 쉬었다가 그 문장부터 다시 말씀해 주세요. 중간에 쉬거나 다시 말한 부분은 저희가 편집합니다.</p>
 <details class="tips"><summary>촬영 전 휴대폰 설정과 테스트 방법</summary>
@@ -364,7 +376,7 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 </details>
 </div></section>
 <section class="light process" id="how"><div class="wrap pair">
-<div><p class="tag">참여 방법</p><h2>신청부터 완성까지<br>이렇게 진행합니다.</h2><p>촬영은 병원에서 직접 진행합니다. 원장님은 휴대폰으로 찍은 원본만 보내주세요.</p></div>
+<div><p class="tag">참여 방법</p><h2>신청부터 완성까지<br>이렇게 진행합니다.</h2><p><strong>촬영은 병원에서 직접 진행해주셔야 합니다.</strong> 휴대폰으로 찍은 원본만 보내주세요.</p></div>
 <ol>
 <li><h3>카톡으로 신청해 주세요.</h3><p>병원명과 함께 신청 메시지를 보내주시면 진료과와 촬영 일정, 영상 공개 범위를 여쭤본 뒤 함께할 병원 세 곳을 정합니다.</p></li>
 <li><h3>촬영 전에 스토리보드를 확인해 주세요.</h3><p>원장님과 방향을 정한 뒤, 네 편의 스토리보드를 카톡으로 보내드립니다. 한 번 세팅한 구도로 네 편을 모두 찍을 수 있도록 카메라 위치와 편마다 하실 말씀을 정리해 드립니다.</p><a class="jump" href="#storyboard">스토리보드 예시 보기 ↑</a></li>
