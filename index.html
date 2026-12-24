@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#141512">
-<meta name="last-ardor-version" content="V28">
+<meta name="last-ardor-version" content="V29">
 <title>라스트아더 LAST ARDOR — 브랜드 숏폼 기획·제작</title>
 <meta name="description" content="고객이 선택할 이유를 숏폼으로 만듭니다. 직접 촬영한 원본을 보내주시면 라스트아더가 기획부터 편집까지 맡습니다. 첫 포트폴리오를 함께 만들 업체 3곳에 숏폼을 4편씩 무료로 제작해 드립니다.">
 <style>:root{--accent:#ff7950;--ink:#141512;--paper:#faf9f5;--muted:#bcbdb6;--line:#ffffff29;--pad:clamp(20px,6vw,96px);--bar:76px;--unit:clamp(3.5rem,7vw,7rem);color-scheme:dark}
@@ -13,8 +13,8 @@
 html{scroll-padding-top:calc(var(--bar) + 1px);scroll-behavior:smooth}
 body{margin:0;background:var(--ink);color:var(--paper);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Arial,sans-serif;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.025em;-webkit-text-size-adjust:100%}
 a{color:inherit;text-decoration:none}
-button,input,textarea,select{font:inherit;letter-spacing:inherit;color:inherit}
-button,a,summary,select{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{font:inherit;letter-spacing:inherit;color:inherit}
+button,a,summary{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 button{border:none;background:none;padding:0}
 :focus-visible{outline:3px solid #658ffe;outline-offset:3px}
 [hidden]{display:none!important}
@@ -34,7 +34,7 @@ header{background:#141512f7;position:sticky;top:0;z-index:10;border-bottom:1px s
 .wordmark span{margin-left:.2em}
 .brandmark{width:34px;height:34px}
 nav{gap:clamp(18px,2.6vw,46px);font-size:.96rem;font-weight:600}
-nav a,.cost,footer a{display:flex;align-items:center;min-height:46px}
+nav a,footer a{display:flex;align-items:center;min-height:46px}
 .btn{justify-content:center;border:1px solid #ffffff50;border-radius:12px;min-height:58px;padding:12px 24px;font-weight:700;font-size:1.0625rem;line-height:1.25;gap:9px;transition:background .18s,border-color .18s}
 .btn.small{min-height:44px;font-size:.96rem;padding:10px 22px;border-radius:24px}
 .primary{background:var(--accent);border-color:transparent;color:#141512}
@@ -46,8 +46,6 @@ nav a,.cost,footer a{display:flex;align-items:center;min-height:46px}
 .lead{font-size:clamp(1rem,1.35vw,1.35rem);line-height:1.65;margin-top:24px}
 .actions{align-self:start;margin-top:34px}
 .pair{gap:12px}
-.cost{display:inline-flex;gap:16px;font-weight:500;margin-top:6px;color:var(--muted);font-size:.94rem}
-.cost span{text-decoration:underline;text-underline-offset:5px;color:var(--paper)}
 .show{grid-area:1 / 2 / span 2;position:relative;align-self:center;min-width:0;isolation:isolate}
 .deck{position:relative;width:100%;aspect-ratio:1.28;pointer-events:none}
 figure{position:absolute;width:43%;aspect-ratio:9/16;left:28.5%;top:0;overflow:hidden;background:#30332d;border:1px solid #ffffff57;border-radius:clamp(16px,2vw,30px);opacity:0;transform:scale(.7);transition:transform .68s cubic-bezier(.23,.68,.24,1),opacity .46s,filter .46s;box-shadow:0 18px 48px #0006}
@@ -77,7 +75,7 @@ figure[data-slot="-1"]{transform:translate(-62%,2%) scale(.83) rotate(-10deg)}
 @keyframes pass{to{transform:translateX(-50%)}}
 .block{padding-block:var(--unit);border-bottom:1px solid var(--line)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:8%}
-.split>*,.plans>*,.selects>*{min-width:0}
+.split>*{min-width:0}
 .split>div:first-child>p:not(.label){max-width:27rem}
 details{border-bottom:1px solid var(--line)}
 summary{min-height:60px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:1.0625rem;font-weight:650;list-style:none}
@@ -85,12 +83,11 @@ summary::-webkit-details-marker{display:none}
 summary:after{content:'+';font:400 1.5rem/1 Arial}
 details[open]>summary:after{content:'−'}
 details p,details div{margin:0;padding-bottom:18px;font-size:1rem}
-#pricing details{margin-top:26px;border-top:1px solid var(--line)}
 .light{color:#191a16;background:var(--paper);--muted:#53544e;--line:#17181133}
 .light .label,.ideas b{color:#ae3c19}
-.story,.plans{margin-top:38px;display:grid;gap:18px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.story{margin-top:38px;display:grid;gap:18px;grid-template-columns:repeat(4,minmax(0,1fr))}
 .story>div{border-top:2px solid var(--ink);padding:24px 10px 0 0}
-.story span,article span{color:#a63919;font-size:.9rem;font-weight:700;letter-spacing:.035em}
+.story span{color:#a63919;font-size:.9rem;font-weight:700;letter-spacing:.035em}
 .story h3{margin-top:15px}
 .story p,.ideas p,.terms p,li,.flow p{font-size:1rem}
 .result{color:var(--ink);font-weight:700;margin-top:32px}
@@ -104,40 +101,15 @@ details p,details div{margin:0;padding-bottom:18px;font-size:1rem}
 .flow li:before{content:counter(step,decimal-leading-zero);position:absolute;left:0;color:var(--accent);font:600 1.12rem/1.65 Arial}
 .flow h3{color:var(--paper)}
 .flow p{margin-top:5px}
-.plans{grid-template-columns:repeat(3,1fr)}
-article{display:grid;grid-template-columns:1fr auto;align-items:end;border:1px solid var(--line);background:#20211e;padding:clamp(18px,2.3vw,34px);border-radius:16px;grid-template-rows:auto auto 1fr auto}
-article span{color:var(--accent)}
-article h3{margin-top:10px}
-article strong{font-size:clamp(1.5rem,2.2vw,2.6rem);letter-spacing:-.06em}
-article>p,article>a{grid-column:1/-1}
-article>p{font-size:1rem}
 ul{padding-left:1.2rem;margin-block:20px 26px}
 li::marker{color:var(--accent)}
 
-article .btn,.terms .btn{width:100%}
-.terms .btn{margin-top:24px}
-.selects{display:grid;grid-template-columns:1.32fr 1fr;gap:12px}
-label{display:block;font-size:.95rem;font-weight:600}
-#inquiry>label{margin-top:20px}
-select,input,textarea{display:block;width:100%;background:#21221e;border:1px solid #ffffff35;border-radius:9px;padding:14px;font-weight:400;font-size:1rem;margin-top:8px;min-height:52px;resize:vertical;line-height:1.45}
-select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#ddd 50%),linear-gradient(135deg,#ddd 50%,transparent 50%);background-position:right 19px center,right 13px center;background-size:6px 6px;background-repeat:no-repeat;padding-right:32px}
-select:disabled{opacity:.8}
-textarea::placeholder,input::placeholder{color:#b2b3ac}
-#dmTemplate{white-space:pre-wrap;line-height:1.65;word-break:break-word;user-select:text}
-#freeDeadline,#copyStatus{font-size:.96rem;color:#ffa78c}
-#copyStatus:empty{margin:0}
-#inquiry .pair{margin-top:1.25rem}
-#inquiry .pair>*{flex:1;padding-inline:5px}
 .fine a{text-decoration:underline;text-underline-offset:4px}
 footer .wrap{padding-block:20px calc(20px + env(safe-area-inset-bottom));justify-content:space-between;font:bold .9rem Arial;color:var(--muted)}
-@media(hover:hover){nav a:hover,.cost:hover,.fine a:hover{color:var(--accent)}.btn:hover{background:#ffffff1a;border-color:#ffffff90}.primary:hover{background:#ff9978}.channel-track:hover{animation-play-state:paused}}
+@media(hover:hover){nav a:hover,.fine a:hover{color:var(--accent)}.btn:hover{background:#ffffff1a;border-color:#ffffff90}.primary:hover{background:#ff9978}.channel-track:hover{animation-play-state:paused}}
 @media(max-width:1080px){
 :root{--pad:4vw}
 .stage{column-gap:2%}
-.plans{gap:10px}
-article{padding:16px}
-article span{font-size:.8rem}
-article strong{font-size:1.42rem}
 .btn{padding-inline:16px}
 }
 @media(max-width:900px){
@@ -165,23 +137,15 @@ h1{font-size:clamp(1.9rem,9.7vw,3.7rem);line-height:1.17}
 .actions{margin-top:6px;width:min(100%,460px)}
 .pair{gap:9px}
 .pair .btn{flex:1;padding-inline:4px;font-size:1rem;gap:6px;min-height:54px}
-.cost{margin-top:1px;font-size:.915rem}
 .split{grid-template-columns:1fr;gap:28px}
 .wrap:not(.bar,.stage){max-width:672px}
 .story{grid-template-columns:repeat(2,minmax(0,1fr))}
-.plans{grid-template-columns:1fr;gap:14px;margin-top:24px}
-article{padding:22px}
-article strong{font-size:1.8rem}
-
-article h3{margin-top:4px}
-article p{margin-top:8px}
 .btn{min-height:50px}
 h2{font-size:clamp(1.72rem,7.6vw,2.55rem)}
 p{font-size:1rem}
 .block{padding-block:54px}
 .dock{position:fixed;bottom:0;left:0;width:100%;display:flex;justify-content:center;z-index:6;background:#141512fa;border-top:1px solid var(--line);padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));font-weight:650;font-size:.96rem;box-shadow:0 -6px 22px #0002}
 .dock a{flex:1;max-width:210px;text-align:center;display:flex;align-items:center;justify-content:center;min-height:46px}
-.dock a:first-child{border-right:1px solid var(--line)}
 .dock .btn{flex:1.3;font-size:1rem;padding:8px}
 html{scroll-padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 }
@@ -194,8 +158,6 @@ html{scroll-padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 .story span{line-height:1.6;font-size:.84rem;letter-spacing:0}
 .story p{grid-column:2;margin:0}
 .result{margin-top:8px}
-.selects{gap:8px}
-select{padding-left:10px}
 }
 @media(max-width:389px){
 :root{--pad:16px}
@@ -204,8 +166,6 @@ select{padding-left:10px}
 .lead br{display:none}
 .lead{text-wrap:balance}
 .pair .btn{font-size:.92rem}
-.selects{grid-template-columns:1fr;gap:16px}
-article{padding:17px}
 .story>div{grid-template-columns:74px 1fr}
 .dock{font-size:.89rem}
 }
@@ -223,37 +183,12 @@ article{padding:17px}
 .showbar{font-size:.8rem;gap:7px}
 .showbar .steps{gap:3px}
 .showbar .steps i{width:8px}
-#pricing{padding-top:32px}
-#pricing .label{margin-bottom:8px}
-#pricing .plans{margin-top:16px}
 
 .hero .label{margin-bottom:8px}
 .stage{padding-top:18px}
 .show{min-width:0;width:76%;margin-top:14px}
 }
 
-.basis strong, #estimate b{color:var(--accent);white-space:nowrap}
-.plans article{grid-template-rows:auto auto auto 1fr;align-content:start}
-.plans article strong{white-space:nowrap;font-size:clamp(1.35rem,2.1vw,2rem)}
-.plans article p+p{margin:2px 0 18px}
-.plans article b{color:var(--paper)}
-.plans article:last-child{border-color:var(--accent)}
-#paidFields{margin-top:18px}
-#estimate{font-size:1rem;border-left:3px solid var(--accent);padding-left:14px;white-space:pre-line;color:var(--paper)}
-#estimate.invalid{color:#ffac94}
-#copyDm:disabled{opacity:.55;cursor:default}
-.selects:has(#termField[hidden]){grid-template-columns:1fr}
-.cost{flex-wrap:wrap;justify-content:center;gap:4px 12px}
-@media(max-width:900px){
- #pricing h2{font-size:clamp(1.48rem,7.2vw,2.55rem)}
- .plans article{padding:17px 19px}
- .plans article strong{font-size:clamp(1.36rem,6.45vw,1.85rem)}
- .plans article h3{margin-top:2px}
- .plans article p{margin-top:6px}
- .plans article p+p{margin:0 0 12px}
- .plans article .btn{min-height:46px;padding-block:8px}
-}
-@media(max-width:359px){.cost{font-size:.86rem;gap:6px}}
 
 .invite h3{font-size:clamp(1.5rem,2.45vw,2.65rem);line-height:1.27}
 .invite p{max-width:33rem}
@@ -266,15 +201,29 @@ article{padding:17px}
  #work p{word-break:keep-all;text-wrap:pretty}
 }
 
-.kakao-direct{margin-top:22px;max-width:26rem}
-@media(max-width:900px){.kakao-direct{max-width:none}}
+.chat{background:#fee500;color:#191600;border-color:transparent;letter-spacing:-.035em}
+.chat:before{content:"";display:inline-block;background:currentColor;width:1.12em;height:1em;flex:none;clip-path:polygon(0 42%,4% 26%,14% 13%,30% 4%,50% 1%,70% 4%,86% 13%,96% 26%,100% 42%,96% 58%,86% 71%,70% 80%,50% 84%,41% 83%,18% 100%,23% 76%,13% 70%,4% 57%)}
+.chatbox>p:first-child{margin-top:0}
+.chatbox .btn{margin-top:20px;max-width:26rem}
+.dock{gap:8px}
+@media(hover:hover){.chat:hover{background:#fff171}}
+@media(max-width:900px){
+ .chatbox .btn{max-width:none}
+ #work.block{padding-block:34px 44px}
+ #work .label{margin-bottom:14px}
+ #work .split{gap:20px}
+ #work .invite{padding-top:18px}
+ #work .invite .pair{margin-top:19px;gap:14px}
+ .dock .chat{font-size:.96rem}
+}
+@media(max-width:359px){.chat:before{display:none}.dock .chat{font-size:.88rem}.invite .terms-link{font-size:.87rem}}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="logo" href="#main" aria-label="라스트아더 처음으로"><svg aria-hidden="true" class="brandmark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#ff7950" height="40" rx="8" width="40"></rect><path d="M9 9h5v22H9zM14 26h9v5h-9zM19 23l7-14h5l-8 16zM26 21h5l4 10h-5z" fill="#151815"></path></svg><span class="wordmark">LAST<span>ARDOR</span></span></a>
-<nav id="nav" aria-label="메인"><a href="#work">참여 업체 모집</a><a href="#method">기획 방식</a><a href="#examples">업종별 예시</a><a href="#pricing">제작 비용</a><a href="#project">참여 조건</a></nav>
-<a class="btn small" href="#contact">제작 문의</a><button type="button" class="menu" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><i></i><i></i></button>
+<nav id="nav" aria-label="메인"><a href="#work">참여 업체 모집</a><a href="#method">기획 방식</a><a href="#examples">업종별 예시</a><a href="#project">참여 조건</a></nav>
+<a class="btn small chat" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener noreferrer">카톡 문의</a><button type="button" class="menu" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><i></i><i></i></button>
 </div></header>
 <main id="main">
 <section class="hero">
@@ -298,7 +247,7 @@ article{padding:17px}
 </div>
 <div class="actions">
 <div class="pair"><a class="btn primary" href="#work">무료 4편 알아보기</a><a class="btn" href="#method">기획 예시 보기</a></div>
-<a href="#pricing" class="cost">월 10편부터 · 편당 30만 원 <span>기간별 할인 보기</span></a>
+
 </div>
 </div>
 <div class="strip"><div class="channel-marquee" aria-label="사용 가능한 채널"><div class="channel-track"><div class="channel-group"><span class="channel-item channel-instagram"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span>Instagram Reels</span></span><span class="channel-item channel-youtubeshorts"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m18.931 9.99-1.441-.601 1.717-.913a4.48 4.48 0 0 0 1.874-6.078 4.506 4.506 0 0 0-6.09-1.874L4.792 5.929a4.504 4.504 0 0 0-2.402 4.193 4.521 4.521 0 0 0 2.666 3.904c.036.012 1.442.6 1.442.6l-1.706.901a4.51 4.51 0 0 0-2.369 3.967A4.528 4.528 0 0 0 6.93 24c.725 0 1.437-.174 2.08-.508l10.21-5.406a4.494 4.494 0 0 0 2.39-4.192 4.525 4.525 0 0 0-2.678-3.904ZM9.597 15.19V8.824l6.007 3.184z"/></svg><span>YouTube Shorts</span></span><span class="channel-item channel-tiktok"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span>TikTok</span></span><span class="channel-item channel-naver"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.273 12.845 7.376 0H0v24h7.726V11.156L16.624 24H24V0h-7.727v12.845Z"/></svg><span>네이버 클립</span></span><span class="channel-item channel-facebook"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span>Facebook</span></span><span class="channel-item channel-threads"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg><span>Threads</span></span><span class="channel-item channel-x"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg><span>X</span></span></div><div class="channel-group" aria-hidden="true"><span class="channel-item channel-instagram"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span>Instagram Reels</span></span><span class="channel-item channel-youtubeshorts"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m18.931 9.99-1.441-.601 1.717-.913a4.48 4.48 0 0 0 1.874-6.078 4.506 4.506 0 0 0-6.09-1.874L4.792 5.929a4.504 4.504 0 0 0-2.402 4.193 4.521 4.521 0 0 0 2.666 3.904c.036.012 1.442.6 1.442.6l-1.706.901a4.51 4.51 0 0 0-2.369 3.967A4.528 4.528 0 0 0 6.93 24c.725 0 1.437-.174 2.08-.508l10.21-5.406a4.494 4.494 0 0 0 2.39-4.192 4.525 4.525 0 0 0-2.678-3.904ZM9.597 15.19V8.824l6.007 3.184z"/></svg><span>YouTube Shorts</span></span><span class="channel-item channel-tiktok"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg><span>TikTok</span></span><span class="channel-item channel-naver"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.273 12.845 7.376 0H0v24h7.726V11.156L16.624 24H24V0h-7.727v12.845Z"/></svg><span>네이버 클립</span></span><span class="channel-item channel-facebook"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span>Facebook</span></span><span class="channel-item channel-threads"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg><span>Threads</span></span><span class="channel-item channel-x"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg><span>X</span></span></div></div></div></div>
@@ -313,75 +262,50 @@ article{padding:17px}
 <h3>업체마다 숏폼 <em>4편을 무료로</em><br>만들어 드립니다.</h3>
 <p>고객이 자주 묻는 질문을 알려주세요. 저희가 주제를 기획하고, 직접 찍어 보내주신 영상을 편집해 드립니다.</p>
 <p>완성한 영상은 사전에 동의하신 범위에서 이곳에 소개합니다. 이후 유료 계약 의무는 없습니다.</p>
-<div class="pair"><a href="#contact" class="btn primary" data-free>무료 4편 신청하기</a><a class="terms-link" href="#project">참여 조건 보기</a></div>
+<div class="pair"><a href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener noreferrer" class="btn chat">카톡으로 신청하기</a><a class="terms-link" href="#project">참여 조건 보기</a></div>
 </div>
 </div></section>
 <section id="method" class="block light"><div class="wrap">
-<p class="label">기획 방식</p><h2>합리적인 가격,<br>30초 안에 어떻게 보여줄까요?</h2>
-<p>견적서 두 장을 받아 든 고객은 이렇게 묻습니다.<br>“같은 서비스인데 왜 가격이 다르죠?”</p>
+<p class="label">기획 방식 · 병원 편</p><h2>“이 검사는 꼭 받아야 하나요?”</h2>
+<p>진료실에서 자주 듣는 질문 하나로<br>원장님의 설명 방식을 보여주는 30초 영상을 기획합니다.</p>
 <div class="story" aria-label="30초 숏폼 기획 예시">
-<div><span>00 – 03초</span><h3>견적서 두 장을 <br>나란히 보여줍니다.</h3><p>첫 장면에 고객의 질문을 그대로 자막으로 넣습니다.</p></div>
-<div><span>03 – 12초</span><h3>금액 옆의 항목을 <br>짚어줍니다.</h3><p>기본 작업에 들어가는 항목과 추가 비용이 드는 항목을 구분합니다.</p></div>
-<div><span>12 – 25초</span><h3>차이가 나는 공정을 <br>현장에서 보여줍니다.</h3><p>실제 작업 장면 위에 해당 견적 항목을 표시합니다.</p></div>
-<div><span>25 – 30초</span><h3>비교할 기준을 <br>남깁니다.</h3><p>“계약하기 전에 마무리 작업까지 포함되는지 물어보세요.”</p></div>
+<div><span>00 – 03초</span><h3>환자의 질문으로 시작합니다.</h3><p>“원장님, 지난달에도 검사했는데 또 받아야 하나요?”</p></div>
+<div><span>03 – 12초</span><h3>원장님의 첫 질문을 담습니다.</h3><p>“지난번 검사 결과를 가지고 오셨나요?”</p></div>
+<div><span>12 – 25초</span><h3>무엇을 확인하는지 보여줍니다.</h3><p>예시 자료를 짚으며 원장님이 어떤 항목을 왜 살펴보는지 설명합니다.</p></div>
+<div><span>25 – 30초</span><h3>방문 전 준비할 일을 알려줍니다.</h3><p>“예약하실 때 어떤 자료를 가져오면 좋을지 물어보세요.”</p></div>
 </div>
-<p class="result">고객이 가격을 비교할 때, 우리 서비스에 무엇이 포함되는지 떠올릴 수 있도록 기획합니다.</p>
+<p class="result">환자는 병원을 방문하기 전에 원장님이 자신의 질문에 어떻게 답해 주실지 미리 볼 수 있습니다.</p>
 </div></section>
 <section id="examples" class="block light"><div class="wrap split">
 <div><p class="label">업종별 기획 예시</p><h2>우리 고객은<br>무엇이 궁금할까요?</h2><p>업종을 선택하면 영상의 첫 질문과 기획 의도를 볼 수 있습니다.</p></div>
-<div class="ideas"><details name="industry" open><summary>의료기관</summary><div><h3>진료비가 예상보다 많이 나오면 어떡하죠?</h3><p>비용에 영향을 주는 진료 항목과 사전 확인 사항을 설명하는 정보형 콘텐츠를 기획합니다.</p><b>기획 목표 · 진료 전 정보 확인</b></div></details>
-<details name="industry" ><summary>인테리어</summary><div><h3>같은 평수인데 견적이 다른 이유는?</h3><p>자재, 시공 범위, 추가 공정에 따른 견적 차이를 설명하고 견적 비교 기준을 제시합니다.</p><b>기획 목표 · 견적 상담</b></div></details>
-<details name="industry" ><summary>피트니스</summary><div><h3>PT를 받아도 몸이 달라지지 않는 이유는?</h3><p>운동을 해도 변화가 적은 이유를 설명하고, 상담 전 운동 목적과 지도 방식의 확인 기준을 제시합니다.</p><b>기획 목표 · 회원 등록</b></div></details>
-<details name="industry" ><summary>필라테스</summary><div><h3>같은 필라테스인데 수업료가 왜 다를까요?</h3><p>수업료에 영향을 주는 수업 인원, 지도 범위, 수업 구성을 설명하고 체험 시 확인할 항목을 제시합니다.</p><b>기획 목표 · 체험 수업 예약</b></div></details>
-<details name="industry" ><summary>뷰티</summary><div><h3>시술 후 추가 비용이 생길 수도 있나요?</h3><p>상담 시 확인할 시술 범위와 추가 비용 조건을 설명해 예약 전 불확실성을 줄이는 콘텐츠를 기획합니다.</p><b>기획 목표 · 시술 예약</b></div></details>
-<details name="industry" ><summary>법률사무소</summary><div><h3>변호사 선임 비용은 무엇에 따라 달라질까요?</h3><p>사건 유형과 업무 범위에 따라 선임 비용이 달라지는 이유를 설명하고 상담 전 준비할 내용을 안내합니다.</p><b>기획 목표 · 상담 문의</b></div></details>
+<div class="ideas"><details name="industry" open><summary>의료기관</summary><div><h3>처음 방문하면 진료는 어떻게 진행되나요?</h3><p>접수부터 진료실에서 나누는 첫 대화까지, 원장님이 직접 동선을 따라가며 소개합니다.</p><b>기획 목표 · 첫 방문 안내</b></div></details>
+<details name="industry" ><summary>인테리어</summary><div><h3>살면서 공사를 진행할 수 있을까요?</h3><p>현관에서 방까지 보양하는 과정을 보여주고, 생활 공간을 어떻게 나누는지 설명합니다.</p><b>기획 목표 · 공사 전 상담</b></div></details>
+<details name="industry" ><summary>피트니스</summary><div><h3>운동이 처음인데 첫날부터 기구를 써야 하나요?</h3><p>트레이너가 평소 활동량을 묻고 첫 동작을 정하는 과정을 보여줍니다.</p><b>기획 목표 · 첫 수업 안내</b></div></details>
+<details name="industry" ><summary>필라테스</summary><div><h3>단체 수업에서도 제 자세를 봐주시나요?</h3><p>한 동작을 수강생에 맞게 다르게 지도하는 장면을 보여줍니다.</p><b>기획 목표 · 체험 수업 예약</b></div></details>
+<details name="industry" ><summary>뷰티</summary><div><h3>사진 속 스타일이 저한테도 어울릴까요?</h3><p>상담할 때 모발 상태와 평소 손질 습관을 어떻게 확인하는지 보여줍니다.</p><b>기획 목표 · 방문 전 상담</b></div></details>
+<details name="industry" ><summary>법률사무소</summary><div><h3>첫 상담에 어떤 자료를 가져가면 될까요?</h3><p>가상의 사례를 바탕으로 사건의 순서와 관련 자료를 정리하는 방법을 보여줍니다.</p><b>기획 목표 · 상담 준비</b></div></details>
 <p class="fine">주제와 구성의 예시입니다. 의료·법률 등은 관련 광고 기준에 맞춰 고객 검수 후 제작합니다.</p></div>
 </div></section>
 <section id="service" class="block"><div class="wrap split">
 <div><p class="label">제작 과정</p><h2>촬영은 스마트폰으로,<br>기획과 편집은 저희가.</h2></div>
 <ol class="flow"><li><h3>주제 선정</h3><p>열 가지 질문으로 사업을 파악한 뒤 고객의 관심사를 조사하고, 함께 주제를 정합니다.</p></li><li><h3>고객사 직접 촬영</h3><p>스마트폰을 세워 설명과 시연 장면을 찍어 보내주세요. 공통 촬영 수칙을 드립니다.</p></li><li><h3>편집과 검수</h3><p>자막과 음향을 더한 영상을 보내드립니다. 내용을 확인해 주세요.</p></li><li><h3>완성본 전달</h3><p>9:16 세로형 MP4로 납품합니다. 플랫폼별 음원 조건을 확인한 후 직접 게시해 주세요.</p></li></ol>
 </div></section>
-<section id="pricing" class="block"><div class="wrap">
-<p class="label">숏폼 제작 비용</p><h2>편당 30만 원, 월 10편부터</h2>
-<p class="basis">월 10편 기준 기본료는 300만 원입니다.<br>계약 기간에 따라 매월 할인됩니다. <strong>부가세 별도</strong></p>
-<div class="plans">
-<article><div><span>기본 요금</span><h3>1개월</h3></div><strong>월 300만 원</strong><p>편당 30만 원 · 총 10편</p><p>계약 총액 <b>300만 원</b></p><a href="#contact" data-plan="1" class="btn">1개월 상담</a></article>
-<article><div><span>20% 할인</span><h3>3개월</h3></div><strong>월 240만 원</strong><p>편당 24만 원 · 총 30편</p><p>계약 총액 <b>720만 원</b></p><a href="#contact" data-plan="3" class="btn">3개월 상담</a></article>
-<article><div><span>40% 할인</span><h3>6개월</h3></div><strong>월 180만 원</strong><p>편당 18만 원 · 총 60편</p><p>계약 총액 <b>1,080만 원</b></p><a href="#contact" data-plan="6" class="btn">6개월 상담</a></article>
-</div>
-<p class="fine">월 10편 기준이며 모든 금액은 부가세 별도입니다. 주제 기획, 편집, 자막, 음향과 세로형 MP4 납품이 포함됩니다.</p>
-<details><summary>계약 전 확인할 사항</summary>
-<p>원본을 주고받는 일정과 납품일, 수정 횟수, 추가 작업 비용, 음원과 결과물 사용 범위, 계약 기간과 결제·종료 조건을 서면으로 확인합니다.</p>
-<p>게시 대행, 계정 관리, 광고 집행, 정기 성과 보고는 포함되지 않습니다. 조회수나 문의 수, 매출을 보장하지 않습니다.</p></details>
-</div></section>
 <section id="project" class="block light"><div class="wrap split">
 <div><p class="label">무료 제작 프로젝트</p><h2>무료 제작에<br>참여하려면</h2><p>약 4주 동안 함께 만듭니다.<br>완성본을 받은 뒤 유료 계약 의무는 없습니다.</p></div>
 <div class="terms"><h3>이런 분과 함께합니다.</h3>
 <ul><li>고객이 자주 묻는 질문과 실제 서비스 내용을 공유해 주실 분</li><li>스마트폰으로 직접 촬영하고 일정에 맞춰 원본을 보내주실 분</li><li>완성된 영상을 라스트아더의 제작 사례로 공개하는 데 동의하실 분</li></ul>
 <p>제작 가능 여부와 협업 조건을 검토해 선정합니다. 대본과 맞춤 촬영 가이드 제공 범위는 선정 전에 안내하며, 제작 사례는 동의하신 범위에서만 공개합니다.</p>
-<p><strong>신청 접수 후 주말·공휴일을 포함해 5일 이내</strong>에 영상 원본이나 이미지를 보내지 않으시면 신청이 취소될 수 있습니다.</p>
-<a href="#contact" id="free" data-free class="btn primary">무료 4편 신청하기</a></div>
+</div>
 </div></section>
 <section id="contact" class="block"><div class="wrap split">
-<div><p class="label">제작 문의</p><h2>어떤 영상을<br>만들고 싶으세요?</h2><p>카카오톡으로 업체명과 업종을 알려주세요. 문의 내용을 작성해 복사한 뒤 채팅방에 붙여넣어도 됩니다.</p><a class="btn primary kakao-direct" target="_blank" rel="noopener noreferrer" href="https://open.kakao.com/o/sovdTP2i">카카오톡 1:1 상담 바로 열기</a></div>
-<div id="inquiry">
-<div class="selects"><label>문의 유형<select id="kind"><option>정기 제작 상담</option><option>무료 제작 프로젝트</option></select></label>
-<label id="termField">계약 기간<select id="term"><option value="1" data-discount="0">1개월</option><option value="3" data-discount="20">3개월</option><option value="6" data-discount="40">6개월</option></select></label></div>
-<div id="paidFields"><label>월 제작 편수 (최소 10편)<input id="volume" type="number" min="10" step="1" inputmode="numeric" value="10" required aria-describedby="estimate"></label>
-<p id="estimate" aria-live="polite"></p></div>
-<p id="freeDeadline" hidden>촬영은 업체에서 직접 진행해 주세요. 완성본 4편은 사전에 동의하신 범위에서 제작 사례로 공개합니다. 신청 접수 후 5일 이내(주말·공휴일 포함)에 영상 원본이나 이미지를 보내지 않으시면 신청이 취소될 수 있습니다.</p>
-<label>업체명 · 업종<input id="businessName" autocomplete="organization" maxlength="100" placeholder="예) 온유 인테리어"></label>
-<label>SNS 또는 홈페이지 (선택)<input id="businessUrl" autocapitalize="none" autocomplete="off" maxlength="200" placeholder="@계정 또는 홈페이지 주소"></label>
-<label>콘텐츠 고민 (선택)<textarea id="businessNeed" rows="3" maxlength="500" placeholder="예) 견적 문의를 늘리고 싶습니다."></textarea></label>
-<details><summary>문의 문구 미리 보기</summary><div id="dmTemplate"></div></details>
-<p class="fine">카카오톡에서 직접 메시지를 보내야 접수됩니다. 입력 내용은 자동 전송되지 않습니다.</p>
-<div class="pair"><button class="btn" id="copyDm">문의 내용 복사</button><a class="btn primary" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener noreferrer">카톡 상담하기</a></div>
-<p role="status" id="copyStatus"></p>
-<p class="fine">카카오톡이 열리지 않으면 <a href="https://www.instagram.com/lastardor.official/" target="_blank" rel="noopener noreferrer">@lastardor.official</a>에서 메시지를 보내주세요.</p>
-</div></div></section>
+<div><p class="label">제작 문의</p><h2>카카오톡으로<br>이야기 나눠요.</h2></div>
+<div class="chatbox"><p>업체명과 업종을 알려주세요.<br>무료 4편 신청과 제작 문의를 도와드립니다.</p>
+<a class="btn chat" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener noreferrer">카카오톡 1:1 상담하기</a>
+<p class="fine">카카오톡이 열리지 않으면 <a href="https://www.instagram.com/lastardor.official/" target="_blank" rel="noopener noreferrer">인스타그램</a>으로 문의해 주세요.</p></div>
+</div></section>
 </main>
 <footer><div class="wrap"><a href="#main">© LAST ARDOR</a><a href="https://www.instagram.com/lastardor.official/" target="_blank" rel="noopener noreferrer">Instagram</a></div></footer>
-<div class="dock" hidden><a href="#pricing">제작 비용</a><a href="#work">무료 4편</a><a class="btn primary" href="#contact">제작 문의</a></div>
+<div class="dock" hidden><a href="#work">무료 4편 안내</a><a class="btn chat" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener noreferrer">카톡으로 신청하기</a></div>
 <script>(()=>{
 'use strict';
 const $=q=>document.querySelector(q), all=q=>[...document.querySelectorAll(q)];
@@ -438,60 +362,6 @@ addEventListener('resize',displayDock);addEventListener('pageshow',displayDock);
 all('.ideas details').forEach(item=>item.addEventListener('toggle',()=>{
   if(item.open&&item.getBoundingClientRect().top<64&&item.contains(document.activeElement))item.scrollIntoView({block:'start'})
 }));
-const kind=$('#kind'),volume=$('#volume'),tpl=$('#dmTemplate'),status=$('#copyStatus');
-const term=$('#term'),estimate=$('#estimate');
-const value=id=>$(id).value.trim();
-function quote(count,months,discount){
-  const unit=30*(100-discount)/100, monthly=unit*count;
-  if(!Number.isSafeInteger(count)||count<10||!Number.isSafeInteger(monthly*months))return null;
-  const won=n=>n.toLocaleString('ko-KR')+'만 원';
-  return [months+'개월 · 월 '+count+'편'+(discount?' · '+discount+'% 할인':' · 기본 요금'),
-          '편당 '+won(unit)+' · 월 '+won(monthly),
-          '총 '+(count*months).toLocaleString('ko-KR')+'편 · 계약 총액 '+won(monthly*months)+' (부가세 별도)'];
-}
-function refresh(){
-  const free=kind.selectedIndex===1;
-  const price=free?null:quote(volume.valueAsNumber,Number(term.value),Number(term.selectedOptions[0].dataset.discount));
-  $('#paidFields').hidden=$('#termField').hidden=free;
-  $('#freeDeadline').hidden=!free;
-  volume.disabled=term.disabled=free;
-  const invalid=!free&&!price;
-  $('#copyDm').disabled=invalid;
-  volume.setAttribute('aria-invalid',String(invalid));
-  estimate.classList.toggle('invalid',invalid);
-  estimate.textContent=free?'':price?price.join('\n'):'월 제작 편수는 10편 이상 정수로 입력해 주세요.';
-  const lines=['안녕하세요. 라스트아더 '+kind.value+' 문의드립니다.'];
-  if(value('#businessName'))lines.push('업체명 / 업종: '+value('#businessName'));
-  if(value('#businessUrl'))lines.push('SNS / 홈페이지: '+value('#businessUrl'));
-  if(free)lines.push('첫 포트폴리오 모집에 참여하고 싶습니다. 숏폼 4편 무료 제작을 신청합니다.');
-  else if(price)lines.push(...price);
-  if(value('#businessNeed'))lines.push('문의 내용: '+value('#businessNeed'));
-  tpl.textContent=invalid?estimate.textContent:lines.join('\n');status.textContent='';
-}
-kind.onchange=term.onchange=refresh;
-all('input,textarea').forEach(el=>el.oninput=refresh);
-all('[data-plan]').forEach(el=>el.onclick=()=>{
-  kind.selectedIndex=0;term.value=el.dataset.plan;
-  if(!volume.validity.valid)volume.value='10';
-  refresh();
-});
-all('[data-free]').forEach(el=>el.onclick=()=>{kind.selectedIndex=1;refresh()});
-$('#copyDm').onclick=async()=>{
-  refresh();
-  if($('#copyDm').disabled)return;
-  const message=tpl.textContent;
-  try{
-    await navigator.clipboard.writeText(message);
-    if(message===tpl.textContent)status.textContent='복사했습니다. 카카오톡 채팅방에 붙여넣고 보내주세요.';
-  }catch{
-    tpl.closest('details').open=true;
-    const range=document.createRange();range.selectNodeContents(tpl);
-    const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
-    status.textContent='자동 복사가 되지 않았습니다. 위 문구를 길게 눌러 복사해 주세요.';
-    tpl.scrollIntoView({block:'center'});
-  }
-};
-refresh();
 })();
 </script>
 </body></html>
