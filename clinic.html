@@ -131,16 +131,6 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 .board-intro strong,.tips strong{color:var(--paper)}
 .jump{display:inline-flex;align-items:center;min-height:44px;margin-top:5px;text-decoration:underline;text-underline-offset:4px;color:#9c3415;font-weight:700}
 .sheet{margin-top:34px;border-radius:16px;background:var(--paper);color:var(--bg);padding:clamp(18px,2.4vw,38px)}
-.strip{display:flex;align-items:center;gap:18px;padding-bottom:22px;border-bottom:1px solid #bdb7aa}
-.strip span{font-size:1rem;font-weight:750;color:#a13411;flex:none}
-.strip h3{letter-spacing:-.045em;line-height:1.38}
-.one-take{display:grid;grid-template-columns:1fr 2fr 1.65fr;gap:clamp(20px,3vw,44px);margin-top:25px}
-.one-take h4{font-size:1.07rem;line-height:1.4;color:#9c3415;margin:0 0 8px;letter-spacing:-.045em}
-.one-take p{color:#30302c;font-size:1.04rem;line-height:1.63}
-.one-take p+p{margin-top:10px}
-.one-take .cue,.angle p{font-size:.98rem;color:#56544e}
-.frame{width:96px;border-radius:8px;display:block;margin-bottom:12px}
-.edit-notes{border-left:1px solid #cec8ba;padding-left:clamp(16px,2vw,32px)}
 .board-note{max-width:48em;margin:22px 0 0;font-size:1.04rem;line-height:1.68}
 .tips{margin-top:22px;border-top:1px solid var(--line)}
 .tips summary{min-height:66px}
@@ -148,20 +138,10 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 .tips strong{margin-right:.5em}
 @media(hover:hover){.board summary:hover{color:var(--hot)}}
 .tips[open] summary{color:var(--hot)}
-@media(max-width:950px){
- .one-take{grid-template-columns:1fr;gap:19px;margin-top:18px}
- .angle{display:flex;align-items:center;gap:18px}
- .frame{width:clamp(70px,19vw,92px);margin-bottom:0;flex:none}
- .lines,.edit-notes{border-left:0;border-top:1px solid #cec8ba;padding:18px 0 0}
-}
 @media(max-width:800px){
  .board-intro{display:block}
  .board-intro>p{margin-top:16px}
  .sheet{margin:24px 0 0;padding:18px 16px 22px;border-radius:12px}
- .strip{display:block;padding-bottom:16px}
- .strip h3{margin-top:6px;font-size:1.18rem;text-wrap:pretty}
- .strip span{font-size:.89rem}
- .one-take p,.board-note{font-size:1rem}
  .tips summary{font-size:1.02rem}
 }
 .framing{display:grid;grid-template-columns:1fr minmax(360px,43%);align-items:center;gap:6%;border-top:1px solid var(--line);padding-top:38px;margin-top:36px}
@@ -246,6 +226,68 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
  .board-intro .thought:last-child{margin-top:.65em}
  .word .thought+.thought{margin-top:.5em}
 }
+
+/* Storyboard viewer */
+.sheet{scroll-margin-top:6px;position:relative}
+.sheet:focus{outline:none}
+.story-nav:not([hidden]),.story-foot:not([hidden]){display:flex;align-items:center;justify-content:space-between}
+.story-nav{border-bottom:1px solid #d1cabc;padding-bottom:16px;text-align:center}
+.story-count{font:700 .8rem/1.3 "Helvetica Neue",Arial,sans-serif;letter-spacing:.12em;color:#9c3415}
+.story-nav strong{display:block;font-size:1.2rem;line-height:1.4;margin-top:2px}
+.sheet button{appearance:none;cursor:pointer;touch-action:manipulation;font:inherit;border:none;display:flex;justify-content:center;align-items:center;color:inherit;background:none;padding:0;min-height:46px;min-width:46px;-webkit-tap-highlight-color:transparent}
+.sheet button[data-step="-1"] svg{transform:rotate(180deg)}
+.story-nav button{width:48px;height:48px;background:#22221f;color:white;border-radius:50%}
+.story-nav button:active{background:#a33410}
+.story-foot{border-top:1px solid #d1cabc;margin-top:23px;padding-top:11px}
+.story-foot button{gap:6px;font-weight:720;letter-spacing:-.035em;font-size:.98rem}
+.story-foot button[data-step="1"]{flex-direction:row-reverse}
+.story-foot svg{color:#a13411;width:18px}
+.dots{display:flex;gap:5px}.dots span{height:6px;width:6px;background:#d2cbbd;border-radius:6px}.dots .current{width:17px;background:#b03b19}
+@media(hover:hover){.story-nav button:hover{background:#a33410}.story-foot button:hover{color:#a33410}}
+.story-top{display:flex;align-items:center;gap:5px;color:#9e3614;font-weight:750;font-size:.95rem;padding-top:23px}
+.story-top span{color:#59554c;font-size:.85rem;font-weight:600;display:flex;align-items:center;gap:7px}
+.story-top span:before{content:"";height:3px;width:3px;border-radius:100%;background:currentColor}
+.sheet.ready .story-top b{display:none}
+.story h3{font-size:clamp(1.28rem,2.2vw,1.92rem);letter-spacing:-.048em;margin:7px 0 10px;line-height:1.36}
+.story h3 span{display:inline-block;max-width:100%}
+.story .shoot{font-size:1rem;line-height:1.58;color:#57544e}
+.sequence{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:24px;gap:clamp(16px,2vw,29px)}
+.beat{display:grid;grid-template-columns:clamp(76px,7vw,98px) minmax(0,1fr);grid-template-rows:auto 1fr auto;align-items:start;gap:16px 14px;border-top:2px solid #34332e;padding-top:15px;min-width:0}
+.timing{display:flex;gap:12px;align-items:center;grid-column:1/-1;font-size:1.04rem;font-weight:750;letter-spacing:-.04em}
+.timing span{font:700 .86rem/1.25 "Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums;background:#fae4d9;padding:5px 8px;border-radius:5px;letter-spacing:.005em;color:#902e0b}
+.still{width:100%;display:block;aspect-ratio:9/16;border-radius:8px;overflow:hidden;letter-spacing:-.04em}
+.beat h4{margin:0 0 6px;letter-spacing:-.03em;line-height:1.4;color:#9e3614;font-size:.9rem}
+.beat p{font-size:1rem;line-height:1.58;letter-spacing:-.025em;color:#24231f;text-wrap:pretty}
+.cut{grid-column:1/-1;background:#efece3;padding:13px 15px;border-radius:9px;align-self:stretch}
+.cut h4{color:#4d4a43;font-size:.84rem;margin-bottom:4px}
+.cut p{font-size:.94rem;color:#48453d}
+.sheet:not(.ready) .story+.story{border-top:1px solid #aaa497;margin-top:30px}
+@media(min-width:981px){.sequence{grid-template-rows:auto 1fr auto}.beat{grid-template-rows:subgrid;grid-row:span 3}.story .shoot br{display:none}.story .shoot br+span:before{content:" "}}
+@media(max-width:980px){
+ .sequence{display:block;margin-top:19px}
+ .beat{grid-template-columns:clamp(76px,21vw,104px) minmax(0,1fr);gap:13px 15px;padding-top:17px}
+ .beat+.beat{margin-top:21px;border-top:1px solid #d1cabc}
+ .story-top{padding-top:17px}
+ .story h3 span{display:block}
+ .story .shoot{font-size:.95rem}
+ .story-foot{margin-top:18px;padding-top:8px}
+ .sheet{padding-bottom:12px}
+}
+@media(min-width:560px) and (max-width:980px){
+ .still{grid-row:2/4}.cut{grid-column:2}.beat{grid-template-rows:auto auto 1fr}
+}
+@media(max-width:365px){
+ .beat{grid-template-columns:68px minmax(0,1fr);gap:12px}
+ .story-foot button{font-size:.88rem;gap:3px}
+ .story h3{font-size:1.19rem}
+ .story .shoot{font-size:.9rem}
+ .story-foot svg{width:16px}
+ .dots{gap:4px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .sheet .story.enter{animation:story-in .22s ease-out both}
+ @keyframes story-in{from{opacity:.52;transform:translateX(var(--enter-offset))}to{opacity:1;transform:translateX(0)}}
+}
 </style>
 </head>
 <body id="top">
@@ -303,19 +345,19 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
 <details open name="episode"><summary><span>01</span><b><small>안과</small><span class="phrase">백내장 수술, 빨리 하라는 사람도 있고</span> <span class="phrase">최대한 늦추라는 사람도 있어요</span></b></summary>
 <div><p class="origin"><span class="thought"><span class="phrase">백내장이 진행 중인데</span> <span class="phrase">수술을 서두르라는 말과 늦추라는 말을</span> <span class="phrase">모두 듣고 언제 결정해야 할지 물었습니다.</span></span></p>
 <p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">원장님이 오늘 수술을 권할 때와</span> <span class="phrase">다음 진료까지 기다려 보자고 할 때,</span> <span class="phrase">결정에 가장 큰 영향을 주는 건 뭔가요?</span></span></p>
-<p class="follow"><span class="thought"><span class="phrase">기다려도 된다고 말씀하실 땐,</span> <span class="phrase">어떤 변화가 생기면 예약일 전이라도</span> <span class="phrase">다시 오시라고 하세요?</span></span></p><a class="jump" href="#sample">안과 편 스토리보드 보기 ↓</a></div></details>
+<p class="follow"><span class="thought"><span class="phrase">기다려도 된다고 말씀하실 땐,</span> <span class="phrase">어떤 변화가 생기면 예약일 전이라도</span> <span class="phrase">다시 오시라고 하세요?</span></span></p><a class="jump" href="#sample" data-board="0">안과 편 스토리보드 보기 ↓</a></div></details>
 <details name="episode"><summary><span>02</span><b><small>정형외과</small><span class="phrase">디스크가 터졌는데</span> <span class="phrase">물리치료를 더 받아 봐도 될까요?</span></b></summary>
 <div><p class="origin"><span class="thought"><span class="phrase">물리치료를 받으면 잠시 나아졌다가</span> <span class="phrase">다시 아프고, 발가락 저림도 남아 있었습니다.</span></span> <span class="thought"><span class="phrase">수술을 피하고 싶지만</span> <span class="phrase">이렇게 계속 치료해도 될지 고민한 글입니다.</span></span></p>
 <p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">다음 진료 때도 발가락이 저리다고 하시면,</span> <span class="phrase">지난번과 무엇을 비교해 보세요?</span></span></p>
-<p class="follow"><span class="thought"><span class="phrase">어떤 변화가 생기면</span> <span class="phrase">물리치료를 더 해 보자던 원장님도</span> <span class="phrase">수술 얘기를 꺼내시나요?</span></span></p></div></details>
+<p class="follow"><span class="thought"><span class="phrase">어떤 변화가 생기면</span> <span class="phrase">물리치료를 더 해 보자던 원장님도</span> <span class="phrase">수술 얘기를 꺼내시나요?</span></span></p><a class="jump" href="#sample-ortho" data-board="1">정형외과 편 스토리보드 보기 ↓</a></div></details>
 <details name="episode"><summary><span>03</span><b><small>피부과</small><span class="phrase">흉터 시술 후 다시 난 여드름,</span> <span class="phrase">다음 시술까지 그냥 둬도 될까요?</span></b></summary>
 <div><p class="origin"><span class="thought"><span class="phrase">한동안 잠잠했던 여드름이</span> <span class="phrase">첫 흉터 시술 후 다시 올라왔습니다.</span></span> <span class="thought"><span class="phrase">두 번째 시술에 지장이 갈까 봐</span> <span class="phrase">그사이 여드름을 어떻게 관리할지 물었습니다.</span></span></p>
 <p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">이미 다음 시술 날짜가 잡혀 있다면,</span> <span class="phrase">예정대로 진행할지 미룰지</span> <span class="phrase">무엇을 보고 정하세요?</span></span></p>
-<p class="follow"><span class="thought"><span class="phrase">시술을 미루기로 했다면,</span> <span class="phrase">그사이에 어떤 치료를 하고</span> <span class="phrase">언제 흉터 치료를 다시 시작할지</span> <span class="phrase">어떻게 설명하세요?</span></span></p></div></details>
+<p class="follow"><span class="thought"><span class="phrase">시술을 미루기로 했다면,</span> <span class="phrase">그사이에 어떤 치료를 하고</span> <span class="phrase">언제 흉터 치료를 다시 시작할지</span> <span class="phrase">어떻게 설명하세요?</span></span></p><a class="jump" href="#sample-derm" data-board="2">피부과 편 스토리보드 보기 ↓</a></div></details>
 <details name="episode"><summary><span>04</span><b><small>치과</small><span class="phrase">충치가 첫 치과에선 6개,</span> <span class="phrase">두 번째는 3개, 세 번째는 2개였어요</span></b></summary>
 <div><p class="origin"><span class="thought"><span class="phrase">지인이 세 곳에서 서로 다른 진단을 받고</span> <span class="phrase">처음 방문한 치과에서 치료하려 한다며,</span> <span class="phrase">왜 충치 개수가 다르고</span> <span class="phrase">어디로 가야 할지 물었습니다.</span></span></p>
 <p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">원장님이라면 환자분과 사진을 보면서</span> <span class="phrase">지금 치료할 치아와 더 지켜볼 치아를</span> <span class="phrase">어떻게 구분해 보여주세요?</span></span></p>
-<p class="follow"><span class="thought"><span class="phrase">지켜보기로 한 치아는</span> <span class="phrase">다음에 뭘 비교할 수 있도록</span> <span class="phrase">오늘 어떤 기록을 남겨 두세요?</span></span></p></div></details>
+<p class="follow"><span class="thought"><span class="phrase">지켜보기로 한 치아는</span> <span class="phrase">다음에 뭘 비교할 수 있도록</span> <span class="phrase">오늘 어떤 기록을 남겨 두세요?</span></span></p><a class="jump" href="#sample-dental" data-board="3">치과 편 스토리보드 보기 ↓</a></div></details>
 <p class="custom">원장님의 답변을 듣고 나서 대본을 씁니다.</p>
 </div>
 </div></section>
@@ -389,10 +431,8 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
 <input id="zoom" type="range" min="100" max="125" step="1" value="125" aria-describedby="zoom-help" aria-valuetext="125%">
 <p id="zoom-help"><span class="thought">왼쪽 점선 안이 오른쪽에 보입니다.</span> <span class="thought">배율과 자막 위치는 이 영상의 편집 예시입니다.</span></p>
 </div></div>
-<div class="sheet" id="sample">
-<div class="strip"><span>안과 편 · 스토리보드 예시</span><h3>백내장 수술, 서두를까요? 더 기다릴까요?</h3></div>
-<div class="one-take">
-<div class="angle"><svg class="frame" role="img" aria-label="머리 위와 양옆이 넉넉하고 허리까지 보이는 원본" viewBox="0 0 108 192" xmlns="http://www.w3.org/2000/svg"><rect width="108" height="192" fill="#ece4d6"/>
+<div class="sheet" id="sample" role="region" aria-label="진료과별 스토리보드 예시" aria-roledescription="캐러셀" tabindex="-1">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg"><defs><g id="doctor-art"><rect width="108" height="192" fill="#ece4d6"/>
 <path d="M0 0h24v140H0z" fill="#fbf7eb"/><path d="M5 0v140m7-140v140m7-140v140" stroke="#eee8dc" stroke-width="2"/>
 <path d="M80 0h28v135H80z" fill="#d6c4ae"/>
 <path d="M84 0v135m0-116h24m-24 37h24m-24 35h24m-24 31h24" fill="none" stroke="#c3ad92" stroke-width="2"/>
@@ -411,16 +451,168 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
 <g transform="translate(0 -7)"><path d="M24 106q-7 22 1 25 8 3 18-19l-8-5-5 7M84 106q7 22-1 25-8 3-18-19l8-5 5 7" fill="#faf8ee"/>
 <path d="M35 106l-1-7q-2-8 1-7l5 7 6-5q3 0 1 3l-5 8-2 4zM73 106l1-7q2-8-1-7l-5 7-6-5q-3 0-1 3l5 8 2 4z" fill="#f2bd95"/>
 <path d="M33 106l10 6m32-6-10 6" stroke-width="2" stroke="#3e4f5b"/></g>
-</g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/><path fill="none" stroke="#21221e" stroke-width=".55" opacity=".24" d="M36 0v192M72 0v192M0 64h108M0 128h108"/></svg><div><h4>정면 고정</h4><p>처음부터 끝까지 이 구도 그대로 말씀해 주세요.</p></div></div>
-<div class="lines"><h4>원장님께 여쭤볼 내용</h4>
-<p><span class="thought">백내장 수술을 빨리 하는 게 좋다는 얘기도, 최대한 늦추라는 얘기도 들은 분이 계세요.</span> <span class="thought">이분이 진료실에 오시면 먼저 뭘 여쭤보세요?</span></p>
-<p>그 답과 검사 결과를 놓고, 수술을 권할 때와 더 지켜볼 때를 나눠 설명해 주실 수 있을까요?</p>
-<p>오늘은 기다려 보기로 했다면, 다음에 어떤 변화가 생겼을 때 다시 오시라고 말씀하세요?</p></div>
-<div class="edit-notes"><h4>라스트아더 편집 메모</h4>
-<p>첫 화면에 ‘빨리 하라는데’와 ‘최대한 늦추라는데’ 두 줄로 띄웁니다.</p>
-<p><span class="thought">원장님이 두 경우를 가르는 기준을 말씀하실 때 얼굴을 살짝 확대합니다.</span> <span class="thought">결정에 영향을 주는 조건은 자막에도 그대로 남깁니다.</span></p>
-<p>마지막에는 기다리기로 한 분께 원장님이 해주신 당부를 담습니다.</p></div>
-</div></div>
+</g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/></g></defs></svg>
+<div class="story-nav" hidden><button type="button" aria-label="이전 스토리보드" data-step="-1" aria-controls="story-list"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div aria-live="polite" aria-atomic="true"><div class="story-count">01 / 04</div><strong>안과 편</strong></div><button type="button" aria-label="다음 스토리보드" data-step="1" aria-controls="story-list"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+<div id="story-list">
+<article class="story" data-dept="안과" aria-label="1 / 4, 안과 편">
+<div class="story-top"><b>안과 편 · </b>스토리보드 예시 <span>35초</span></div>
+<h3>백내장 수술, <span>서두를까요? 더 기다릴까요?</span></h3>
+<p class="shoot">휴대폰은 정면에 고정하고 말씀만 해 주세요.<br> 화면 확대와 자막은 라스트아더가 맡습니다.</p>
+<div class="sequence">
+<div class="beat">
+<div class="timing"><span>00–05초</span> 수술 시기</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1) translate(-54 -64)"/><rect x="20.0" y="6" width="68" height="20" rx="5" fill="#262520"/><text x="54" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="white">백내장 수술</text>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">빨리 할까요?</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">더 기다릴까요?</text>
+</svg>
+<div class="prompt"><h4>첫 화면 문구 예시</h4><p>백내장 수술, 어디선 빨리 하라는데 어디선 최대한 늦추래요.</p></div>
+<div class="cut"><h4>편집 메모</h4><p>서로 다른 두 조언을 차례로 띄우고 원장님의 첫 질문으로 이어갑니다.</p></div>
+</div>
+<div class="beat">
+<div class="timing"><span>05–23초</span> 판단 기준</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1.23) translate(-54 -64)"/>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">수술을 권할 때</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">기다려 볼 때</text>
+</svg>
+<div class="prompt"><h4>원장님께 드릴 질문</h4><p>검사 결과가 비슷한 두 분이라도 한 분께만 수술을 권할 수 있나요? 어떤 대답을 들으면 판단이 달라지는지 들려주세요.</p></div>
+<div class="cut"><h4>편집 메모</h4><p>화면을 살짝 당기고 두 분의 답변 중 결정에 영향을 준 말만 나란히 보여줍니다.</p></div>
+</div>
+<div class="beat">
+<div class="timing"><span>23–35초</span> 다음 진료</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1.09) translate(-54 -64)"/>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">다음 예약일</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">전이라도?</text>
+</svg>
+<div class="prompt"><h4>원장님께 드릴 질문</h4><p>오늘은 기다려 보자고 하셨다면요. 어떤 변화가 생기면 예약 날짜까지 기다리지 말고 다시 오시라고 하세요?</p></div>
+<div class="cut"><h4>편집 메모</h4><p>원장님이 짚어 주신 변화와 그때 어떻게 해야 하는지를 한 화면에 남깁니다.</p></div>
+</div>
+</div></article>
+<article class="story" id="sample-ortho" data-dept="정형외과" aria-label="2 / 4, 정형외과 편">
+<div class="story-top"><b>정형외과 편 · </b>스토리보드 예시 <span>35초</span></div>
+<h3>디스크가 터졌다는데, <span>물리치료를 더 받아도 될까요?</span></h3>
+<p class="shoot">휴대폰은 정면에 고정하고 말씀만 해 주세요.<br> 화면 확대와 자막은 라스트아더가 맡습니다.</p>
+<div class="sequence">
+<div class="beat">
+<div class="timing"><span>00–05초</span> 남은 증상</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1) translate(-54 -64)"/><rect x="20.0" y="6" width="68" height="20" rx="5" fill="#262520"/><text x="54" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="white">허리 디스크</text>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">통증은 줄어도</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">발가락은 저려요</text>
+</svg>
+<div class="prompt"><h4>첫 화면 문구 예시</h4><p>물리치료 받으면 그때뿐이에요. 발가락도 아직 저린데 더 받아 봐도 될까요?</p></div>
+<div class="cut"><h4>편집 메모</h4><p>잠시 나아진 통증과 여전히 남은 저림을 두 줄로 구분합니다.</p></div>
+</div>
+<div class="beat">
+<div class="timing"><span>05–23초</span> 판단 기준</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1.23) translate(-54 -64)"/>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">지난 진료와</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">달라진 점은?</text>
+</svg>
+<div class="prompt"><h4>원장님께 드릴 질문</h4><p>지난번에도 오늘도 똑같이 “저려요”라고 하시면, 실제로 나아졌는지 알아보려고 어떤 질문을 더 하세요?</p></div>
+<div class="cut"><h4>편집 메모</h4><p>원장님이 환자에게 직접 건네는 질문을 크게 띄우고, 답에 따라 무엇이 달라지는지 짚습니다.</p></div>
+</div>
+<div class="beat">
+<div class="timing"><span>23–35초</span> 치료 방향</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1.09) translate(-54 -64)"/>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">언제 수술 얘기를</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">꺼내시나요?</text>
+</svg>
+<div class="prompt"><h4>원장님께 드릴 질문</h4><p>물리치료를 좀 더 해 보자고 하셨다가 먼저 수술 얘기를 꺼내실 때가 있나요? 그때는 뭐가 달라진 건가요?</p></div>
+<div class="cut"><h4>편집 메모</h4><p>수술을 논의하는 조건과 이유를 함께 남겨, 저림 한 가지로 결론이 난 것처럼 보이지 않게 합니다.</p></div>
+</div>
+</div></article>
+<article class="story" id="sample-derm" data-dept="피부과" aria-label="3 / 4, 피부과 편">
+<div class="story-top"><b>피부과 편 · </b>스토리보드 예시 <span>35초</span></div>
+<h3>흉터 시술 뒤에 여드름이 났어요. <span>다음 예약까지 기다려도 될까요?</span></h3>
+<p class="shoot">휴대폰은 정면에 고정하고 말씀만 해 주세요.<br> 화면 확대와 자막은 라스트아더가 맡습니다.</p>
+<div class="sequence">
+<div class="beat">
+<div class="timing"><span>00–05초</span> 예약 사이</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1) translate(-54 -64)"/><path d="M24 16H85" stroke="#555047" stroke-width="1.5" stroke-dasharray="2 2"/><circle cx="54" cy="16" r="4" fill="#d45930"/><rect x="4.0" y="6" width="42" height="20" rx="5" fill="#262520"/><text x="25" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="white">첫 시술</text><rect x="62.0" y="6" width="42" height="20" rx="5" fill="#262520"/><text x="83" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="white">다음 예약</text>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">다음 시술 전에</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">또 올라왔어요</text>
+</svg>
+<div class="prompt"><h4>첫 화면 문구 예시</h4><p>흉터 시술 한 번 받고 여드름이 또 났어요. 다음 예약일까지 그냥 둬도 돼요?</p></div>
+<div class="cut"><h4>편집 메모</h4><p>달력에 첫 시술과 다음 예약을 표시하고 그사이에 여드름이 올라온 상황을 보여줍니다.</p></div>
+</div>
+<div class="beat">
+<div class="timing"><span>05–23초</span> 일정 결정</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1.23) translate(-54 -64)"/>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">그대로 진행?</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">일정 변경?</text>
+</svg>
+<div class="prompt"><h4>원장님께 드릴 질문</h4><p>이런 전화를 받으면 뭐부터 확인하세요? 그 답에 따라 예약대로 진행할 때와 시술을 미룰 때를 나눠 설명해 주세요.</p></div>
+<div class="cut"><h4>편집 메모</h4><p>달력의 같은 날짜에서 두 갈래로 화면을 나누고, 각각의 판단 기준을 붙입니다.</p></div>
+</div>
+<div class="beat">
+<div class="timing"><span>23–35초</span> 다음 계획</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1.09) translate(-54 -64)"/>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">미룬다면</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">그사이에는?</text>
+</svg>
+<div class="prompt"><h4>원장님께 드릴 질문</h4><p>날짜를 미루면 그동안 뭘 해야 할지 막막하잖아요. 다음에 무엇을 보고 흉터 치료를 다시 시작할지 어떻게 설명해 주세요?</p></div>
+<div class="cut"><h4>편집 메모</h4><p>그사이 할 일과 다음 진료에서 확인할 점을 순서대로 띄웁니다.</p></div>
+</div>
+</div></article>
+<article class="story" id="sample-dental" data-dept="치과" aria-label="4 / 4, 치과 편">
+<div class="story-top"><b>치과 편 · </b>스토리보드 예시 <span>35초</span></div>
+<h3>충치가 6개, 3개, 2개. <span>치과마다 왜 다를까요?</span></h3>
+<p class="shoot">휴대폰은 정면에 고정하고 말씀만 해 주세요.<br> 화면 확대와 자막은 라스트아더가 맡습니다.</p>
+<div class="sequence">
+<div class="beat">
+<div class="timing"><span>00–05초</span> 세 곳의 진단</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1) translate(-54 -64)"/><rect x="10.0" y="6" width="26" height="20" rx="5" fill="#262520"/><text x="23" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="white">6</text><rect x="41.0" y="6" width="26" height="20" rx="5" fill="#262520"/><text x="54" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="white">3</text><rect x="72.0" y="6" width="26" height="20" rx="5" fill="#262520"/><text x="85" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="white">2</text>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">충치가 몇 개죠?</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">6개 · 3개 · 2개</text>
+</svg>
+<div class="prompt"><h4>첫 화면 문구 예시</h4><p>첫 치과에선 여섯 개, 다음은 세 개, 여긴 두 개래요. 어디 말이 맞아요?</p></div>
+<div class="cut"><h4>편집 메모</h4><p>세 숫자를 차례로 띄웁니다. 어느 숫자에도 정답 표시를 하지 않습니다.</p></div>
+</div>
+<div class="beat">
+<div class="timing"><span>05–23초</span> 치아별 판단</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1.23) translate(-54 -64)"/>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">지금 치료할 치아</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">더 지켜볼 치아</text>
+</svg>
+<div class="prompt"><h4>원장님께 드릴 질문</h4><p>원장님이라면 사진에서 어느 부분을 짚어 주실 건가요? 오늘 치료할 치아와 더 지켜볼 치아를 환자분이 직접 구별할 수 있게 설명해 주세요.</p></div>
+<div class="cut"><h4>편집 메모</h4><p>원장님이 설명한 부분을 치아 그림 위에 표시합니다. 그림은 라스트아더가 준비합니다.</p></div>
+</div>
+<div class="beat">
+<div class="timing"><span>23–35초</span> 비교할 기록</div>
+<svg class="still" aria-hidden="true" viewBox="0 0 108 192">
+<use href="#doctor-art" transform="translate(54 64) scale(1.09) translate(-54 -64)"/>
+<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
+<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">다음번엔 뭘</text>
+<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">비교하나요?</text>
+</svg>
+<div class="prompt"><h4>원장님께 드릴 질문</h4><p>오늘은 지켜보자고 한 치아가 있잖아요. 나중에 환자분과 같이 보려고 어떤 기록을 남기세요? 무엇이 달라지면 치료를 권하시나요?</p></div>
+<div class="cut"><h4>편집 메모</h4><p>오늘과 다음 진료를 같은 위치의 그림으로 연결합니다. 비교할 지점을 한 곳씩 강조합니다.</p></div>
+</div>
+</div></article>
+</div>
+<div class="story-foot" hidden><button type="button" aria-label="이전 스토리보드" data-step="-1" aria-controls="story-list"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>치과 편</span></button><div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div><button type="button" aria-label="다음 스토리보드" data-step="1" aria-controls="story-list"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>정형외과 편</span></button></div>
+</div>
 <p class="board-note"><span class="thought">대본을 외우거나 한 번에 다 말씀하실 필요는 없어요.</span> <span class="thought"><span class="phrase">말이 꼬이면 녹화는 켜 둔 채</span> <span class="phrase">잠깐 쉬었다가 그 문장부터 다시 말씀해 주세요.</span></span> <span class="thought">중간에 쉬거나 다시 말한 부분은 저희가 편집합니다.</span></p>
 <details class="tips"><summary>촬영 전 휴대폰 설정과 테스트 방법</summary>
 <div><p><strong>카메라</strong> <span class="thought">렌즈를 닦고 기본 카메라의 일반 동영상 모드를 켜세요.</span> <span class="thought">세로 9:16, 기본 1배 렌즈로 찍습니다.</span> <span class="thought">가능하면 4K 30fps, 지원하지 않으면 1080p 30fps로 설정해 주세요.</span> <span class="thought">필터와 인물 배경 흐림은 꺼 주세요.</span></p>
@@ -435,7 +627,7 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
 <ol>
 <li><h3>카톡으로 신청해 주세요.</h3><p><span class="thought"><span class="phrase">병원명과 함께 신청 메시지를 보내주시면</span> <span class="phrase">촬영 전 인터뷰지를 먼저 보내드립니다.</span></span></p></li>
 <li><h3>카톡으로 사전 인터뷰를 진행합니다.</h3><p><span class="thought">편한 시간에 짧게 답해 주세요.</span> <span class="thought">보내주신 답변을 읽고, 원장님이 진료할 때 중요하게 생각하시는 점을 카톡으로 더 여쭤봅니다.</span> <span class="thought">인터뷰 내용과 영상 공개 범위를 확인한 뒤 함께할 병원 세 곳을 정합니다.</span></p></li>
-<li><h3>네 편의 스토리보드를 보내드립니다.</h3><p><span class="thought">인터뷰를 바탕으로 원장님과 주제를 정합니다.</span> <span class="thought">각 영상에서 하실 말씀과 휴대폰을 놓을 위치를 그림과 함께 정리해 카톡으로 보내드립니다.</span></p><a class="jump" href="#storyboard">스토리보드 예시 보기 ↑</a></li>
+<li><h3>네 편의 스토리보드를 보내드립니다.</h3><p><span class="thought">인터뷰를 바탕으로 원장님과 주제를 정합니다.</span> <span class="thought">각 영상에서 하실 말씀과 휴대폰을 놓을 위치를 그림과 함께 정리해 카톡으로 보내드립니다.</span></p><a class="jump" href="#sample" data-board="0">스토리보드 예시 보기 ↑</a></li>
 <li><h3>병원에서 직접 찍은 원본을 보내주세요.</h3><p><span class="thought">휴대폰을 한 번만 세팅해 두면 한 자리에서 네 편을 모두 촬영하실 수 있습니다.</span> <span class="thought">원본 파일을 공유할 수 있는 링크를 카톡으로 보내주세요.</span></p></li>
 <li><h3>편집본은 공유 드라이브로 전달 드립니다.</h3><p><span class="thought"><span class="phrase">구글 드라이브로 편집본을 전달드리면</span> <span class="phrase">최종 컨펌을 해주세요.</span></span> <span class="thought">확인이 끝나면 완성입니다!</span></p></li>
 </ol></div></section>
@@ -449,6 +641,68 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
 <footer class="wrap"><a href="#top">© LAST ARDOR</a><a href="https://www.instagram.com/lastardor.official/" target="_blank" rel="noopener noreferrer">@lastardor.official</a></footer>
 <div class="fixed" hidden><a class="cta" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener noreferrer"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C5.9 2 1 5.87 1 10.6c0 3 2 5.68 5.1 7.2L5 21.6q-.14.8.7.42l4.64-2.99q.82.1 1.66.1c6.1 0 11-3.82 11-8.53S18.1 2 12 2Z"/></svg>카톡으로 무료 4편 신청하기<svg class="arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
 <script>
+(()=>{
+ const deck=document.querySelector('#sample'),list=deck.querySelector('#story-list');
+ const cards=Array.from(list.querySelectorAll('.story')),n=cards.length;
+ const nav=deck.querySelector('.story-nav'),foot=deck.querySelector('.story-foot');
+ const paths=cards.map(card=>'#'+(card.id||deck.id));
+ let current=0,start=null;
+ function show(index,step=0){
+   current=(index+n)%n;
+   const card=cards[current];
+   cards.forEach(c=>{c.hidden=c!==card;c.classList.remove('enter')});
+   if(step){card.style.setProperty('--enter-offset',step>0?'12px':'-12px');card.classList.add('enter')}
+   nav.querySelector('strong').textContent=card.dataset.dept+' 편';
+   nav.querySelector('.story-count').textContent=String(current+1).padStart(2,'0')+' / '+String(n).padStart(2,'0');
+   foot.querySelectorAll('.dots span').forEach((el,i)=>el.classList.toggle('current',current===i));
+   deck.querySelectorAll('button[data-step]').forEach(button=>{
+     const dir=Number(button.dataset.step),name=cards[(current+dir+n)%n].dataset.dept+' 편';
+     const label=button.querySelector('span');
+     if(label)label.textContent=name;
+     button.setAttribute('aria-label',(dir<0?'이전':'다음')+' 스토리보드, '+name)
+   });
+ }
+ function topOfDeck(focus=false){
+   if(focus)deck.focus({preventScroll:true});
+   deck.scrollIntoView({block:'start',behavior:'instant'})
+ }
+ function move(step,fromBottom=false){
+   show(current+step,step);
+   history.replaceState(null,'',paths[current]);
+   if(fromBottom||deck.getBoundingClientRect().top< -35)topOfDeck(fromBottom);
+ }
+ function restore(){
+   const i=paths.indexOf(location.hash);
+   if(i<0)return;
+   show(i);topOfDeck()
+ }
+ deck.classList.add('ready');nav.hidden=foot.hidden=false;
+ show(Math.max(0,paths.indexOf(location.hash)));
+ if(paths.includes(location.hash))window.addEventListener('load',restore,{once:true});
+ window.addEventListener('hashchange',restore);
+ document.querySelectorAll('a[data-board]').forEach(a=>a.addEventListener('click',e=>{
+   if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
+   e.preventDefault();show(Number(a.dataset.board));
+   if(location.hash!==paths[current])history.pushState(null,'',paths[current]);
+   topOfDeck(true)
+ }));
+ deck.querySelectorAll('button[data-step]').forEach(b=>b.addEventListener('click',()=>move(Number(b.dataset.step),foot.contains(b))));
+ deck.addEventListener('keydown',e=>{
+   if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+   if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();move(e.key==='ArrowRight'?1:-1,foot.contains(e.target))}
+ });
+ list.addEventListener('touchstart',e=>{
+   const t=e.touches[0];start=e.touches.length===1?[t.clientX,t.clientY]:null
+ },{passive:true});
+ list.addEventListener('touchcancel',()=>{start=null},{passive:true});
+ list.addEventListener('touchend',e=>{
+   if(!start)return;
+   const [x,y]=start,t=e.changedTouches[0];start=null;
+   const dx=t.clientX-x,dy=t.clientY-y;
+   if(Math.abs(dx)>52&&Math.abs(dx)>Math.abs(dy)*1.8&&!window.getSelection()?.toString())move(dx<0?1:-1)
+ },{passive:true})
+})();
+
 const zoom = document.getElementById('zoom');
 function demoZoom(){
   const scale = Number(zoom.value)/100;
