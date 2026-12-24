@@ -288,6 +288,23 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
  .sheet .story.enter{animation:story-in .22s ease-out both}
  @keyframes story-in{from{opacity:.52;transform:translateX(var(--enter-offset))}to{opacity:1;transform:translateX(0)}}
 }
+
+.episodes .follow{font-weight:450;line-height:1.65;color:#454139}
+.examples blockquote{line-height:1.58}
+.story h3 .phrase{display:inline-block;max-width:100%;vertical-align:top}
+.story .shoot{color:#5a544c;text-wrap:pretty}
+.prompt p .thought{text-wrap:pretty}
+.prompt p .thought+.thought{margin-top:.62em}
+.prompt p{font-weight:550}
+.backstage{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:baseline;margin-top:23px;padding-top:19px;border-top:1px solid #d1cabc}
+.backstage h4{color:#923717;letter-spacing:-.035em;font-size:.94rem;margin:0}
+.backstage p{color:#413d35;font-size:.97rem;line-height:1.6;text-wrap:pretty}
+@media(max-width:980px){
+.story h3 .phrase{display:block}
+.backstage{display:block;margin-top:19px;padding-top:16px}
+.backstage h4{margin-bottom:6px}
+}
+
 </style>
 </head>
 <body id="top">
@@ -336,29 +353,33 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
 <section class="examples light" id="topics"><div class="wrap pair">
 <div><p class="tag">진료과별 숏폼 기획 예시</p>
 <h2>“이 원장님한테 한번<br>진료받아 보고 싶다.”</h2>
-<p><span class="thought"><span class="phrase">환자분이 영상을 보고</span> <span class="phrase">이런 생각을 하셨으면 합니다.</span></span></p>
-<p><span class="thought"><span class="phrase">백내장 수술을 언제 받아야 할지</span> <span class="phrase">고민하는 글을 읽고,</span> <span class="phrase">원장님께 드리고 싶은 질문이 생겼습니다.</span></span></p>
-<blockquote><span class="thought"><span class="phrase">“원장님은 어떤 분께 수술을 권하고,</span> <span class="phrase">어떤 분께는 더 기다려 보자고 하세요?”</span></span></blockquote>
-<p><span class="thought"><span class="phrase">그 이유를 듣다 보면,</span> <span class="phrase">내가 이 병원에 갔을 때</span> <span class="phrase">원장님이 무엇부터 살펴보실지 그려지거든요.</span></span></p>
+<p><span class="thought">백내장 수술을 두고 두 병원에서<br>서로 다른 얘기를 들었다면 어떨까요?</span></p>
+<p>다음 병원에 가기 전에 저는 그 원장님이<br>이럴 때 어떻게 하시는지 궁금할 것 같습니다.</p>
+<blockquote>“수술하러 오신 분을 말리신 적이 있나요?<br>반대로 더 기다리겠다는 분께<br>먼저 수술을 권한 적은요?”</blockquote>
+<p><span class="thought">그날 환자분이 뭐라고 하셨는지,<br>그 말에 원장님은 뭐라고 답하셨는지.</span><span class="thought">그 대화가 영상에 담기면 내가 그 진료실에 앉았을 때도 어떤 얘기를 나눌지 그려집니다.</span></p>
 </div>
 <div class="episodes">
-<details open name="episode"><summary><span>01</span><b><small>안과</small><span class="phrase">백내장 수술, 빨리 하라는 사람도 있고</span> <span class="phrase">최대한 늦추라는 사람도 있어요</span></b></summary>
-<div><p class="origin"><span class="thought"><span class="phrase">백내장이 진행 중인데</span> <span class="phrase">수술을 서두르라는 말과 늦추라는 말을</span> <span class="phrase">모두 듣고 언제 결정해야 할지 물었습니다.</span></span></p>
-<p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">원장님이 오늘 수술을 권할 때와</span> <span class="phrase">다음 진료까지 기다려 보자고 할 때,</span> <span class="phrase">결정에 가장 큰 영향을 주는 건 뭔가요?</span></span></p>
-<p class="follow"><span class="thought"><span class="phrase">기다려도 된다고 말씀하실 땐,</span> <span class="phrase">어떤 변화가 생기면 예약일 전이라도</span> <span class="phrase">다시 오시라고 하세요?</span></span></p><a class="jump" href="#sample" data-board="0">안과 편 스토리보드 보기 ↓</a></div></details>
-<details name="episode"><summary><span>02</span><b><small>정형외과</small><span class="phrase">디스크가 터졌는데</span> <span class="phrase">물리치료를 더 받아 봐도 될까요?</span></b></summary>
-<div><p class="origin"><span class="thought"><span class="phrase">물리치료를 받으면 잠시 나아졌다가</span> <span class="phrase">다시 아프고, 발가락 저림도 남아 있었습니다.</span></span> <span class="thought"><span class="phrase">수술을 피하고 싶지만</span> <span class="phrase">이렇게 계속 치료해도 될지 고민한 글입니다.</span></span></p>
-<p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">다음 진료 때도 발가락이 저리다고 하시면,</span> <span class="phrase">지난번과 무엇을 비교해 보세요?</span></span></p>
-<p class="follow"><span class="thought"><span class="phrase">어떤 변화가 생기면</span> <span class="phrase">물리치료를 더 해 보자던 원장님도</span> <span class="phrase">수술 얘기를 꺼내시나요?</span></span></p><a class="jump" href="#sample-ortho" data-board="1">정형외과 편 스토리보드 보기 ↓</a></div></details>
-<details name="episode"><summary><span>03</span><b><small>피부과</small><span class="phrase">흉터 시술 후 다시 난 여드름,</span> <span class="phrase">다음 시술까지 그냥 둬도 될까요?</span></b></summary>
-<div><p class="origin"><span class="thought"><span class="phrase">한동안 잠잠했던 여드름이</span> <span class="phrase">첫 흉터 시술 후 다시 올라왔습니다.</span></span> <span class="thought"><span class="phrase">두 번째 시술에 지장이 갈까 봐</span> <span class="phrase">그사이 여드름을 어떻게 관리할지 물었습니다.</span></span></p>
-<p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">이미 다음 시술 날짜가 잡혀 있다면,</span> <span class="phrase">예정대로 진행할지 미룰지</span> <span class="phrase">무엇을 보고 정하세요?</span></span></p>
-<p class="follow"><span class="thought"><span class="phrase">시술을 미루기로 했다면,</span> <span class="phrase">그사이에 어떤 치료를 하고</span> <span class="phrase">언제 흉터 치료를 다시 시작할지</span> <span class="phrase">어떻게 설명하세요?</span></span></p><a class="jump" href="#sample-derm" data-board="2">피부과 편 스토리보드 보기 ↓</a></div></details>
-<details name="episode"><summary><span>04</span><b><small>치과</small><span class="phrase">충치가 첫 치과에선 6개,</span> <span class="phrase">두 번째는 3개, 세 번째는 2개였어요</span></b></summary>
-<div><p class="origin"><span class="thought"><span class="phrase">지인이 세 곳에서 서로 다른 진단을 받고</span> <span class="phrase">처음 방문한 치과에서 치료하려 한다며,</span> <span class="phrase">왜 충치 개수가 다르고</span> <span class="phrase">어디로 가야 할지 물었습니다.</span></span></p>
-<p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">원장님이라면 환자분과 사진을 보면서</span> <span class="phrase">지금 치료할 치아와 더 지켜볼 치아를</span> <span class="phrase">어떻게 구분해 보여주세요?</span></span></p>
-<p class="follow"><span class="thought"><span class="phrase">지켜보기로 한 치아는</span> <span class="phrase">다음에 뭘 비교할 수 있도록</span> <span class="phrase">오늘 어떤 기록을 남겨 두세요?</span></span></p><a class="jump" href="#sample-dental" data-board="3">치과 편 스토리보드 보기 ↓</a></div></details>
-<p class="custom">원장님의 답변을 듣고 나서 대본을 씁니다.</p>
+<details open name="episode"><summary><span>01</span><b><small>안과</small><span class="phrase">백내장 수술, 한쪽은 하라는데</span> <span class="phrase">다른 쪽은 기다리래요.</span></b></summary>
+<div><p class="origin">밤에 운전하기가 힘들어 가족 모임까지 빠진 분이 있습니다. 그런데 운전을 그만두고 나니 요즘은 딱히 불편할 일이 없습니다.</p>
+<p class="interview"><strong>원장님께 먼저 여쭤봅니다</strong>“불편한 게 없다고 하신 분께 한 번 더 여쭤봤다가, 수술에 대한 생각이 바뀐 적 있으세요?”</p>
+<p class="follow">수술을 미뤄도 되겠다고 생각했던 원장님이 어떤 대답에 다시 귀를 기울였는지 담습니다.</p>
+<a class="jump" href="#sample" data-board="0">안과 편 스토리보드 보기 ↓</a></div></details>
+<details name="episode"><summary><span>02</span><b><small>정형외과</small><span class="phrase">허리 디스크 수술 날짜를 잡고 나니</span> <span class="phrase">다리가 덜 아파요.</span></b></summary>
+<div><p class="origin">수술을 기다리던 사이 통증이 줄었습니다. 이대로 받자니 필요 없는 수술일까 걱정되고, 취소하자니 다시 아플까 겁납니다.</p>
+<p class="interview"><strong>원장님께 먼저 여쭤봅니다</strong>“원장님이 직접 수술 날짜까지 잡아 주셨다가, 먼저 계획을 바꾸자고 하신 적도 있나요?”</p>
+<p class="follow">환자가 지난 진료 때 털어놓은 불편을 원장님이 기억하고, 오늘은 어떤지 다시 묻는 장면을 담습니다.</p>
+<a class="jump" href="#sample-ortho" data-board="1">정형외과 편 스토리보드 보기 ↓</a></div></details>
+<details name="episode"><summary><span>03</span><b><small>피부과</small><span class="phrase">여드름 때문에 갔는데</span> <span class="phrase">흉터 상담만 받고 왔어요.</span></b></summary>
+<div><p class="origin">환자는 자꾸 올라오는 여드름이 고민이었습니다. 정작 상담을 마치고 보니 어떤 시술을 받을지는 알겠는데, 자기 고민은 어떻게 되는지 알 수 없었습니다.</p>
+<p class="interview"><strong>원장님께 먼저 여쭤봅니다</strong>“원장님 눈에 먼저 들어온 곳과 환자가 가장 신경 쓰는 곳이 달라서, 처음 제안한 시술을 뺀 적도 있으세요?”</p>
+<p class="follow">환자가 고개를 갸웃할 때 원장님이 어떤 말로 다시 묻고, 답을 듣고 나서 제안을 어떻게 고치는지 보여드립니다.</p>
+<a class="jump" href="#sample-derm" data-board="2">피부과 편 스토리보드 보기 ↓</a></div></details>
+<details name="episode"><summary><span>04</span><b><small>치과</small><span class="phrase">두 곳 다 충치가 네 개라는데</span> <span class="phrase">치료할 이가 달라요.</span></b></summary>
+<div><p class="origin">두 치과가 짚은 네 개 중 두 개의 위치가 달랐습니다. 멀쩡한 이를 깎을까 봐, 정작 치료할 이를 놓칠까 봐 양쪽 다 걱정됩니다.</p>
+<p class="interview"><strong>원장님께 먼저 여쭤봅니다</strong>“원장님이 치료하지 않겠다고 한 치아를 다른 치과에선 치료하라고 했다면, 환자분께 뭘 보여주시겠어요?”</p>
+<p class="follow">의견이 갈린 치아 하나를 놓고 원장님이 망설이는 환자에게 설명하는 모습을 그대로 담습니다.</p>
+<a class="jump" href="#sample-dental" data-board="3">치과 편 스토리보드 보기 ↓</a></div></details>
+<p class="custom">진료실 대화는 기획을 위해 재구성한 예시입니다. 실제 대본은 원장님과 인터뷰한 뒤, 평소 진료 방식과 말투에 맞춰 씁니다.</p>
 </div>
 </div></section>
 <section class="board" id="storyboard" aria-labelledby="board-title">
@@ -422,7 +443,7 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
 <path d="M33 106l10 6m32-6-10 6" stroke-width="2" stroke="#3e4f5b"/></g>
 </g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/></g><g fill="#fffdf5" font-size="7.5" text-anchor="middle" font-weight="800" letter-spacing="-.25">
  <rect x="9" y="116" width="83" height="21" rx="3" fill="#131412" fill-opacity=".92"/>
- <text x="50.5" y="124.5">백내장 수술</text><text x="50.5" y="133.6">언제가 좋을까요?</text></g><g fill="#fffdf5" stroke="#fffdf5" stroke-width="1.1" stroke-linecap="round"><path stroke="none" d="M0 145h108v47H0z" fill="#181715" opacity=".48"/>
+ <text x="50.5" y="124.5">눈 때문에 요즘</text><text x="50.5" y="133.6">그만둔 일은요?</text></g><g fill="#fffdf5" stroke="#fffdf5" stroke-width="1.1" stroke-linecap="round"><path stroke="none" d="M0 145h108v47H0z" fill="#181715" opacity=".48"/>
 <circle cx="100" cy="103" r="4" fill="none"/><path d="M100 121l-4-4q-2.5-4 1-5 2-.4 3 1 1-1.4 3-1 3.5 1 1 5z" fill="none"/>
 <path d="M96 131q0-3.7 4-3.7t4 3.7q0 4-4 4l-3 1 .5-2q-1.5-.6-1.5-3zm.5 11h7v8l-3.5-2-3.5 2z" fill="none"/>
 <circle cx="12" cy="158" r="4" fill="none"/><path d="M20 158h27M8 169h61M8 175h42" stroke-width="2.1" opacity=".8"/></g></svg></div>
@@ -455,165 +476,171 @@ main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow
 <div class="story-nav" hidden><button type="button" aria-label="이전 스토리보드" data-step="-1" aria-controls="story-list"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div aria-live="polite" aria-atomic="true"><div class="story-count">01 / 04</div><strong>안과 편</strong></div><button type="button" aria-label="다음 스토리보드" data-step="1" aria-controls="story-list"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
 <div id="story-list">
 <article class="story" data-dept="안과" aria-label="1 / 4, 안과 편">
-<div class="story-top"><b>안과 편 · </b>스토리보드 예시 <span>35초</span></div>
-<h3>백내장 수술, <span>서두를까요? 더 기다릴까요?</span></h3>
-<p class="shoot">휴대폰은 정면에 고정하고 말씀만 해 주세요.<br> 화면 확대와 자막은 라스트아더가 맡습니다.</p>
+<div class="story-top"><b>안과 편 · </b>진료실 대화 예시 <span>35초</span></div>
+<h3><span class="phrase">“요즘은 괜찮아요.</span> <span class="phrase">밤엔 운전을 안 하니까요.”</span></h3>
+<p class="shoot">눈이 불편해서 포기한 일까지 들어보는 원장님</p>
 <div class="sequence">
 <div class="beat">
-<div class="timing"><span>00–05초</span> 수술 시기</div>
+<div class="timing"><span>00–06초</span> 다시 묻는 한마디</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1) translate(-54 -64)"/><rect x="20.0" y="6" width="68" height="20" rx="5" fill="#262520"/><text x="54" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="white">백내장 수술</text>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">빨리 할까요?</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">더 기다릴까요?</text>
+<use href="#doctor-art" transform="translate(54 64) scale(1.04) translate(-54 -64)"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">요즘은</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">괜찮으세요?</text>
 </svg>
-<div class="prompt"><h4>첫 화면 문구 예시</h4><p>백내장 수술, 어디선 빨리 하라는데 어디선 최대한 늦추래요.</p></div>
-<div class="cut"><h4>편집 메모</h4><p>서로 다른 두 조언을 차례로 띄우고 원장님의 첫 질문으로 이어갑니다.</p></div>
+<div class="prompt"><h4>원장님</h4><p><span class="thought">“요즘은 괜찮다고 하셨죠. 혹시 눈 때문에 아예 안 하게 된 일이 있으세요?”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>원장님 얼굴로 시작합니다. 질문이 끝나면 대답을 기다리듯 잠시 쉽니다.</p></div>
 </div>
 <div class="beat">
-<div class="timing"><span>05–23초</span> 판단 기준</div>
+<div class="timing"><span>06–17초</span> 그만둔 일</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1.23) translate(-54 -64)"/>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">수술을 권할 때</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">기다려 볼 때</text>
+<rect width="108" height="192" fill="#222e45"/>
+<circle cx="77" cy="24" r="10" fill="#fff1c2"/><circle cx="81" cy="21" r="9" fill="#222e45"/>
+<path d="M0 35h23v21h7V44h14v29h25V55h16V42h23v67H0" fill="#374766"/>
+<path d="M4 43h14M4 51h14M88 50h16M88 58h16M36 54h4" stroke="#ffd497" stroke-width="3" stroke-dasharray="3 3"/>
+<path d="M0 73h108v119H0z" fill="#191c28"/>
+<path d="M49 74L5 144M68 74l40 65" stroke="white" opacity=".55" stroke-width="2"/>
+<path d="M60 74l-6 52" stroke="#f6cf82" stroke-width="2" stroke-dasharray="9 7"/>
+<path d="M7 94l6-14h21l7 14v12H7Z" fill="#506283"/>
+<path d="M13 93h22l-4-10H17Z" fill="#253147"/>
+<g fill="#ffda9a"><circle cx="13" cy="99" r="16" opacity=".22"/><circle cx="34" cy="99" r="16" opacity=".22"/><circle cx="13" cy="99" r="5"/><circle cx="34" cy="99" r="5"/></g>
+<path d="M-5 179q56-29 118 0" fill="none" stroke="#555968" stroke-width="9"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">밤 운전도</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">저녁 모임도</text>
 </svg>
-<div class="prompt"><h4>원장님께 드릴 질문</h4><p>검사 결과가 비슷한 두 분이라도 한 분께만 수술을 권할 수 있나요? 어떤 대답을 들으면 판단이 달라지는지 들려주세요.</p></div>
-<div class="cut"><h4>편집 메모</h4><p>화면을 살짝 당기고 두 분의 답변 중 결정에 영향을 준 말만 나란히 보여줍니다.</p></div>
+<div class="prompt"><h4>환자 자막 → 원장님</h4><p><span class="thought">“밤에는 운전을 안 해요.”</span><span class="thought">“전에는 저녁에 어디 다니셨어요? 요즘도 거긴 가세요?”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>야간 도로 위에 ‘가족 모임도 몇 번 빠졌어요’라는 답을 자막으로 넣습니다.</p></div>
 </div>
 <div class="beat">
-<div class="timing"><span>23–35초</span> 다음 진료</div>
+<div class="timing"><span>17–35초</span> 수술을 놓고 나누는 말</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1.09) translate(-54 -64)"/>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">다음 예약일</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">전이라도?</text>
+<use href="#doctor-art" transform="translate(54 64) scale(1.12) translate(-54 -64)"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">다시 가고 싶은</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">저녁 모임</text>
 </svg>
-<div class="prompt"><h4>원장님께 드릴 질문</h4><p>오늘은 기다려 보자고 하셨다면요. 어떤 변화가 생기면 예약 날짜까지 기다리지 말고 다시 오시라고 하세요?</p></div>
-<div class="cut"><h4>편집 메모</h4><p>원장님이 짚어 주신 변화와 그때 어떻게 해야 하는지를 한 화면에 남깁니다.</p></div>
-</div>
-</div></article>
+<div class="prompt"><h4>원장님</h4><p><span class="thought">“다시 저녁 모임에 가고 싶으신 거죠? 그럼 밤에 운전하기 힘든 게 백내장 때문인지부터 볼게요. 수술해도 그 불편이 그대로일 것 같으면 저는 수술을 말려요.”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>다시 원장님 얼굴을 보여줍니다. 환자가 포기한 일과 수술 판단을 연결하는 대목에서 끝냅니다.</p></div>
+</div></div><div class="backstage"><h4>촬영 전 인터뷰에서</h4><p>수술을 권하는 쪽으로 마음이 바뀐 순간과, 반대로 수술을 원하셔도 만류했던 이유를 듣고 두 경우를 가르는 대목을 살립니다.</p></div></article>
 <article class="story" id="sample-ortho" data-dept="정형외과" aria-label="2 / 4, 정형외과 편">
-<div class="story-top"><b>정형외과 편 · </b>스토리보드 예시 <span>35초</span></div>
-<h3>디스크가 터졌다는데, <span>물리치료를 더 받아도 될까요?</span></h3>
-<p class="shoot">휴대폰은 정면에 고정하고 말씀만 해 주세요.<br> 화면 확대와 자막은 라스트아더가 맡습니다.</p>
+<div class="story-top"><b>정형외과 편 · </b>진료실 대화 예시 <span>35초</span></div>
+<h3><span class="phrase">“제가 수술하자고 했죠.</span> <span class="phrase">지금도 같은 생각인지 다시 볼게요.”</span></h3>
+<p class="shoot">본인이 내린 결정도 환자의 오늘에 맞춰 다시 보는 원장님</p>
 <div class="sequence">
 <div class="beat">
-<div class="timing"><span>00–05초</span> 남은 증상</div>
+<div class="timing"><span>00–06초</span> 수술을 앞두고</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1) translate(-54 -64)"/><rect x="20.0" y="6" width="68" height="20" rx="5" fill="#262520"/><text x="54" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="white">허리 디스크</text>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">통증은 줄어도</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">발가락은 저려요</text>
+<rect width="108" height="192" fill="#d7c6af"/><rect x="7" y="24" width="94" height="96" fill="#fffaf1" rx="6"/><path d="M7 31q0-7 7-7h80q7 0 7 7v16H7Z" fill="#b34024"/><g stroke="#443931" stroke-width="4" stroke-linecap="round"><path d="M26 18v14M82 18v14"/></g><circle cx="22" cy="58" r="2.5" fill="#817662"/><circle cx="22" cy="74" r="2.5" fill="#817662"/><circle cx="22" cy="90" r="2.5" fill="#817662"/><circle cx="22" cy="106" r="2.5" fill="#817662"/><circle cx="38" cy="58" r="2.5" fill="#817662"/><circle cx="38" cy="74" r="2.5" fill="#817662"/><circle cx="38" cy="90" r="2.5" fill="#817662"/><circle cx="38" cy="106" r="2.5" fill="#817662"/><circle cx="54" cy="58" r="2.5" fill="#817662"/><circle cx="54" cy="74" r="2.5" fill="#817662"/><circle cx="54" cy="90" r="2.5" fill="#817662"/><circle cx="54" cy="106" r="2.5" fill="#817662"/><circle cx="70" cy="58" r="2.5" fill="#817662"/><circle cx="70" cy="74" r="2.5" fill="#817662"/><circle cx="70" cy="90" r="2.5" fill="#817662"/><circle cx="70" cy="106" r="2.5" fill="#817662"/><circle cx="86" cy="58" r="2.5" fill="#817662"/><circle cx="86" cy="74" r="2.5" fill="#817662"/><circle cx="86" cy="90" r="2.5" fill="#817662"/><circle cx="86" cy="106" r="2.5" fill="#817662"/><circle cx="70" cy="90" r="8.5" fill="none" stroke="#c54121" stroke-width="3"/><path d="M0 171h108v21H0z" fill="#be9d7c"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">수술 날짜는</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">잡았는데…</text>
 </svg>
-<div class="prompt"><h4>첫 화면 문구 예시</h4><p>물리치료 받으면 그때뿐이에요. 발가락도 아직 저린데 더 받아 봐도 될까요?</p></div>
-<div class="cut"><h4>편집 메모</h4><p>잠시 나아진 통증과 여전히 남은 저림을 두 줄로 구분합니다.</p></div>
+<div class="prompt"><h4>환자 자막</h4><p><span class="thought">“선생님, 수술 날짜 잡을 때보다 다리가 훨씬 덜 아픈데요. 그래도 수술해요?”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>수술 예정일을 표시한 달력 위에 환자가 망설이는 말을 띄웁니다.</p></div>
 </div>
 <div class="beat">
-<div class="timing"><span>05–23초</span> 판단 기준</div>
+<div class="timing"><span>06–20초</span> 출근길을 기억한 원장님</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1.23) translate(-54 -64)"/>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">지난 진료와</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">달라진 점은?</text>
+<use href="#doctor-art" transform="translate(54 64) scale(1.18) translate(-54 -64)"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">지난번엔</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">출근길도 힘들었죠</text>
 </svg>
-<div class="prompt"><h4>원장님께 드릴 질문</h4><p>지난번에도 오늘도 똑같이 “저려요”라고 하시면, 실제로 나아졌는지 알아보려고 어떤 질문을 더 하세요?</p></div>
-<div class="cut"><h4>편집 메모</h4><p>원장님이 환자에게 직접 건네는 질문을 크게 띄우고, 답에 따라 무엇이 달라지는지 짚습니다.</p></div>
+<div class="prompt"><h4>원장님</h4><p><span class="thought">“지난번엔 다리가 아파서 출근길에 몇 번씩 차를 세우신다고 하셨죠. 오늘 여기까지는 어떻게 오셨어요?”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>‘오늘은 한 번도 안 쉬고 왔어요’라는 답을 자막으로 넣고, 잠깐 생각하는 표정을 남깁니다.</p></div>
 </div>
 <div class="beat">
-<div class="timing"><span>23–35초</span> 치료 방향</div>
+<div class="timing"><span>20–35초</span> 다시 판단하는 기준</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1.09) translate(-54 -64)"/>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">언제 수술 얘기를</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">꺼내시나요?</text>
+<use href="#doctor-art" transform="translate(54 64) scale(1.12) translate(-54 -64)"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">오늘 처음</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">뵀어도요?</text>
 </svg>
-<div class="prompt"><h4>원장님께 드릴 질문</h4><p>물리치료를 좀 더 해 보자고 하셨다가 먼저 수술 얘기를 꺼내실 때가 있나요? 그때는 뭐가 달라진 건가요?</p></div>
-<div class="cut"><h4>편집 메모</h4><p>수술을 논의하는 조건과 이유를 함께 남겨, 저림 한 가지로 결론이 난 것처럼 보이지 않게 합니다.</p></div>
-</div>
-</div></article>
+<div class="prompt"><h4>원장님</h4><p><span class="thought">“제가 오늘 처음 뵀어도 수술을 권했을까요? 지금 걸으시는 거랑 다리에 힘이 얼마나 들어가는지 다시 볼게요. 그래도 수술이 필요하다면, 왜 그런지 제가 설명드릴게요.”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>‘오늘 처음 뵀어도’에서 자막을 잠시 멈춥니다. 다시 진찰하겠다는 말까지 한 호흡으로 담습니다.</p></div>
+</div></div><div class="backstage"><h4>촬영 전 인터뷰에서</h4><p>처음 수술을 권한 이유, 그 뒤 달라진 점, 그래도 수술이 필요하다고 판단할 때의 근거를 실제 경험에서 확인합니다.</p></div></article>
 <article class="story" id="sample-derm" data-dept="피부과" aria-label="3 / 4, 피부과 편">
-<div class="story-top"><b>피부과 편 · </b>스토리보드 예시 <span>35초</span></div>
-<h3>흉터 시술 뒤에 여드름이 났어요. <span>다음 예약까지 기다려도 될까요?</span></h3>
-<p class="shoot">휴대폰은 정면에 고정하고 말씀만 해 주세요.<br> 화면 확대와 자막은 라스트아더가 맡습니다.</p>
+<div class="story-top"><b>피부과 편 · </b>진료실 대화 예시 <span>35초</span></div>
+<h3><span class="phrase">“제가 자국 얘기만 했네요.</span> <span class="phrase">제일 신경 쓰이는 건 어느 쪽이세요?”</span></h3>
+<p class="shoot">환자가 처음 찾아온 이유를 끝까지 놓치지 않는 원장님</p>
 <div class="sequence">
 <div class="beat">
-<div class="timing"><span>00–05초</span> 예약 사이</div>
+<div class="timing"><span>00–06초</span> 말을 꺼내기 어려울 때</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1) translate(-54 -64)"/><path d="M24 16H85" stroke="#555047" stroke-width="1.5" stroke-dasharray="2 2"/><circle cx="54" cy="16" r="4" fill="#d45930"/><rect x="4.0" y="6" width="42" height="20" rx="5" fill="#262520"/><text x="25" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="white">첫 시술</text><rect x="62.0" y="6" width="42" height="20" rx="5" fill="#262520"/><text x="83" y="20" text-anchor="middle" font-size="10" font-weight="700" fill="white">다음 예약</text>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">다음 시술 전에</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">또 올라왔어요</text>
+<use href="#doctor-art" transform="translate(54 64) scale(1.04) translate(-54 -64)"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">자국 말고</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">새로 나는 건요?</text>
 </svg>
-<div class="prompt"><h4>첫 화면 문구 예시</h4><p>흉터 시술 한 번 받고 여드름이 또 났어요. 다음 예약일까지 그냥 둬도 돼요?</p></div>
-<div class="cut"><h4>편집 메모</h4><p>달력에 첫 시술과 다음 예약을 표시하고 그사이에 여드름이 올라온 상황을 보여줍니다.</p></div>
+<div class="prompt"><h4>환자 자막</h4><p><span class="thought">“근데요, 그거 다 받고 나면 새로 나는 여드름도 좀 줄어요?”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>상담이 끝나갈 때 환자가 조심스럽게 꺼낸 질문을 화면에 먼저 띄웁니다.</p></div>
 </div>
 <div class="beat">
-<div class="timing"><span>05–23초</span> 일정 결정</div>
+<div class="timing"><span>06–19초</span> 원장님이 말을 멈춘 이유</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1.23) translate(-54 -64)"/>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">그대로 진행?</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">일정 변경?</text>
+<rect width="108" height="192" fill="#dfc6ae"/><path d="M0 0h36v192H0z" fill="#f4e8da"/><path d="M0 113h108v79H0z" fill="#ba957b"/><path d="M54 95v19m-17 0h34" stroke="#66513e" stroke-width="5" stroke-linecap="round"/><ellipse cx="54" cy="59" rx="36" ry="44" fill="#f7f1e6" stroke="#66513e" stroke-width="3"/><path d="M28 70L68 25M34 80l42-47" stroke="#d6e1e4" stroke-width="5" opacity=".9"/><rect x="75" y="91" width="18" height="26" rx="4" fill="#fff8eb"/><path d="M79 92v-6h10v6" fill="#414849"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">아침마다</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">거울부터 봐요</text>
 </svg>
-<div class="prompt"><h4>원장님께 드릴 질문</h4><p>이런 전화를 받으면 뭐부터 확인하세요? 그 답에 따라 예약대로 진행할 때와 시술을 미룰 때를 나눠 설명해 주세요.</p></div>
-<div class="cut"><h4>편집 메모</h4><p>달력의 같은 날짜에서 두 갈래로 화면을 나누고, 각각의 판단 기준을 붙입니다.</p></div>
+<div class="prompt"><h4>원장님 → 환자 자막</h4><p><span class="thought">“아, 제가 자국 얘기만 했네요. 지금 제일 속상한 게 어떤 거예요?”</span><span class="thought">“전 아침에 일어나면 또 뭐가 났나, 거울부터 봐요.”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>질문 뒤에 짧게 여백을 둡니다. 환자의 답은 거울 그림 위에 자막으로만 넣습니다.</p></div>
 </div>
 <div class="beat">
-<div class="timing"><span>23–35초</span> 다음 계획</div>
+<div class="timing"><span>19–35초</span> 제안을 바꾸는 순간</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1.09) translate(-54 -64)"/>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">미룬다면</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">그사이에는?</text>
+<use href="#doctor-art" transform="translate(54 64) scale(1.12) translate(-54 -64)"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">오늘 계획에서</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">뺄게요</text>
 </svg>
-<div class="prompt"><h4>원장님께 드릴 질문</h4><p>날짜를 미루면 그동안 뭘 해야 할지 막막하잖아요. 다음에 무엇을 보고 흉터 치료를 다시 시작할지 어떻게 설명해 주세요?</p></div>
-<div class="cut"><h4>편집 메모</h4><p>그사이 할 일과 다음 진료에서 확인할 점을 순서대로 띄웁니다.</p></div>
-</div>
-</div></article>
+<div class="prompt"><h4>원장님</h4><p><span class="thought">“그러면 아까 말씀드린 자국 시술은 오늘 계획에서 뺄게요. 자국이 옅어져도 내일 또 올라오면 여전히 아침마다 거울부터 보실 거잖아요. 새로 나는 것부터 얘기해 볼까요?”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>환자가 했던 ‘아침마다’라는 말을 원장님이 다시 꺼내는 순간을 살립니다. 시술 이름을 나열하지 않습니다.</p></div>
+</div></div><div class="backstage"><h4>촬영 전 인터뷰에서</h4><p>처음 제안과 환자가 원한 변화가 어긋난 적이 있는지 묻고, 그때 실제로 빼거나 미룬 시술과 그 이유를 듣습니다.</p></div></article>
 <article class="story" id="sample-dental" data-dept="치과" aria-label="4 / 4, 치과 편">
-<div class="story-top"><b>치과 편 · </b>스토리보드 예시 <span>35초</span></div>
-<h3>충치가 6개, 3개, 2개. <span>치과마다 왜 다를까요?</span></h3>
-<p class="shoot">휴대폰은 정면에 고정하고 말씀만 해 주세요.<br> 화면 확대와 자막은 라스트아더가 맡습니다.</p>
+<div class="story-top"><b>치과 편 · </b>진료실 대화 예시 <span>35초</span></div>
+<h3><span class="phrase">“다른 데선 치료하라던 이요?</span> <span class="phrase">그 이부터 같이 보시죠.”</span></h3>
+<p class="shoot">의견이 엇갈린 치아부터 환자와 같이 들여다보는 원장님</p>
 <div class="sequence">
 <div class="beat">
-<div class="timing"><span>00–05초</span> 세 곳의 진단</div>
+<div class="timing"><span>00–06초</span> 두 곳의 진단</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1) translate(-54 -64)"/><rect x="10.0" y="6" width="26" height="20" rx="5" fill="#262520"/><text x="23" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="white">6</text><rect x="41.0" y="6" width="26" height="20" rx="5" fill="#262520"/><text x="54" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="white">3</text><rect x="72.0" y="6" width="26" height="20" rx="5" fill="#262520"/><text x="85" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="white">2</text>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">충치가 몇 개죠?</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">6개 · 3개 · 2개</text>
+<rect width="108" height="192" fill="#ddcebc"/><rect x="5" y="14" width="98" height="44" rx="6" fill="#fffaf2"/><text x="13" y="28" fill="#332c24" font-size="11" font-weight="700">A</text><rect x="11" y="33" width="11" height="18" rx="4" fill="#383935"/><rect x="26" y="33" width="11" height="18" rx="4" fill="#ebe1d4"/><rect x="41" y="33" width="11" height="18" rx="4" fill="#bb4520"/><rect x="56" y="33" width="11" height="18" rx="4" fill="#bb4520"/><rect x="71" y="33" width="11" height="18" rx="4" fill="#383935"/><rect x="86" y="33" width="11" height="18" rx="4" fill="#ebe1d4"/><rect x="5" y="67" width="98" height="44" rx="6" fill="#fffaf2"/><text x="13" y="81" fill="#332c24" font-size="11" font-weight="700">B</text><rect x="11" y="86" width="11" height="18" rx="4" fill="#383935"/><rect x="26" y="86" width="11" height="18" rx="4" fill="#bb4520"/><rect x="41" y="86" width="11" height="18" rx="4" fill="#ebe1d4"/><rect x="56" y="86" width="11" height="18" rx="4" fill="#ebe1d4"/><rect x="71" y="86" width="11" height="18" rx="4" fill="#383935"/><rect x="86" y="86" width="11" height="18" rx="4" fill="#bb4520"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">둘 다 네 개</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">그런데 위치가?</text>
 </svg>
-<div class="prompt"><h4>첫 화면 문구 예시</h4><p>첫 치과에선 여섯 개, 다음은 세 개, 여긴 두 개래요. 어디 말이 맞아요?</p></div>
-<div class="cut"><h4>편집 메모</h4><p>세 숫자를 차례로 띄웁니다. 어느 숫자에도 정답 표시를 하지 않습니다.</p></div>
+<div class="prompt"><h4>환자 자막</h4><p><span class="thought">“둘 다 충치가 네 개래요. 근데 두 개는 위치가 달라요. 어딜 믿어야 돼요?”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>두 그림에서 서로 다른 위치만 밝힙니다. 실제 환자 사진 대신 라스트아더가 만든 비교 그림을 씁니다.</p></div>
 </div>
 <div class="beat">
-<div class="timing"><span>05–23초</span> 치아별 판단</div>
+<div class="timing"><span>06–20초</span> 먼저 꺼내는 사진</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1.23) translate(-54 -64)"/>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">지금 치료할 치아</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">더 지켜볼 치아</text>
+<use href="#doctor-art" transform="translate(54 64) scale(1.18) translate(-54 -64)"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">마음에 걸리는</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">이 치아부터</text>
 </svg>
-<div class="prompt"><h4>원장님께 드릴 질문</h4><p>원장님이라면 사진에서 어느 부분을 짚어 주실 건가요? 오늘 치료할 치아와 더 지켜볼 치아를 환자분이 직접 구별할 수 있게 설명해 주세요.</p></div>
-<div class="cut"><h4>편집 메모</h4><p>원장님이 설명한 부분을 치아 그림 위에 표시합니다. 그림은 라스트아더가 준비합니다.</p></div>
+<div class="prompt"><h4>원장님</h4><p><span class="thought">“여기, 제가 오늘은 안 건드려도 된다고 한 어금니 있죠. 다른 데선 치료하라고 했다니 이게 제일 마음에 걸리실 것 같아요. 이쪽부터 같이 보실까요?”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>원장님이 설명하시는 순서에 맞춰 그림에 한 곳씩 표시합니다. 촬영할 때는 카메라만 보고 말씀하시면 됩니다.</p></div>
 </div>
 <div class="beat">
-<div class="timing"><span>23–35초</span> 비교할 기록</div>
+<div class="timing"><span>20–35초</span> 다음에도 같이 볼 기록</div>
 <svg class="still" aria-hidden="true" viewBox="0 0 108 192">
-<use href="#doctor-art" transform="translate(54 64) scale(1.09) translate(-54 -64)"/>
-<rect x="3" y="121" width="102" height="35" fill="#171612" fill-opacity=".91" rx="4"/>
-<text x="54" y="135" text-anchor="middle" font-size="10.7" font-weight="750" fill="#fff">다음번엔 뭘</text>
-<text x="54" y="149" text-anchor="middle" font-size="10.7" font-weight="750" fill="#ff9a74">비교하나요?</text>
+<use href="#doctor-art" transform="translate(54 64) scale(1.12) translate(-54 -64)"/>
+<rect x="3" y="122" width="102" height="36" fill="#171612" fill-opacity=".94" rx="5"/>
+<text x="54" y="136" text-anchor="middle" font-size="11" font-weight="750" fill="#fff">지난번과 오늘</text>
+<text x="54" y="151" text-anchor="middle" font-size="11" font-weight="750" fill="#ff9a74">다음에도 함께</text>
 </svg>
-<div class="prompt"><h4>원장님께 드릴 질문</h4><p>오늘은 지켜보자고 한 치아가 있잖아요. 나중에 환자분과 같이 보려고 어떤 기록을 남기세요? 무엇이 달라지면 치료를 권하시나요?</p></div>
-<div class="cut"><h4>편집 메모</h4><p>오늘과 다음 진료를 같은 위치의 그림으로 연결합니다. 비교할 지점을 한 곳씩 강조합니다.</p></div>
-</div>
-</div></article>
+<div class="prompt"><h4>원장님</h4><p><span class="thought">“오늘 안 깎는 이유도 제가 보여드려야죠. 가져오신 예전 사진하고 오늘 사진을 나란히 놓을게요. 제가 표시한 데 보이세요? 그사이 달라진 게 있는지 같이 보시죠.”</span></p></div>
+<div class="cut"><h4>편집 메모</h4><p>지난번과 오늘 사진에서 같은 위치에 동그라미를 칩니다. 원장님이 무엇을 근거로 보는지 화면에도 남깁니다.</p></div>
+</div></div><div class="backstage"><h4>촬영 전 인터뷰에서</h4><p>치료를 권한 치아와 지금은 지켜보려는 치아를 어떻게 구분해 보여주는지, 원장님이 평소 쓰는 표현과 기록 방법을 확인합니다.</p></div></article>
 </div>
 <div class="story-foot" hidden><button type="button" aria-label="이전 스토리보드" data-step="-1" aria-controls="story-list"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>치과 편</span></button><div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div><button type="button" aria-label="다음 스토리보드" data-step="1" aria-controls="story-list"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>정형외과 편</span></button></div>
 </div>
-<p class="board-note"><span class="thought">대본을 외우거나 한 번에 다 말씀하실 필요는 없어요.</span> <span class="thought"><span class="phrase">말이 꼬이면 녹화는 켜 둔 채</span> <span class="phrase">잠깐 쉬었다가 그 문장부터 다시 말씀해 주세요.</span></span> <span class="thought">중간에 쉬거나 다시 말한 부분은 저희가 편집합니다.</span></p>
+<p class="board-note"><span class="thought">원장님은 정면을 보고 말씀만 해 주세요. 환자 역을 맡을 분이나 추가 촬영은 필요 없습니다.</span> <span class="thought"><span class="phrase">말이 꼬이면 녹화는 켜 둔 채</span> <span class="phrase">잠깐 쉬었다가 그 문장부터 다시 말씀해 주세요.</span></span> <span class="thought">중간에 쉬거나 다시 말한 부분은 저희가 편집합니다.</span></p>
 <details class="tips"><summary>촬영 전 휴대폰 설정과 테스트 방법</summary>
 <div><p><strong>카메라</strong> <span class="thought">렌즈를 닦고 기본 카메라의 일반 동영상 모드를 켜세요.</span> <span class="thought">세로 9:16, 기본 1배 렌즈로 찍습니다.</span> <span class="thought">가능하면 4K 30fps, 지원하지 않으면 1080p 30fps로 설정해 주세요.</span> <span class="thought">필터와 인물 배경 흐림은 꺼 주세요.</span></p>
 <p><strong>위치와 조명</strong> <span class="thought">의자에 앉은 상태에서 거치대 높이를 조절해 렌즈와 눈높이를 맞춰 주세요.</span> <span class="thought">창문이나 조명은 얼굴 앞쪽에서 약간 옆으로 두세요.</span> <span class="thought">안경에 빛이 비치면 조명을 옆으로 조금 더 옮겨 보세요.</span></p>
