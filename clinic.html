@@ -65,7 +65,12 @@ details[open] summary:after{content:'−'}
 details[open] summary{color:#a5320b}
 details>div{padding:0 12px 24px 35px}
 details p,li p{font-size:1.04rem}
-.shot{font-size:.92rem;color:#292723;font-weight:700;margin:16px 0 2px}.shot+p{margin-top:0}
+.episodes summary{align-items:baseline}
+.episodes summary b{font-weight:inherit;min-width:0;text-wrap:pretty}
+.episodes summary small{display:block;font-weight:700;font-size:.91rem;line-height:1.4;margin-bottom:5px;color:#a5320b;letter-spacing:-.02em}
+.episodes summary:after{align-self:center}
+.episodes details p{color:#3b3934;line-height:1.72}
+.episodes details[open] summary{padding-bottom:10px}
 ol{list-style:none;padding:0;counter-reset:part}
 li{position:relative;padding:0 0 21px 36px;counter-increment:part}
 li:before{content:counter(part,decimal-leading-zero);position:absolute;top:.2em;left:0}
@@ -118,7 +123,6 @@ header{height:52px}.hero{padding-top:9px}figure{margin-top:13px;max-width:52svh;
 .promise .word .vow{border-top:1px solid var(--line);margin-top:26px;padding-top:24px;font-size:clamp(1.04rem,1.45vw,1.3rem);color:var(--paper);font-weight:600}
 .vow strong{display:block;color:var(--hot);margin-top:7px;font-size:clamp(1.25rem,2.16vw,2rem);letter-spacing:-.05em;line-height:1.45}
 summary span,summary:after{white-space:nowrap;flex-shrink:0}
-.shot{margin-top:0}
 @media(max-width:800px){.promise .pair{padding-block:44px 54px}.promise h2{font-size:clamp(1.85rem,8.1vw,2.5rem)}.promise .resolve{margin-top:9px}.vow strong{font-size:clamp(1.16rem,5.6vw,1.55rem)}.promise .word .vow{margin-top:20px;padding-top:18px}}
 .board{background:#232320}
 .board>.wrap{padding-block:clamp(54px,7.5vw,108px)}
@@ -231,18 +235,19 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 </div></section>
 <section class="examples light" id="topics"><div class="wrap pair">
 <div><p class="tag">진료과별 숏폼 예시</p>
-<h2>어떤 영상을 찍게 되나요?</h2>
-<p>원장님이 누구에게 어떤 이야기를 전하고 싶으신지 먼저 여쭤볼게요. 그에 맞춰 네 편의 주제와 구성을 제안드립니다.</p>
+<h2>우리 병원 이야기는<br>어떻게 영상이 될까요?</h2>
+<p>제목을 눌러 보세요. 원장님이 카메라 앞에서 하실 말씀을 짧게 써 봤습니다.</p>
+<p>실제 네 편의 주제와 구성은 원장님이 어떤 분들에게 무슨 이야기를 전하고 싶으신지 듣고 나서 정합니다.</p>
 </div>
 <div class="episodes">
-<details open name="episode"><summary><span>01</span>환자분이 진료실에 들어올 때 제가 먼저 보는 것</summary>
-<div><p class="shot">정형외과</p><p>“저는 환자분이 의자에 앉기 전부터 걸음걸이를 봐요.” 평소 어떤 점을 눈여겨보시는지 들려주세요. 걷는 모습이 필요하면 저희가 영상으로 준비합니다.</p></div></details>
-<details name="episode"><summary><span>02</span>“금요일에 라식하면 월요일에 출근할 수 있어요?”</summary>
-<div><p class="shot">안과</p><p>“제가 출근하면 하루 종일 모니터만 보거든요.” 이 얘기를 들으면 원장님은 환자분께 뭘 더 물어보시나요?</p><a class="jump" href="#sample">안과 편 스토리보드 보기 ↓</a></div></details>
-<details name="episode"><summary><span>03</span>“다음 주에 결혼식 가는데, 지금 점 빼도 돼요?”</summary>
-<div><p class="shot">피부과</p><p>“그날 화장해도 돼요? 테이프는 떼도 돼요?” 이런 고민을 들었을 때 시술 일정을 어떻게 상의하시는지 말씀해 주세요.</p></div></details>
-<details name="episode"><summary><span>04</span>신경치료를 설명할 때 제가 쓰는 비유</summary>
-<div><p class="shot">치과</p><p>“하나도 안 아픈데 신경치료까지 해야 돼요?” 진료실에서 평소 쓰시는 표현으로 설명해 주세요. 이해를 돕는 그림은 저희가 넣겠습니다.</p></div></details>
+<details open name="episode"><summary><span>01</span><b><small>정형외과</small>“지난주에 찍은 MRI, 여기서 또 찍어야 돼요?”</b></summary>
+<div><p>“일주일 전에 찍으셨는데 또 찍자고 하면 저라도 망설여지죠. 우선 가져오신 영상을 같이 볼게요. 지금 아픈 곳을 이 영상으로 확인할 수 있는지, 지난주에 찍고 나서 증상이 달라지진 않았는지부터요.”</p></div></details>
+<details name="episode"><summary><span>02</span><b><small>안과</small>라식 상담하다가 제가 퇴근 시간을 묻는 이유</b></summary>
+<div><p>“운전하시냐고 여쭤보면 두 분 다 ‘네’라고 하세요. 그런데 한 분은 주말 낮에만 잠깐 운전하시고, 다른 한 분은 매일 밤 열 시에 고속도로를 타고 퇴근하세요.”</p><a class="jump" href="#sample">안과 편 스토리보드 보기 ↓</a></div></details>
+<details name="episode"><summary><span>03</span><b><small>피부과</small>“다음 주가 제 결혼식인데, 이 점 하나만 빼면 안 돼요?”</b></summary>
+<div><p>“본식 사진에 점이 보일까 봐 오셨잖아요. 그런데 막상 예식 날 이 자리에 테이프를 붙이고 계셔야 한다면, 어느 쪽이 더 신경 쓰이실까요?”</p></div></details>
+<details name="episode"><summary><span>04</span><b><small>치과</small>충치는 여섯 개인데, 오늘은 두 개만 치료하는 이유</b></summary>
+<div><p>“왼쪽이 작년 사진이고 오른쪽이 오늘 찍은 거예요. 이 두 군데, 작년보다 커진 거 보이세요? 나머지 네 군데는 작년이랑 거의 똑같아요. 그래서 오늘은 이 두 개만 치료하자고 말씀드린 거예요.”</p></div></details>
 </div>
 </div></section>
 <section class="board" id="storyboard" aria-labelledby="board-title">
@@ -306,7 +311,7 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <path d="M33 106l10 6m32-6-10 6" stroke-width="2" stroke="#3e4f5b"/></g>
 </g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/></g><g fill="#fffdf5" font-size="7.5" text-anchor="middle" font-weight="800" letter-spacing="-.25">
  <rect x="9" y="116" width="83" height="21" rx="3" fill="#131412" fill-opacity=".92"/>
- <text x="50.5" y="124.5">금요일에 라식하면</text><text x="50.5" y="133.6">월요일 출근은요?</text></g><g fill="#fffdf5" stroke="#fffdf5" stroke-width="1.1" stroke-linecap="round"><path stroke="none" d="M0 145h108v47H0z" fill="#181715" opacity=".48"/>
+ <text x="50.5" y="124.5">라식 상담인데</text><text x="50.5" y="133.6">몇 시에 퇴근하세요?</text></g><g fill="#fffdf5" stroke="#fffdf5" stroke-width="1.1" stroke-linecap="round"><path stroke="none" d="M0 145h108v47H0z" fill="#181715" opacity=".48"/>
 <circle cx="100" cy="103" r="4" fill="none"/><path d="M100 121l-4-4q-2.5-4 1-5 2-.4 3 1 1-1.4 3-1 3.5 1 1 5z" fill="none"/>
 <path d="M96 131q0-3.7 4-3.7t4 3.7q0 4-4 4l-3 1 .5-2q-1.5-.6-1.5-3zm.5 11h7v8l-3.5-2-3.5 2z" fill="none"/>
 <circle cx="12" cy="158" r="4" fill="none"/><path d="M20 158h27M8 169h61M8 175h42" stroke-width="2.1" opacity=".8"/></g></svg></div>
@@ -316,7 +321,7 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <p id="zoom-help">왼쪽 점선 안이 오른쪽에 보입니다. 배율과 자막 위치는 이 영상의 편집 예시입니다.</p>
 </div></div>
 <div class="sheet" id="sample">
-<div class="strip"><span>안과 편 · 스토리보드 예시</span><h3>금요일에 라식하면 월요일에 출근할 수 있어요?</h3></div>
+<div class="strip"><span>안과 편 · 스토리보드 예시</span><h3>라식 상담하다가 제가 퇴근 시간을 묻는 이유</h3></div>
 <div class="one-take">
 <div class="angle"><svg class="frame" role="img" aria-label="머리 위와 양옆이 넉넉하고 허리까지 보이는 원본" viewBox="0 0 108 192" xmlns="http://www.w3.org/2000/svg"><rect width="108" height="192" fill="#ece4d6"/>
 <path d="M0 0h24v140H0z" fill="#fbf7eb"/><path d="M5 0v140m7-140v140m7-140v140" stroke="#eee8dc" stroke-width="2"/>
@@ -339,12 +344,13 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <path d="M33 106l10 6m32-6-10 6" stroke-width="2" stroke="#3e4f5b"/></g>
 </g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/><path fill="none" stroke="#21221e" stroke-width=".55" opacity=".24" d="M36 0v192M72 0v192M0 64h108M0 128h108"/></svg><div><h4>정면 고정</h4><p>처음부터 끝까지 이 구도 그대로 말씀해 주세요.</p></div></div>
 <div class="lines"><h4>원장님 말씀 예시</h4>
-<p>“금요일에 수술하고 월요일에 출근해도 되냐고 많이들 물어보세요.</p>
-<p>그럼 저는 먼저 여쭤봐요. 출근하시면 주로 무슨 일을 하세요? 하루 종일 모니터를 보세요? 아니면 운전을 오래 하세요?”</p>
-<p class="cue">이어서, 왜 하시는 일부터 여쭤보는지 평소 진료하실 때처럼 설명해 주세요.</p></div>
+<p>“라식 상담하러 오셨는데 제가 몇 시에 퇴근하시냐고 물어보면 다들 고개를 갸웃하세요.</p>
+<p>운전하시냐고 여쭤보면 두 분 다 ‘네’라고 하세요. 그런데 한 분은 주말 낮에만 잠깐 운전하시고, 다른 한 분은 매일 밤 열 시에 고속도로를 타고 퇴근하세요.</p>
+<p>두 번째 분한테는 밤에 마주 오는 차의 불빛이 지금도 번져 보이는지, 수술 후 야간 운전에서 가장 걱정되는 게 뭔지 여쭤봐요. 매일 그 길로 집에 가셔야 하니까요.”</p></div>
 <div class="edit-notes"><h4>라스트아더 편집 메모</h4>
-<p>‘금요일 수술’과 ‘월요일 출근’을 자막으로 짚어 줍니다. 업무 이야기가 나오면 원장님 얼굴을 조금 더 크게 보여줍니다.</p>
-<p>모니터를 보거나 운전하는 장면이 필요하면 저희가 준비해 넣습니다.</p></div>
+<p>첫 화면에 ‘라식 상담인데, 몇 시에 퇴근하세요?’를 띄웁니다. 두 분이 똑같이 ‘네’라고 답하는 대목에서 원장님 얼굴을 살짝 확대합니다.</p>
+<p>‘주말 낮’에는 한산한 도로를, ‘밤 10시’에는 맞은편 차의 불빛이 보이는 고속도로를 보여줍니다. 마지막 한마디에서 원장님 얼굴로 돌아옵니다.</p>
+<p>도로 영상은 저희가 준비합니다.</p></div>
 </div></div>
 <p class="board-note">대본을 외우거나 한 번에 다 말씀하실 필요는 없어요. 말이 꼬이면 녹화는 켜 둔 채 잠깐 쉬었다가 그 문장부터 다시 말씀해 주세요. 중간에 쉬거나 다시 말한 부분은 저희가 편집합니다.</p>
 <details class="tips"><summary>촬영 전 휴대폰 설정과 테스트 방법</summary>
