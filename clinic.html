@@ -224,6 +224,27 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
  .why .founder{margin-top:0}
  .founder-name{width:68%;right:10%;bottom:4.5%}
 }
+
+/* Keep each sentence and short Korean phrase together when space allows. */
+main :is(p,h2,h3,h4,blockquote,summary,.guide-copy){word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+.thought{display:block;text-wrap:balance}
+.thought+.thought{margin-top:.42em}
+.phrase,.episodes summary b span.phrase{display:inline-block;max-width:100%;white-space:normal;vertical-align:top;text-wrap:balance;color:inherit;font:inherit;letter-spacing:inherit}
+.episodes summary b{flex:1;text-wrap:balance}
+.episodes summary b small{margin-bottom:.45em}
+.episodes .origin .thought+.thought,.tips .thought+.thought{margin-top:.25em}
+.episodes .custom{margin-top:16px}
+.tips strong{display:block;margin:0 0 .25em}
+.tips p+p{margin-top:1.4em}
+.letter p:first-child .phrase{display:block}
+.directions li>.guide-copy{min-width:0}
+.why .letter .thought+.thought{margin-top:.6em}
+@media(max-width:800px){
+ .examples .episodes summary{padding-block:18px}
+ .examples .episodes details[open] summary{padding-bottom:10px}
+ .board-intro .thought:last-child{margin-top:.65em}
+ .word .thought+.thought{margin-top:.5em}
+}
 </style>
 </head>
 <body id="top">
@@ -276,9 +297,9 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 </g>
 </svg></div>
 <div class="letter">
-<p>법무법인 마케팅 총괄로 일하며 변호사 숏폼도 직접 기획하고 편집해 왔습니다.</p>
+<p><span class="thought"><span class="phrase">법무법인 마케팅 총괄로 일하며</span> <span class="phrase">변호사 숏폼도 직접 기획하고 편집해 왔습니다.</span></span></p>
 <h3>그런데 왜 무료인가요?</h3>
-<p>라스트아더의 첫 병원 포트폴리오를 만들고 있습니다. 병원마다 숏폼 4편을 만들어 드리고, 미리 동의해 주신 범위에서 저희 제작 사례로 소개하려고 합니다. 이후 유료 계약 의무는 없습니다.</p>
+<p><span class="thought"><span class="phrase">라스트아더의 첫 병원 포트폴리오를</span> <span class="phrase">만들고 있습니다.</span></span> <span class="thought"><span class="phrase">병원마다 숏폼 4편을 만들어 드리고,</span> <span class="phrase">미리 동의해 주신 범위에서</span> <span class="phrase">저희 제작 사례로 소개하려고 합니다.</span></span> <span class="thought">이후 유료 계약 의무는 없습니다.</span></p>
 </div>
 </div></section>
 <section class="promise" id="promise" aria-labelledby="pledge"><div class="wrap pair">
@@ -286,38 +307,38 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <h2 id="pledge">“역시 무료라서<br>이 정도구나.”</h2>
 <p class="resolve">이 말만큼은 듣고 싶지 않습니다.</p></div>
 <div class="word">
-<p>제가 제작비를 받지 않아도 원장님은 바쁜 진료 중에 시간을 내서 찍어 주시는 거잖아요.</p>
-<p>네 편 모두 제가 직접 기획하고 편집하겠습니다.</p>
-<p>완성본은 원본과 다시 비교하겠습니다. 앞뒤를 잘라내면서 원장님 말씀의 뜻이 달라진 곳은 없는지, 자막에 의학 용어를 잘못 적진 않았는지까지요.</p>
+<p><span class="thought"><span class="phrase">제가 제작비를 받지 않아도</span> <span class="phrase">원장님은 바쁜 진료 중에</span> <span class="phrase">시간을 내서 찍어 주시는 거잖아요.</span></span></p>
+<p><span class="thought"><span class="phrase">네 편 모두 제가 직접</span> <span class="phrase">기획하고 편집하겠습니다.</span></span></p>
+<p><span class="thought">완성본은 원본과 다시 비교하겠습니다.</span> <span class="thought"><span class="phrase">앞뒤를 잘라내면서</span> <span class="phrase">원장님 말씀의 뜻이 달라진 곳은 없는지,</span> <span class="phrase">자막에 의학 용어를 잘못 적진 않았는지까지요.</span></span></p>
 <p class="vow">제가 이 약속을 지키지 않으면<br><strong>원장님 병원 화장실을<br>3개월 동안 직접 청소하겠습니다.</strong></p>
 </div>
 </div></section>
 <section class="examples light" id="topics"><div class="wrap pair">
 <div><p class="tag">진료과별 숏폼 기획 예시</p>
 <h2>“이 원장님한테 한번<br>진료받아 보고 싶다.”</h2>
-<p>환자분이 영상을 보고 이런 생각을 하셨으면 합니다.</p>
-<p>백내장 수술을 언제 받아야 할지 고민하는 글을 읽고, 원장님께 드리고 싶은 질문이 생겼습니다.</p>
-<blockquote>“원장님은 어떤 분께 수술을 권하고, 어떤 분께는 더 기다려 보자고 하세요?”</blockquote>
-<p>그 이유를 듣다 보면, 내가 이 병원에 갔을 때 원장님이 무엇부터 살펴보실지 그려지거든요.</p>
+<p><span class="thought"><span class="phrase">환자분이 영상을 보고</span> <span class="phrase">이런 생각을 하셨으면 합니다.</span></span></p>
+<p><span class="thought"><span class="phrase">백내장 수술을 언제 받아야 할지</span> <span class="phrase">고민하는 글을 읽고,</span> <span class="phrase">원장님께 드리고 싶은 질문이 생겼습니다.</span></span></p>
+<blockquote><span class="thought"><span class="phrase">“원장님은 어떤 분께 수술을 권하고,</span> <span class="phrase">어떤 분께는 더 기다려 보자고 하세요?”</span></span></blockquote>
+<p><span class="thought"><span class="phrase">그 이유를 듣다 보면,</span> <span class="phrase">내가 이 병원에 갔을 때</span> <span class="phrase">원장님이 무엇부터 살펴보실지 그려지거든요.</span></span></p>
 </div>
 <div class="episodes">
-<details open name="episode"><summary><span>01</span><b><small>안과</small>백내장 수술, 빨리 하라는 사람도 있고 최대한 늦추라는 사람도 있어요</b></summary>
-<div><p class="origin"><strong>아하 게시글 요약</strong>백내장이 진행 중인데 수술을 서두르라는 말과 늦추라는 말을 모두 듣고 언제 결정해야 할지 물었습니다.</p>
-<p class="interview"><strong>제가 원장님께 드릴 질문</strong>원장님이 오늘 수술을 권할 때와 다음 진료까지 기다려 보자고 할 때, 결정에 가장 큰 영향을 주는 건 뭔가요?</p>
-<p class="follow">기다려도 된다고 말씀하실 땐, 어떤 변화가 생기면 예약일 전이라도 다시 오시라고 하세요?</p><a class="jump" href="#sample">안과 편 스토리보드 보기 ↓</a></div></details>
-<details name="episode"><summary><span>02</span><b><small>정형외과</small>디스크가 터졌는데 물리치료를 더 받아 봐도 될까요?</b></summary>
-<div><p class="origin"><strong>82cook 자유게시판 게시글 요약</strong>물리치료를 받으면 잠시 나아졌다가 다시 아프고, 발가락 저림도 남아 있었습니다. 수술을 피하고 싶지만 이렇게 계속 치료해도 될지 고민한 글입니다.</p>
-<p class="interview"><strong>제가 원장님께 드릴 질문</strong>다음 진료 때도 발가락이 저리다고 하시면, 지난번과 무엇을 비교해 보세요?</p>
-<p class="follow">어떤 변화가 생기면 물리치료를 더 해 보자던 원장님도 수술 얘기를 꺼내시나요?</p></div></details>
-<details name="episode"><summary><span>03</span><b><small>피부과</small>흉터 시술 후 다시 난 여드름, 다음 시술까지 그냥 둬도 될까요?</b></summary>
-<div><p class="origin"><strong>디시인사이드 여드름 갤러리 게시글 요약</strong>한동안 잠잠했던 여드름이 첫 흉터 시술 후 다시 올라왔습니다. 두 번째 시술에 지장이 갈까 봐 그사이 여드름을 어떻게 관리할지 물었습니다.</p>
-<p class="interview"><strong>제가 원장님께 드릴 질문</strong>이미 다음 시술 날짜가 잡혀 있다면, 예정대로 진행할지 미룰지 무엇을 보고 정하세요?</p>
-<p class="follow">시술을 미루기로 했다면, 그사이에 어떤 치료를 하고 언제 흉터 치료를 다시 시작할지 어떻게 설명하세요?</p></div></details>
-<details name="episode"><summary><span>04</span><b><small>치과</small>충치가 첫 치과에선 6개, 두 번째는 3개, 세 번째는 2개였어요</b></summary>
-<div><p class="origin"><strong>아하 게시글 요약</strong>지인이 세 곳에서 서로 다른 진단을 받고 처음 방문한 치과에서 치료하려 한다며, 왜 충치 개수가 다르고 어디로 가야 할지 물었습니다.</p>
-<p class="interview"><strong>제가 원장님께 드릴 질문</strong>원장님이라면 환자분과 사진을 보면서 지금 치료할 치아와 더 지켜볼 치아를 어떻게 구분해 보여주세요?</p>
-<p class="follow">지켜보기로 한 치아는 다음에 뭘 비교할 수 있도록 오늘 어떤 기록을 남겨 두세요?</p></div></details>
-<p class="custom">제목과 사연은 공개 게시글의 내용을 줄여 썼습니다. 질문은 라스트아더가 준비합니다. 원장님의 답변을 듣고 나서 대본을 씁니다.</p>
+<details open name="episode"><summary><span>01</span><b><small>안과</small><span class="phrase">백내장 수술, 빨리 하라는 사람도 있고</span> <span class="phrase">최대한 늦추라는 사람도 있어요</span></b></summary>
+<div><p class="origin"><span class="thought"><span class="phrase">백내장이 진행 중인데</span> <span class="phrase">수술을 서두르라는 말과 늦추라는 말을</span> <span class="phrase">모두 듣고 언제 결정해야 할지 물었습니다.</span></span></p>
+<p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">원장님이 오늘 수술을 권할 때와</span> <span class="phrase">다음 진료까지 기다려 보자고 할 때,</span> <span class="phrase">결정에 가장 큰 영향을 주는 건 뭔가요?</span></span></p>
+<p class="follow"><span class="thought"><span class="phrase">기다려도 된다고 말씀하실 땐,</span> <span class="phrase">어떤 변화가 생기면 예약일 전이라도</span> <span class="phrase">다시 오시라고 하세요?</span></span></p><a class="jump" href="#sample">안과 편 스토리보드 보기 ↓</a></div></details>
+<details name="episode"><summary><span>02</span><b><small>정형외과</small><span class="phrase">디스크가 터졌는데</span> <span class="phrase">물리치료를 더 받아 봐도 될까요?</span></b></summary>
+<div><p class="origin"><span class="thought"><span class="phrase">물리치료를 받으면 잠시 나아졌다가</span> <span class="phrase">다시 아프고, 발가락 저림도 남아 있었습니다.</span></span> <span class="thought"><span class="phrase">수술을 피하고 싶지만</span> <span class="phrase">이렇게 계속 치료해도 될지 고민한 글입니다.</span></span></p>
+<p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">다음 진료 때도 발가락이 저리다고 하시면,</span> <span class="phrase">지난번과 무엇을 비교해 보세요?</span></span></p>
+<p class="follow"><span class="thought"><span class="phrase">어떤 변화가 생기면</span> <span class="phrase">물리치료를 더 해 보자던 원장님도</span> <span class="phrase">수술 얘기를 꺼내시나요?</span></span></p></div></details>
+<details name="episode"><summary><span>03</span><b><small>피부과</small><span class="phrase">흉터 시술 후 다시 난 여드름,</span> <span class="phrase">다음 시술까지 그냥 둬도 될까요?</span></b></summary>
+<div><p class="origin"><span class="thought"><span class="phrase">한동안 잠잠했던 여드름이</span> <span class="phrase">첫 흉터 시술 후 다시 올라왔습니다.</span></span> <span class="thought"><span class="phrase">두 번째 시술에 지장이 갈까 봐</span> <span class="phrase">그사이 여드름을 어떻게 관리할지 물었습니다.</span></span></p>
+<p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">이미 다음 시술 날짜가 잡혀 있다면,</span> <span class="phrase">예정대로 진행할지 미룰지</span> <span class="phrase">무엇을 보고 정하세요?</span></span></p>
+<p class="follow"><span class="thought"><span class="phrase">시술을 미루기로 했다면,</span> <span class="phrase">그사이에 어떤 치료를 하고</span> <span class="phrase">언제 흉터 치료를 다시 시작할지</span> <span class="phrase">어떻게 설명하세요?</span></span></p></div></details>
+<details name="episode"><summary><span>04</span><b><small>치과</small><span class="phrase">충치가 첫 치과에선 6개,</span> <span class="phrase">두 번째는 3개, 세 번째는 2개였어요</span></b></summary>
+<div><p class="origin"><span class="thought"><span class="phrase">지인이 세 곳에서 서로 다른 진단을 받고</span> <span class="phrase">처음 방문한 치과에서 치료하려 한다며,</span> <span class="phrase">왜 충치 개수가 다르고</span> <span class="phrase">어디로 가야 할지 물었습니다.</span></span></p>
+<p class="interview"><strong>제가 원장님께 드릴 질문</strong><span class="thought"><span class="phrase">원장님이라면 환자분과 사진을 보면서</span> <span class="phrase">지금 치료할 치아와 더 지켜볼 치아를</span> <span class="phrase">어떻게 구분해 보여주세요?</span></span></p>
+<p class="follow"><span class="thought"><span class="phrase">지켜보기로 한 치아는</span> <span class="phrase">다음에 뭘 비교할 수 있도록</span> <span class="phrase">오늘 어떤 기록을 남겨 두세요?</span></span></p></div></details>
+<p class="custom">원장님의 답변을 듣고 나서 대본을 씁니다.</p>
 </div>
 </div></section>
 <section class="board" id="storyboard" aria-labelledby="board-title">
@@ -325,17 +346,17 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <div class="board-intro">
 <div><p class="tag">촬영 전 · 스토리보드 예시</p>
 <h2 id="board-title">휴대폰은 한 번만 세팅하고<br>그 자리에서 네 편 모두<br>찍으실 수 있어요.</h2></div>
-<p>촬영 전에 <strong>네 편의 스토리보드</strong>를 카톡으로 보내드립니다. 휴대폰을 어디에 두고 어떤 순서로 말씀하시면 될지 그림과 함께 담아 드려요. <strong>촬영 중에 카메라를 옮기거나 따로 찍으실 장면은 없습니다.</strong></p>
+<p><span class="thought"><span class="phrase">촬영 전에 <strong>네 편의 스토리보드</strong>를</span> <span class="phrase">카톡으로 보내드립니다.</span></span> <span class="thought"><span class="phrase">휴대폰을 어디에 두고</span> <span class="phrase">어떤 순서로 말씀하시면 될지</span> <span class="phrase">그림과 함께 담아 드려요.</span></span> <span class="thought"><strong>촬영 중에 카메라를 옮기거나 따로 찍으실 장면은 없습니다.</strong></span></p>
 </div>
 <div class="framing" id="framing">
 <div class="directions">
 <p class="tag">정면 촬영 가이드</p>
 <h3>허리까지 나오게 찍어 주세요.<br>확대는 편집할 때 합니다.</h3>
-<p>앉았을 때 눈높이에 렌즈가 오도록 휴대폰을 세로로 세워 주세요. 기본 1배 화면에서 아래 세 가지만 확인하고 거치대를 고정하시면 됩니다.</p>
+<p><span class="thought"><span class="phrase">앉았을 때 눈높이에 렌즈가 오도록</span> <span class="phrase">휴대폰을 세로로 세워 주세요.</span></span> <span class="thought"><span class="phrase">기본 1배 화면에서 아래 세 가지만 확인하고</span> <span class="phrase">거치대를 고정하시면 됩니다.</span></span></p>
 <ul>
-<li><strong>위</strong> 머리 위로 화면 높이의 1/6 정도를 비우고, 눈은 위쪽 가로선 근처에 맞춰 주세요.</li>
-<li><strong>양옆</strong> 양팔 바깥으로 화면 너비의 1/5 정도씩 남겨 주세요. 팔꿈치가 잘리면 거치대를 뒤로 옮기세요.</li>
-<li><strong>아래</strong> 손짓은 가슴 앞에서 해 주세요. 그 아래는 자막 두 줄이 들어갈 자리로 비워 둡니다.</li>
+<li><strong>위</strong> <span class="guide-copy">머리 위로 화면 높이의 1/6 정도를 비우고, 눈은 위쪽 가로선 근처에 맞춰 주세요.</span></li>
+<li><strong>양옆</strong> <span class="guide-copy">양팔 바깥으로 화면 너비의 1/5 정도씩 남겨 주세요.<br>팔꿈치가 잘리면 거치대를 뒤로 옮기세요.</span></li>
+<li><strong>아래</strong> <span class="guide-copy">손짓은 가슴 앞에서 해 주세요.<br>그 아래는 자막 두 줄이 들어갈 자리로 비워 둡니다.</span></li>
 </ul></div>
 <div class="demo">
 <div class="panes">
@@ -388,7 +409,7 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 </div>
 <div class="zoom-label"><label for="zoom">편집 배율을 바꿔 보세요</label><output id="zoom-value" for="zoom">125%</output></div>
 <input id="zoom" type="range" min="100" max="125" step="1" value="125" aria-describedby="zoom-help" aria-valuetext="125%">
-<p id="zoom-help">왼쪽 점선 안이 오른쪽에 보입니다. 배율과 자막 위치는 이 영상의 편집 예시입니다.</p>
+<p id="zoom-help"><span class="thought">왼쪽 점선 안이 오른쪽에 보입니다.</span> <span class="thought">배율과 자막 위치는 이 영상의 편집 예시입니다.</span></p>
 </div></div>
 <div class="sheet" id="sample">
 <div class="strip"><span>안과 편 · 스토리보드 예시</span><h3>백내장 수술, 서두를까요? 더 기다릴까요?</h3></div>
@@ -414,34 +435,34 @@ summary span,summary:after{white-space:nowrap;flex-shrink:0}
 <path d="M33 106l10 6m32-6-10 6" stroke-width="2" stroke="#3e4f5b"/></g>
 </g><path fill="#c7a27e" d="M0 151h108v41H0z"/><path stroke="#967957" d="M0 152h108"/><path fill="none" stroke="#21221e" stroke-width=".55" opacity=".24" d="M36 0v192M72 0v192M0 64h108M0 128h108"/></svg><div><h4>정면 고정</h4><p>처음부터 끝까지 이 구도 그대로 말씀해 주세요.</p></div></div>
 <div class="lines"><h4>원장님께 여쭤볼 내용</h4>
-<p>백내장 수술을 빨리 하는 게 좋다는 얘기도, 최대한 늦추라는 얘기도 들은 분이 계세요. 이분이 진료실에 오시면 먼저 뭘 여쭤보세요?</p>
+<p><span class="thought">백내장 수술을 빨리 하는 게 좋다는 얘기도, 최대한 늦추라는 얘기도 들은 분이 계세요.</span> <span class="thought">이분이 진료실에 오시면 먼저 뭘 여쭤보세요?</span></p>
 <p>그 답과 검사 결과를 놓고, 수술을 권할 때와 더 지켜볼 때를 나눠 설명해 주실 수 있을까요?</p>
 <p>오늘은 기다려 보기로 했다면, 다음에 어떤 변화가 생겼을 때 다시 오시라고 말씀하세요?</p></div>
 <div class="edit-notes"><h4>라스트아더 편집 메모</h4>
-<p>첫 화면에 게시글의 고민을 ‘빨리 하라는데’와 ‘최대한 늦추라는데’ 두 줄로 띄웁니다.</p>
-<p>원장님이 두 경우를 가르는 기준을 말씀하실 때 얼굴을 살짝 확대합니다. 결정에 영향을 주는 조건은 자막에도 그대로 남깁니다.</p>
+<p>첫 화면에 ‘빨리 하라는데’와 ‘최대한 늦추라는데’ 두 줄로 띄웁니다.</p>
+<p><span class="thought">원장님이 두 경우를 가르는 기준을 말씀하실 때 얼굴을 살짝 확대합니다.</span> <span class="thought">결정에 영향을 주는 조건은 자막에도 그대로 남깁니다.</span></p>
 <p>마지막에는 기다리기로 한 분께 원장님이 해주신 당부를 담습니다.</p></div>
 </div></div>
-<p class="board-note">대본을 외우거나 한 번에 다 말씀하실 필요는 없어요. 말이 꼬이면 녹화는 켜 둔 채 잠깐 쉬었다가 그 문장부터 다시 말씀해 주세요. 중간에 쉬거나 다시 말한 부분은 저희가 편집합니다.</p>
+<p class="board-note"><span class="thought">대본을 외우거나 한 번에 다 말씀하실 필요는 없어요.</span> <span class="thought"><span class="phrase">말이 꼬이면 녹화는 켜 둔 채</span> <span class="phrase">잠깐 쉬었다가 그 문장부터 다시 말씀해 주세요.</span></span> <span class="thought">중간에 쉬거나 다시 말한 부분은 저희가 편집합니다.</span></p>
 <details class="tips"><summary>촬영 전 휴대폰 설정과 테스트 방법</summary>
-<div><p><strong>카메라</strong> 렌즈를 닦고 기본 카메라의 일반 동영상 모드를 켜세요. 세로 9:16, 기본 1배 렌즈로 찍습니다. 가능하면 4K 30fps, 지원하지 않으면 1080p 30fps로 설정해 주세요. 필터와 인물 배경 흐림은 꺼 주세요.</p>
-<p><strong>위치와 조명</strong> 의자에 앉은 상태에서 거치대 높이를 조절해 렌즈와 눈높이를 맞춰 주세요. 창문이나 조명은 얼굴 앞쪽에서 약간 옆으로 두세요. 안경에 빛이 비치면 조명을 옆으로 조금 더 옮겨 보세요.</p>
-<p><strong>초점과 소리</strong> 얼굴에 초점을 맞추고, 가능하면 초점과 노출을 고정하세요. 핀 마이크는 옷깃에 쓸리지 않게 답니다. 마이크가 없다면 문을 닫고 에어컨 소리나 울림이 적은 곳에서 찍어 주세요.</p>
-<p><strong>5초 테스트</strong> 손짓을 하며 첫 문장을 말한 뒤 영상을 재생해 보세요. 머리와 팔이 잘리지 않는지, 얼굴이 선명한지, 목소리가 또렷한지 확인합니다. 환자 얼굴과 대화, 이름, 진료 기록이 들어가지 않게 해 주세요.</p>
-<p><strong>본 촬영</strong> 앞뒤로 2초씩 여유를 두세요. 한 편이 끝나면 편하게 쉬었다가 카메라는 그대로 두고 다음 편을 찍으시면 됩니다. 화면을 자르거나 자막을 넣지 말고 원본 그대로 보내주세요.</p></div>
+<div><p><strong>카메라</strong> <span class="thought">렌즈를 닦고 기본 카메라의 일반 동영상 모드를 켜세요.</span> <span class="thought">세로 9:16, 기본 1배 렌즈로 찍습니다.</span> <span class="thought">가능하면 4K 30fps, 지원하지 않으면 1080p 30fps로 설정해 주세요.</span> <span class="thought">필터와 인물 배경 흐림은 꺼 주세요.</span></p>
+<p><strong>위치와 조명</strong> <span class="thought">의자에 앉은 상태에서 거치대 높이를 조절해 렌즈와 눈높이를 맞춰 주세요.</span> <span class="thought">창문이나 조명은 얼굴 앞쪽에서 약간 옆으로 두세요.</span> <span class="thought">안경에 빛이 비치면 조명을 옆으로 조금 더 옮겨 보세요.</span></p>
+<p><strong>초점과 소리</strong> <span class="thought">얼굴에 초점을 맞추고, 가능하면 초점과 노출을 고정하세요.</span> <span class="thought">핀 마이크는 옷깃에 쓸리지 않게 답니다.</span> <span class="thought">마이크가 없다면 문을 닫고 에어컨 소리나 울림이 적은 곳에서 찍어 주세요.</span></p>
+<p><strong>5초 테스트</strong> <span class="thought">손짓을 하며 첫 문장을 말한 뒤 영상을 재생해 보세요.</span> <span class="thought">머리와 팔이 잘리지 않는지, 얼굴이 선명한지, 목소리가 또렷한지 확인합니다.</span> <span class="thought">환자 얼굴과 대화, 이름, 진료 기록이 들어가지 않게 해 주세요.</span></p>
+<p><strong>본 촬영</strong> <span class="thought">앞뒤로 2초씩 여유를 두세요.</span> <span class="thought">한 편이 끝나면 편하게 쉬었다가 카메라는 그대로 두고 다음 편을 찍으시면 됩니다.</span> <span class="thought">화면을 자르거나 자막을 넣지 말고 원본 그대로 보내주세요.</span></p></div>
 </details>
 </div></section>
 <section class="light process" id="how"><div class="wrap pair">
 <div><p class="tag">참여 방법</p><h2>신청부터 완성까지<br>이렇게 진행합니다.</h2><p><strong>촬영은 병원에서 직접 진행해주셔야 합니다.</strong> 휴대폰으로 찍은 원본만 보내주세요.</p></div>
 <ol>
-<li><h3>카톡으로 신청해 주세요.</h3><p>병원명과 함께 신청 메시지를 보내주시면 진료과와 촬영 일정, 영상 공개 범위를 여쭤본 뒤 함께할 병원 세 곳을 정합니다.</p></li>
-<li><h3>촬영 전에 스토리보드를 확인해 주세요.</h3><p>원장님과 방향을 정한 뒤, 네 편의 스토리보드를 카톡으로 보내드립니다. 한 번 세팅한 구도로 네 편을 모두 찍을 수 있도록 카메라 위치와 편마다 하실 말씀을 정리해 드립니다.</p><a class="jump" href="#storyboard">스토리보드 예시 보기 ↑</a></li>
-<li><h3>촬영한 원본을 보내주세요.</h3><p>한 자리에서 촬영한 원본만 보내주세요. 파일을 공유할 수 있는 링크를 카톡으로 주시면 됩니다. 전송이 어려우시면 방법을 안내해 드립니다.</p></li>
-<li><h3>편집본은 공유 드라이브로 전달 드립니다.</h3><p>구글 드라이브로 편집본을 전달드리면 최종 컨펌을 해주세요. 확인이 끝나면 완성입니다!</p></li>
+<li><h3>카톡으로 신청해 주세요.</h3><p><span class="thought"><span class="phrase">병원명과 함께 신청 메시지를 보내주시면</span> <span class="phrase">진료과와 촬영 일정, 영상 공개 범위를 여쭤본 뒤</span> <span class="phrase">함께할 병원 세 곳을 정합니다.</span></span></p></li>
+<li><h3>촬영 전에 스토리보드를 확인해 주세요.</h3><p><span class="thought"><span class="phrase">원장님과 방향을 정한 뒤,</span> <span class="phrase">네 편의 스토리보드를 카톡으로 보내드립니다.</span></span> <span class="thought"><span class="phrase">한 번 세팅한 구도로</span> <span class="phrase">네 편을 모두 찍을 수 있도록</span> <span class="phrase">카메라 위치와 편마다 하실 말씀을</span> <span class="phrase">정리해 드립니다.</span></span></p><a class="jump" href="#storyboard">스토리보드 예시 보기 ↑</a></li>
+<li><h3>촬영한 원본을 보내주세요.</h3><p><span class="thought">한 자리에서 촬영한 원본만 보내주세요.</span> <span class="thought">파일을 공유할 수 있는 링크를 카톡으로 주시면 됩니다.</span> <span class="thought">전송이 어려우시면 방법을 안내해 드립니다.</span></p></li>
+<li><h3>편집본은 공유 드라이브로 전달 드립니다.</h3><p><span class="thought"><span class="phrase">구글 드라이브로 편집본을 전달드리면</span> <span class="phrase">최종 컨펌을 해주세요.</span></span> <span class="thought">확인이 끝나면 완성입니다!</span></p></li>
 </ol></div></section>
 <section class="end wrap" id="contact"><p class="tag">병원 숏폼 4편 무료 제작</p>
 <h2>“00의원 무료 네편 신청합니다.”</h2>
-<p>00의원 자리에 병원명을 넣어 카톡으로 보내주세요.</p>
+<p><span class="thought"><span class="phrase">00의원 자리에 병원명을 넣어</span> <span class="phrase">카톡으로 보내주세요.</span></span></p>
 <a class="cta" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener noreferrer"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C5.9 2 1 5.87 1 10.6c0 3 2 5.68 5.1 7.2L5 21.6q-.14.8.7.42l4.64-2.99q.82.1 1.66.1c6.1 0 11-3.82 11-8.53S18.1 2 12 2Z"/></svg>카톡으로 무료 4편 신청하기<svg class="arrow" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
 <p class="note">제작 사례 공개 동의 필요 <b>·</b> 유료 계약 의무 없음</p>
 </section>
