@@ -21,7 +21,7 @@
   header.addEventListener('focusout', e => {
     if (e.relatedTarget && !header.contains(e.relatedTarget)) menu(false);
   });
-  const viewer = $('#viewer'), video = $('video'), fallback = $('.fallback');
+  const viewer = $('#viewer'), video = $('#viewer video'), fallback = $('.fallback');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   const reels = all('.reel');
   let index = 0, playing = 0, returnTo;
@@ -37,12 +37,67 @@
         img.animate([{opacity:.48,transform:'scale(1.045)'},{opacity:1,transform:'scale(1)'}],{duration:280,easing:'ease-out'});
       }
     }
+    if (motion) teaser(index);
     $('.featured b').textContent = films[index].name;
     $('.current').textContent = number(index);
     $('.track i').style.width = ((index + 1) / films.length * 100) + '%';
     $('#announce').textContent = films[index].name + ', 총 ' + films.length + '편 중 ' + (index + 1) + '번째';
   }
   feature(0,false);
+  const mini = $('.mini');
+  function teaser(i) {
+    mini.classList.remove('on');
+    mini.pause();
+    if (reduced.matches || navigator.connection?.saveData || document.hidden || viewer.open) return;
+    mini.muted = true;
+    mini.src = films[i].poster.replace('.jpg','-mini.mp4');
+    mini.play().catch(()=>mini.classList.remove('on'));
+  }
+  mini.onplaying = () => mini.classList.add('on');
+  mini.onpause = mini.onended = mini.onerror = () => mini.classList.remove('on');
+  if ('IntersectionObserver' in window) {
+    const observe = new IntersectionObserver(entries => {
+      if (!entries[0].isIntersecting) {mini.pause();return;}
+      if (!mini.hasAttribute('src')) teaser(index);
+    },{threshold:0.45});
+    observe.observe($('.front'));
+  }
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)mini.pause()});
+  let pendingPlan = null;
+  const plan = $('#plan'), choices = all('[data-select]');
+  plan.tabIndex = -1;
+  function selectPlan(key, navigate) {
+    const panel = $('#sheet-'+key);
+    if (!panel) return;
+    all('.sheet').forEach(item=>{item.hidden = item !== panel;});
+    choices.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.select === key)));
+    $('#change').textContent = panel.querySelector('.brandline').textContent;
+    if (navigate) {
+      if (location.hash !== '#plan') history.pushState(null,'','#plan');
+      plan.focus({preventScroll:true});
+      plan.scrollIntoView({block:'start'});
+    }
+  }
+  choices.forEach(btn=>btn.onclick=()=>selectPlan(btn.dataset.select,false));
+  all('[data-preview]').forEach(link=>link.onclick=e=>{
+    if(e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return;
+    e.preventDefault();
+    selectPlan(link.dataset.preview,true);
+  });
+  $('#see-plan').onclick = () => {
+    pendingPlan = films[playing].link.dataset.poster;
+    viewer.close();
+  };
+  all('.month').forEach(el=>el.addEventListener('toggle',()=>{
+    el.querySelector('summary span').lastChild.nodeValue = el.open?' 기획안 접기':' 기획안 보기';
+  }));
+  all('.jump').forEach(btn=>btn.addEventListener('click',()=>{
+    const group = btn.closest('.sheet').querySelector('.month');
+    group.open = true;
+    group.querySelector('summary').focus({preventScroll:true});
+    group.scrollIntoView({block:'start'});
+  }));
+
   all('[data-shift]').forEach(b => b.onclick = () => feature(index + Number(b.dataset.shift)));
   function playFilm(i, target, from = 0) {
     playing = wrap(i);
@@ -52,6 +107,7 @@
       viewer.showModal();
       document.documentElement.classList.add('viewing');
     }
+    mini.pause();
     video.pause();
     fallback.hidden = true;
     fallback.href = film.url;
@@ -85,7 +141,8 @@
     video.removeAttribute('poster');
     video.load();
     document.documentElement.classList.remove('viewing');
-    if (returnTo) returnTo.focus({preventScroll:true});
+    if (pendingPlan) {selectPlan(pendingPlan,true);pendingPlan = null;}
+    else if (returnTo) returnTo.focus({preventScroll:true});
     schedule();
   });
   document.addEventListener('visibilitychange', () => { if (document.hidden) video.pause(); });

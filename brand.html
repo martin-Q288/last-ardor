@@ -16,8 +16,8 @@
   <meta property="og:url" content="https://martin-q288.github.io/last-ardor/brand.html">
   <link rel="icon" href="brand-film/mark.svg" type="image/svg+xml">
   <link rel="preload" href="brand-film/lip.jpg" as="image">
-  <link rel="stylesheet" href="brand-film/studio.css">
-  <script src="brand-film/studio.js" defer></script>
+  <link rel="stylesheet" href="brand-film/studio.css?v=4">
+  <script src="brand-film/studio.js?v=4" defer></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="icons">
@@ -30,7 +30,7 @@
 <header class="wrap">
   <a class="logo" href="#top" aria-label="라스트아더 처음으로"><img src="brand-film/mark.svg" width="34" height="34" alt="">LAST ARDOR</a>
   <nav id="menu" aria-label="바로 가기">
-    <a href="#work">제작 영상</a><a href="#plan">기획 예시</a><a href="#how">제작 과정</a><a href="#faq">자주 묻는 질문</a>
+    <a href="#work">제작 영상</a><a href="#plan">월 10편 기획안</a><a href="#how">제작 과정</a><a href="#faq">자주 묻는 질문</a>
   </nav>
   <a class="inquire" href="#contact">제작 문의 <svg class="ne" aria-hidden="true"><use href="#arrow"/></svg></a>
   <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="메뉴 열기"><span></span><span></span></button>
@@ -39,9 +39,9 @@
   <section class="hero" aria-labelledby="headline">
     <div class="wrap split">
       <div class="intro">
-        <p class="kicker"><i></i>BRAND SHORTS STUDIO</p>
-        <h1 id="headline">살까 말까,<br>그때 보는 <em>숏폼.</em></h1>
-        <p class="lead">고객이 사기 전에 꼭 보고 싶은 장면이 있습니다.<br>라스트아더가 그 장면을 기획하고 편집합니다.</p>
+        <p class="kicker"><i></i>BRAND SHORTS <span class="tiny">월 10편부터</span></p>
+        <h1 id="headline">브랜드 숏폼,<br><em>촬영만</em> 해주세요.</h1>
+        <p class="lead">고객이 자주 묻는 말로 대본을 씁니다.<br>촬영 가이드부터 편집까지 라스트아더가 맡습니다.</p>
       </div>
       <div class="showcase" role="region" aria-roledescription="캐러셀" aria-label="추천 제작 영상">
         <div class="fan">
@@ -49,7 +49,7 @@
           <a class="reel back next" data-role="1" href="brand-film/light.mp4" aria-label="아르테미데 영상 재생"><img src="brand-film/light.jpg" alt="" width="540" height="960" draggable="false"></a>
           <a class="reel front" data-role="0" href="brand-film/lip.mp4" aria-label="라네즈 영상 재생">
             <img src="brand-film/lip.jpg" fetchpriority="high" alt="" width="540" height="960" draggable="false">
-            <span class="reel-line"><span class="glass"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="featured"><b>라네즈</b><small>AI 제작 예시</small></span></span>
+            <video class="mini" muted playsinline preload="none" aria-hidden="true" disablepictureinpicture></video><span class="reel-line"><span class="glass"><svg aria-hidden="true"><use href="#play"/></svg></span><span class="featured"><b>라네즈</b><small>AI 제작 예시</small></span></span>
           </a>
           <svg class="sparks" aria-hidden="true" viewBox="0 0 80 72" fill="currentColor"><path d="M9 38 14 4Q18-2 26 3L16 40ZM27 45 60 9Q65 6 71 14L32 50ZM39 59 74 50Q79 51 78 60L40 65Z"/></svg>
         </div>
@@ -61,76 +61,66 @@
         <span class="sr" aria-live="polite" id="announce"></span>
       </div>
       <div class="actions">
-        <a class="cta" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#talk"/></svg>카카오톡으로 상담하기</a>
-        <a href="#work" class="text-link">영상 6편 보기 <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        <a class="cta" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#talk"/></svg>카카오톡 제작 상담</a>
+        <a href="#work" class="text-link">제작 영상 6편 <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </div>
   </section>
   <section class="paper block" id="work" aria-labelledby="films-title">
     <div class="wrap">
       <div class="section-head">
-        <div><p class="kicker"><i></i>PORTFOLIO</p><h2 id="films-title">브랜드별 제작 영상<sup aria-hidden="true">06</sup></h2></div>
-        <p class="note">라스트아더가 AI로 만든 숏폼입니다.<br>브랜드의 의뢰나 협찬 없이 기획한 예시입니다.</p>
+        <div><p class="kicker"><i></i>PORTFOLIO</p><h2 id="films-title">업종별 숏폼<sup aria-hidden="true">06</sup></h2></div>
+        <p class="note">라스트아더가 AI로 제작한 예시입니다.<br>브랜드의 의뢰나 협찬을 받지 않았습니다.</p>
       </div>
       <div class="gallery">
-        <a class="film" href="brand-film/lip.mp4" data-poster="lip" aria-label="라네즈 립 슬리핑 마스크 영상 재생">
+        <article class="case"><a class="film" href="brand-film/lip.mp4" data-poster="lip" aria-label="라네즈 립 슬리핑 마스크 영상 재생">
           <div class="still"><img loading="lazy" src="brand-film/swatch.jpg" alt="작은 스패출러로 떠낸 핑크색 립 마스크" width="480" height="854"><span class="glass"><svg aria-hidden="true"><use href="#play"/></svg></span><time datetime="PT16S">0:16</time></div>
-          <div class="meta"><b>라네즈</b><small>뷰티</small></div><p>립 슬리핑 마스크</p>
-        </a>
-        <a class="film" href="brand-film/light.mp4" data-poster="light" aria-label="아르테미데 네시노 영상 재생">
+          <strong class="hook">입술에 바르면<br>어느 정도 빛날까?</strong><div class="meta"><b>라네즈</b><small>뷰티</small></div><p>립 슬리핑 마스크</p>
+        </a><a class="more" href="#plan" data-preview="lip" aria-label="라네즈 기획안 보기">기획안 보기 <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="case"><a class="film" href="brand-film/light.mp4" data-poster="light" aria-label="아르테미데 네시노 영상 재생">
           <div class="still"><img loading="lazy" src="brand-film/glow.jpg" alt="침대 옆 협탁에 놓인 오렌지 조명" width="480" height="854"><span class="glass"><svg aria-hidden="true"><use href="#play"/></svg></span><time datetime="PT16.125S">0:16</time></div>
-          <div class="meta"><b>아르테미데</b><small>인테리어</small></div><p>네시노 테이블 램프</p>
-        </a>
-        <a class="film" href="brand-film/cookie.mp4" data-poster="cookie" aria-label="오레오 샌드위치 쿠키 영상 재생">
+          <strong class="hook">이 조명 하나로<br>책을 읽을 수 있을까?</strong><div class="meta"><b>아르테미데</b><small>인테리어</small></div><p>네시노 테이블 램프</p>
+        </a><a class="more" href="#plan" data-preview="light" aria-label="아르테미데 기획안 보기">기획안 보기 <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="case"><a class="film" href="brand-film/cookie.mp4" data-poster="cookie" aria-label="오레오 샌드위치 쿠키 영상 재생">
           <div class="still"><img loading="lazy" src="brand-film/cookie.jpg" alt="우유에 오레오 쿠키를 찍는 손" width="540" height="960"><span class="glass"><svg aria-hidden="true"><use href="#play"/></svg></span><time datetime="PT16S">0:16</time></div>
-          <div class="meta"><b>오레오</b><small>식품</small></div><p>샌드위치 쿠키</p>
-        </a>
-        <a class="film" href="brand-film/drip.mp4" data-poster="drip" aria-label="하리오 V60 드리퍼 영상 재생">
+          <strong class="hook">우유에 푹 찍어도<br>바삭할까?</strong><div class="meta"><b>오레오</b><small>식품</small></div><p>샌드위치 쿠키</p>
+        </a><a class="more" href="#plan" data-preview="cookie" aria-label="오레오 기획안 보기">기획안 보기 <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="case"><a class="film" href="brand-film/drip.mp4" data-poster="drip" aria-label="하리오 V60 드리퍼 영상 재생">
           <div class="still"><img loading="lazy" src="brand-film/brew.jpg" alt="빨간 드리퍼로 커피를 내리는 장면" width="480" height="854"><span class="glass"><svg aria-hidden="true"><use href="#play"/></svg></span><time datetime="PT16.67S">0:17</time></div>
-          <div class="meta"><b>하리오</b><small>주방</small></div><p>V60 드리퍼</p>
-        </a>
-        <a class="film" href="brand-film/bib.mp4" data-poster="bib" aria-label="베이비뵨 베이비 빕 영상 재생">
+          <strong class="hook">아이스 커피 한 잔,<br>집에서 내려 볼까?</strong><div class="meta"><b>하리오</b><small>주방</small></div><p>V60 드리퍼</p>
+        </a><a class="more" href="#plan" data-preview="drip" aria-label="하리오 기획안 보기">기획안 보기 <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="case"><a class="film" href="brand-film/bib.mp4" data-poster="bib" aria-label="베이비뵨 베이비 빕 영상 재생">
           <div class="still"><img loading="lazy" src="brand-film/bib.jpg" alt="노란 턱받이를 하고 식사하는 아기" width="540" height="960"><span class="glass"><svg aria-hidden="true"><use href="#play"/></svg></span><time datetime="PT16.875S">0:17</time></div>
-          <div class="meta"><b>베이비뵨</b><small>육아</small></div><p>베이비 빕</p>
-        </a>
-        <a class="film" href="brand-film/tote.mp4" data-poster="tote" aria-label="롱샴 르 플리아쥬 숄더백 영상 재생">
+          <strong class="hook">밥알 낀 턱받이,<br>씻기 편할까?</strong><div class="meta"><b>베이비뵨</b><small>육아</small></div><p>베이비 빕</p>
+        </a><a class="more" href="#plan" data-preview="bib" aria-label="베이비뵨 기획안 보기">기획안 보기 <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
+        <article class="case"><a class="film" href="brand-film/tote.mp4" data-poster="tote" aria-label="롱샴 르 플리아쥬 숄더백 영상 재생">
           <div class="still"><img loading="lazy" src="brand-film/tote.jpg" alt="출근길에 어깨에 멘 검은색 숄더백" width="540" height="960"><span class="glass"><svg aria-hidden="true"><use href="#play"/></svg></span><time datetime="PT16.792S">0:17</time></div>
-          <div class="meta"><b>롱샴</b><small>패션</small></div><p>르 플리아쥬 숄더백</p>
-        </a>
+          <strong class="hook">이거 다 넣고도<br>지퍼가 잠길까요?</strong><div class="meta"><b>롱샴</b><small>패션</small></div><p>르 플리아쥬 숄더백</p>
+        </a><a class="more" href="#plan" data-preview="tote" aria-label="롱샴 기획안 보기">기획안 보기 <svg aria-hidden="true"><use href="#arrow"/></svg></a></article>
       </div>
     </div>
   </section>
-  <section id="plan" class="block" aria-labelledby="story-title">
-    <div class="wrap">
-      <div class="section-head">
-        <div><p class="kicker"><i></i>STORYBOARD &nbsp;/&nbsp; LONGCHAMP</p>
-        <h2 id="story-title">“이거 다 넣고도<br>지퍼가 잠길까요?”</h2></div>
-        <div><p class="note">가방 크기는 숫자만 봐서는 감이 잘 안 오죠.<br>출근할 때 챙기는 짐을 하나씩 넣어 봅니다.</p>
-        <a class="text-link watch" href="brand-film/tote.mp4"><svg aria-hidden="true"><use href="#play"/></svg>롱샴 편 처음부터 보기</a></div>
-      </div>
-      <ol class="strip">
-        <li><a class="shot" href="brand-film/tote.mp4#t=0" aria-label="매일 챙기는 짐 장면부터 재생"><figure><img loading="lazy" src="brand-film/pack.jpg" width="420" height="746" alt="태블릿과 우산, 파우치, 열쇠와 가방"><figcaption>00:00</figcaption></figure></a><h3>매일 챙기는 짐</h3><p>태블릿과 우산, 파우치를 가방 옆에 펼쳐 놓고 시작합니다.</p></li>
-        <li><a class="shot" href="brand-film/tote.mp4#t=2.67" aria-label="위에서 본 가방 안 장면부터 재생"><figure><img loading="lazy" src="brand-film/inside.jpg" width="420" height="746" alt="짐이 전부 들어간 가방 안쪽"><figcaption>00:03</figcaption></figure></a><h3>위에서 본 가방 안</h3><p>짐을 다 넣은 뒤 가방을 활짝 열어 남은 공간을 보여줍니다.</p></li>
-        <li><a class="shot" href="brand-film/tote.mp4#t=7.75" aria-label="끝까지 닫히는 지퍼 장면부터 재생"><figure><img loading="lazy" src="brand-film/zip.jpg" width="420" height="746" alt="지퍼 손잡이를 당기는 손"><figcaption>00:08</figcaption></figure></a><h3>끝까지 닫히는 지퍼</h3><p>지퍼를 당기는 손을 가까이 담고, 잠기는 소리까지 살립니다.</p></li>
-        <li><a class="shot" href="brand-film/tote.mp4#t=10.13" aria-label="어깨에 멨을 때 장면부터 재생"><figure><img loading="lazy" src="brand-film/look.jpg" width="420" height="746" alt="거울 앞에서 가방을 어깨에 멘 모습"><figcaption>00:10</figcaption></figure></a><h3>어깨에 멨을 때</h3><p>거울 앞에서 가방을 메고, 걸을 때 몸에 어떻게 닿는지도 보여줍니다.</p></li>
-      </ol>
-    </div>
-  </section>
+  <section id="plan" class="block" aria-labelledby="story-title"><div class="wrap"><div class="section-head"><div><p class="kicker"><i></i>INSIDE THE EDIT</p><h2 id="story-title">촬영 전에 받는 기획안</h2></div><p class="note">업종을 고르고 사진을 눌러 보세요.<br>해당 장면부터 영상이 재생됩니다.</p></div><div class="picks" role="group" aria-label="업종 선택"><button type="button" data-select="lip" aria-pressed="false" aria-controls="sheet-lip">뷰티</button><button type="button" data-select="light" aria-pressed="false" aria-controls="sheet-light">인테리어</button><button type="button" data-select="cookie" aria-pressed="false" aria-controls="sheet-cookie">식품</button><button type="button" data-select="drip" aria-pressed="false" aria-controls="sheet-drip">주방</button><button type="button" data-select="bib" aria-pressed="false" aria-controls="sheet-bib">육아</button><button type="button" data-select="tote" aria-pressed="true" aria-controls="sheet-tote">패션</button></div><div class="sr" id="change" aria-live="polite"></div><article class="sheet" id="sheet-lip" hidden><div class="brief"><div><span class="brandline">라네즈 &nbsp; / &nbsp; 촬영 가이드 예시</span><h3 class="quote">“입술에 바르면<br>어느 정도 빛날까?”</h3></div><div><p class="note">손등에서 어떻게 펴 발리는지 보여준 뒤 입술에 남는 윤기까지 담습니다.</p><div class="example-actions"><a class="text-link watch" href="brand-film/lip.mp4"><svg aria-hidden="true"><use href="#play"/></svg>영상 보기</a><button class="jump" type="button">월 10편 주제 보기 <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></button></div></div></div><ol class="strip"><li><a class="shot" href="brand-film/lip.mp4#t=0" aria-label="라네즈 바르기 전 장면부터 재생"><figure><img alt="바르기 전" src="brand-film/lip-1.jpg" width="450" height="800" loading="lazy"><figcaption>00:00</figcaption></figure></a><h3>바르기 전</h3><p>창가를 옆에 두고 입술이 보이는 각도에서 얼굴을 잡아 주세요.</p></li><li><a class="shot" href="brand-film/lip.mp4#t=2.96" aria-label="라네즈 한 번에 쓰는 양 장면부터 재생"><figure><img alt="한 번에 쓰는 양" src="brand-film/lip-2.jpg" width="450" height="800" loading="lazy"><figcaption>00:03</figcaption></figure></a><h3>한 번에 쓰는 양</h3><p>스패출러로 덜어낸 양이 보이도록 용기 위에서 잠깐 멈춰 주세요.</p></li><li><a class="shot" href="brand-film/lip.mp4#t=5.29" aria-label="라네즈 손등에 펴 바르기 장면부터 재생"><figure><img alt="손등에 펴 바르기" src="brand-film/lip-3.jpg" width="450" height="800" loading="lazy"><figcaption>00:05</figcaption></figure></a><h3>손등에 펴 바르기</h3><p>질감이 보이도록 손등을 빛 쪽으로 천천히 기울여 주세요.</p></li><li><a class="shot" href="brand-film/lip.mp4#t=9" aria-label="라네즈 입술에 남는 윤기 장면부터 재생"><figure><img alt="입술에 남는 윤기" src="brand-film/lip-4.jpg" width="450" height="800" loading="lazy"><figcaption>00:09</figcaption></figure></a><h3>입술에 남는 윤기</h3><p>색 보정 필터를 끄고 바른 직후의 입술을 가까이 보여주세요.</p></li></ol><details class="month"><summary><span>뷰티 숏폼 <em>월 10편</em> 기획안 보기</span></summary><p>같은 제품으로 한 달을 구성한 예시입니다. 첫 번째 주제만 영상으로 제작했습니다.</p><ol><li><span>01</span>바르고 나면 입술이 얼마나 반짝일까?</li><li><span>02</span>손등에 얇게 한 번 펴 바르면</li><li><span>03</span>한 번에 덜어 쓰는 양은 이 정도</li><li><span>04</span>뚜껑을 열면 어떤 도구가 들어 있을까?</li><li><span>05</span>손가락과 스패출러로 발라 본 차이</li><li><span>06</span>세안 후부터 잠들기 전까지의 루틴</li><li><span>07</span>옆에서 빛을 비춰 본 제형</li><li><span>08</span>작은 여행용 파우치에 넣어 보기</li><li><span>09</span>사용 후 스패출러 닦고 보관하기</li><li><span>10</span>맨입술과 바른 직후를 같은 빛에서 비교하기</li></ol></details></article>
+<article class="sheet" id="sheet-light" hidden><div class="brief"><div><span class="brandline">아르테미데 &nbsp; / &nbsp; 촬영 가이드 예시</span><h3 class="quote">“이 조명 하나로<br>책을 읽을 수 있을까?”</h3></div><div><p class="note">불을 켜기 전부터 책을 펼칠 때까지 담아 빛이 닿는 범위를 보여줍니다.</p><div class="example-actions"><a class="text-link watch" href="brand-film/light.mp4"><svg aria-hidden="true"><use href="#play"/></svg>영상 보기</a><button class="jump" type="button">월 10편 주제 보기 <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></button></div></div></div><ol class="strip"><li><a class="shot" href="brand-film/light.mp4#t=0" aria-label="아르테미데 침대와 조명 장면부터 재생"><figure><img alt="침대와 조명" src="brand-film/light-1.jpg" width="450" height="800" loading="lazy"><figcaption>00:00</figcaption></figure></a><h3>침대와 조명</h3><p>협탁과 침대가 한 화면에 들어올 만큼 뒤로 물러나 주세요.</p></li><li><a class="shot" href="brand-film/light.mp4#t=2.92" aria-label="아르테미데 스위치를 켜는 순간 장면부터 재생"><figure><img alt="스위치를 켜는 순간" src="brand-film/light-2.jpg" width="450" height="800" loading="lazy"><figcaption>00:03</figcaption></figure></a><h3>스위치를 켜는 순간</h3><p>휴대폰 노출을 고정하고 스위치를 누르는 손도 함께 담아 주세요.</p></li><li><a class="shot" href="brand-film/light.mp4#t=9.17" aria-label="아르테미데 천장등을 끈 방 장면부터 재생"><figure><img alt="천장등을 끈 방" src="brand-film/light-3.jpg" width="450" height="800" loading="lazy"><figcaption>00:09</figcaption></figure></a><h3>천장등을 끈 방</h3><p>침대 쪽에서 벽과 이불에 빛이 어디까지 닿는지 보여주세요.</p></li><li><a class="shot" href="brand-film/light.mp4#t=12.54" aria-label="아르테미데 책을 펼친 시선 장면부터 재생"><figure><img alt="책을 펼친 시선" src="brand-film/light-4.jpg" width="450" height="800" loading="lazy"><figcaption>00:13</figcaption></figure></a><h3>책을 펼친 시선</h3><p>침대에 기대어 책을 펼치고 눈높이에서 종이와 조명을 같이 찍어 주세요.</p></li></ol><details class="month"><summary><span>인테리어 숏폼 <em>월 10편</em> 기획안 보기</span></summary><p>같은 제품으로 한 달을 구성한 예시입니다. 첫 번째 주제만 영상으로 제작했습니다.</p><ol><li><span>01</span>잠들기 전 책 한 권을 펼쳐 보면</li><li><span>02</span>협탁 위에 책과 휴대폰도 같이 놓일까?</li><li><span>03</span>낮에 보는 주황색과 밤에 보는 주황색</li><li><span>04</span>흰 벽과 나무 벽에서 달라지는 빛</li><li><span>05</span>누워서 스위치까지 손이 닿을까?</li><li><span>06</span>전선이 보이지 않게 협탁 배치하기</li><li><span>07</span>침대에서 전구가 바로 보일까?</li><li><span>08</span>식탁 한쪽에 두고 저녁을 차리면</li><li><span>09</span>거실등을 끄고 이 조명만 켜보기</li><li><span>10</span>침대 옆과 거실 선반 중 어디에 어울릴까?</li></ol></details></article>
+<article class="sheet" id="sheet-cookie" hidden><div class="brief"><div><span class="brandline">오레오 &nbsp; / &nbsp; 촬영 가이드 예시</span><h3 class="quote">“우유에 푹 찍어도<br>바삭할까?”</h3></div><div><p class="note">쿠키가 갈라지는 소리와 우유에 적신 뒤 한입 베어 무는 소리를 이어 붙입니다.</p><div class="example-actions"><a class="text-link watch" href="brand-film/cookie.mp4"><svg aria-hidden="true"><use href="#play"/></svg>영상 보기</a><button class="jump" type="button">월 10편 주제 보기 <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></button></div></div></div><ol class="strip"><li><a class="shot" href="brand-film/cookie.mp4#t=0" aria-label="오레오 간식 준비 장면부터 재생"><figure><img alt="간식 준비" src="brand-film/cookie-1.jpg" width="450" height="800" loading="lazy"><figcaption>00:00</figcaption></figure></a><h3>간식 준비</h3><p>우유 잔과 접시를 놓고 포장을 여는 손부터 찍어 주세요.</p></li><li><a class="shot" href="brand-film/cookie.mp4#t=2.92" aria-label="오레오 쿠키를 쪼개는 소리 장면부터 재생"><figure><img alt="쿠키를 쪼개는 소리" src="brand-film/cookie-2.jpg" width="450" height="800" loading="lazy"><figcaption>00:03</figcaption></figure></a><h3>쿠키를 쪼개는 소리</h3><p>마이크 가까이에서 쿠키를 반으로 갈라 주세요. 주변은 잠시 조용하게 해주세요.</p></li><li><a class="shot" href="brand-film/cookie.mp4#t=5.42" aria-label="오레오 우유에 적시는 시간 장면부터 재생"><figure><img alt="우유에 적시는 시간" src="brand-film/cookie-3.jpg" width="450" height="800" loading="lazy"><figcaption>00:05</figcaption></figure></a><h3>우유에 적시는 시간</h3><p>잔 옆에 카메라를 고정하고 쿠키가 잠겼다가 나오는 순간까지 찍어 주세요.</p></li><li><a class="shot" href="brand-film/cookie.mp4#t=12.08" aria-label="오레오 첫입의 소리 장면부터 재생"><figure><img alt="첫입의 소리" src="brand-film/cookie-4.jpg" width="450" height="800" loading="lazy"><figcaption>00:12</figcaption></figure></a><h3>첫입의 소리</h3><p>한입 먹는 장면을 찍고 소리가 끊기지 않게 2초 정도 더 녹화해 주세요.</p></li></ol><details class="month"><summary><span>식품 숏폼 <em>월 10편</em> 기획안 보기</span></summary><p>같은 제품으로 한 달을 구성한 예시입니다. 첫 번째 주제만 영상으로 제작했습니다.</p><ol><li><span>01</span>우유에 찍기 전후, 첫입 소리 비교</li><li><span>02</span>크림을 한쪽에 남기고 돌려 여는 법</li><li><span>03</span>우유에 1초와 5초 담갔을 때</li><li><span>04</span>쿠키 한 개가 그대로 들어가는 컵 고르기</li><li><span>05</span>잘게 부숴 아이스크림 위에 얹기</li><li><span>06</span>뜨거운 라테에 곁들인 오후 간식</li><li><span>07</span>바삭한 소리만 담은 15초</li><li><span>08</span>쿠키 조각으로 컵 디저트 층 쌓기</li><li><span>09</span>요거트에 크게 부숴 넣을 때와 잘게 넣을 때</li><li><span>10</span>둘이 나눠 먹는 영화 밤 간식 접시</li></ol></details></article>
+<article class="sheet" id="sheet-drip" hidden><div class="brief"><div><span class="brandline">하리오 &nbsp; / &nbsp; 촬영 가이드 예시</span><h3 class="quote">“아이스 커피 한 잔,<br>집에서 내려 볼까?”</h3></div><div><p class="note">필터를 끼우는 순간부터 얼음 위로 커피가 떨어질 때까지 한 잔의 과정을 보여줍니다.</p><div class="example-actions"><a class="text-link watch" href="brand-film/drip.mp4"><svg aria-hidden="true"><use href="#play"/></svg>영상 보기</a><button class="jump" type="button">월 10편 주제 보기 <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></button></div></div></div><ol class="strip"><li><a class="shot" href="brand-film/drip.mp4#t=0" aria-label="하리오 필터 끼우기 장면부터 재생"><figure><img alt="필터 끼우기" src="brand-film/drip-1.jpg" width="450" height="800" loading="lazy"><figcaption>00:00</figcaption></figure></a><h3>필터 끼우기</h3><p>드리퍼 가장자리가 보이게 휴대폰을 살짝 높이고 필터를 끼워 주세요.</p></li><li><a class="shot" href="brand-film/drip.mp4#t=2.83" aria-label="하리오 원두 담기 장면부터 재생"><figure><img alt="원두 담기" src="brand-film/drip-2.jpg" width="450" height="800" loading="lazy"><figcaption>00:03</figcaption></figure></a><h3>원두 담기</h3><p>밝은 필터를 배경으로 스푼에서 원두가 떨어지는 모습을 잡아 주세요.</p></li><li><a class="shot" href="brand-film/drip.mp4#t=5" aria-label="하리오 물줄기 따라가기 장면부터 재생"><figure><img alt="물줄기 따라가기" src="brand-film/drip-3.jpg" width="450" height="800" loading="lazy"><figcaption>00:05</figcaption></figure></a><h3>물줄기 따라가기</h3><p>드리퍼 위쪽에서 물줄기와 원두가 부푸는 모습이 함께 보이게 찍어 주세요.</p></li><li><a class="shot" href="brand-film/drip.mp4#t=11.92" aria-label="하리오 얼음 위로 따르기 장면부터 재생"><figure><img alt="얼음 위로 따르기" src="brand-film/drip-4.jpg" width="450" height="800" loading="lazy"><figcaption>00:12</figcaption></figure></a><h3>얼음 위로 따르기</h3><p>유리잔 높이에 렌즈를 맞춰 얼음 사이로 커피가 번지는 순간을 담아 주세요.</p></li></ol><details class="month"><summary><span>주방 숏폼 <em>월 10편</em> 기획안 보기</span></summary><p>같은 제품으로 한 달을 구성한 예시입니다. 첫 번째 주제만 영상으로 제작했습니다.</p><ol><li><span>01</span>필터부터 아이스 한 잔이 되기까지</li><li><span>02</span>작은 주방 한 칸에 도구를 다 펼쳐 보면</li><li><span>03</span>원두 굵기를 가까이서 비교하기</li><li><span>04</span>종이 필터 접는 선과 끼우는 방향</li><li><span>05</span>원두에 첫 물이 닿을 때 생기는 변화</li><li><span>06</span>물 붓는 손을 위와 옆에서 번갈아 보기</li><li><span>07</span>유리 서버 안으로 떨어지는 한 방울</li><li><span>08</span>따뜻한 한 잔과 아이스 한 잔 준비하기</li><li><span>09</span>커피를 내린 뒤 필터를 빼는 순간</li><li><span>10</span>아침에 쓰고 씻어 말릴 때까지</li></ol></details></article>
+<article class="sheet" id="sheet-bib" hidden><div class="brief"><div><span class="brandline">베이비뵨 &nbsp; / &nbsp; 촬영 가이드 예시</span><h3 class="quote">“밥알 낀 턱받이,<br>씻기 편할까?”</h3></div><div><p class="note">아이가 먹을 때부터 식사 후 씻을 때까지, 부모가 직접 겪는 두 순간을 붙입니다.</p><div class="example-actions"><a class="text-link watch" href="brand-film/bib.mp4"><svg aria-hidden="true"><use href="#play"/></svg>영상 보기</a><button class="jump" type="button">월 10편 주제 보기 <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></button></div></div></div><ol class="strip"><li><a class="shot" href="brand-film/bib.mp4#t=0" aria-label="베이비뵨 한 숟갈 먹을 때 장면부터 재생"><figure><img alt="한 숟갈 먹을 때" src="brand-film/bib-1.jpg" width="450" height="800" loading="lazy"><figcaption>00:00</figcaption></figure></a><h3>한 숟갈 먹을 때</h3><p>턱받이 아래쪽 주머니까지 화면에 들어오도록 식탁 높이에 휴대폰을 고정해 주세요.</p></li><li><a class="shot" href="brand-film/bib.mp4#t=3" aria-label="베이비뵨 아래로 내려다볼 때 장면부터 재생"><figure><img alt="아래로 내려다볼 때" src="brand-film/bib-2.jpg" width="450" height="800" loading="lazy"><figcaption>00:03</figcaption></figure></a><h3>아래로 내려다볼 때</h3><p>아이가 자연스럽게 고개를 숙일 때 주머니 안쪽이 보이게 담아 주세요.</p></li><li><a class="shot" href="brand-film/bib.mp4#t=5.96" aria-label="베이비뵨 식사가 끝나면 장면부터 재생"><figure><img alt="식사가 끝나면" src="brand-film/bib-3.jpg" width="450" height="800" loading="lazy"><figcaption>00:06</figcaption></figure></a><h3>식사가 끝나면</h3><p>턱받이를 벗긴 뒤 어느 부분에 음식물이 남았는지 주머니 안을 보여주세요.</p></li><li><a class="shot" href="brand-film/bib.mp4#t=9.63" aria-label="베이비뵨 물로 헹구기 장면부터 재생"><figure><img alt="물로 헹구기" src="brand-film/bib-4.jpg" width="450" height="800" loading="lazy"><figcaption>00:10</figcaption></figure></a><h3>물로 헹구기</h3><p>싱크대에서 주머니 구석까지 물이 흐르는 과정을 끊지 말고 찍어 주세요.</p></li></ol><details class="month"><summary><span>육아 숏폼 <em>월 10편</em> 기획안 보기</span></summary><p>같은 제품으로 한 달을 구성한 예시입니다. 첫 번째 주제만 영상으로 제작했습니다.</p><ol><li><span>01</span>밥 한 끼 뒤에 남은 음식물과 세척 과정</li><li><span>02</span>아이 의자와 턱받이 사이의 공간</li><li><span>03</span>목 뒤 잠금 부분을 가까이서 보면</li><li><span>04</span>주머니에 밥알이 떨어지는 순간</li><li><span>05</span>국물이 묻은 턱받이를 옮길 때</li><li><span>06</span>과일 간식과 한 끼 식사 뒤 비교</li><li><span>07</span>식탁을 치우면서 함께 씻는 순서</li><li><span>08</span>주머니 모서리에 물을 흘려 보면</li><li><span>09</span>설거지 후 어디에 걸어 말릴까?</li><li><span>10</span>외식 준비 가방에 넣어 보기</li></ol></details></article>
+<article class="sheet" id="sheet-tote" ><div class="brief"><div><span class="brandline">롱샴 &nbsp; / &nbsp; 촬영 가이드 예시</span><h3 class="quote">“이거 다 넣고도<br>지퍼가 잠길까요?”</h3></div><div><p class="note">크기만 봐서는 감이 안 오죠. 평소 출근할 때 챙기는 짐을 하나씩 넣어 봅니다.</p><div class="example-actions"><a class="text-link watch" href="brand-film/tote.mp4"><svg aria-hidden="true"><use href="#play"/></svg>영상 보기</a><button class="jump" type="button">월 10편 주제 보기 <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></button></div></div></div><ol class="strip"><li><a class="shot" href="brand-film/tote.mp4#t=0" aria-label="롱샴 매일 챙기는 짐 장면부터 재생"><figure><img alt="매일 챙기는 짐" src="brand-film/pack.jpg" width="450" height="800" loading="lazy"><figcaption>00:00</figcaption></figure></a><h3>매일 챙기는 짐</h3><p>침대 위에 태블릿, 우산, 파우치를 나란히 놓고 가방과 함께 찍어 주세요.</p></li><li><a class="shot" href="brand-film/tote.mp4#t=2.67" aria-label="롱샴 위에서 본 가방 안 장면부터 재생"><figure><img alt="위에서 본 가방 안" src="brand-film/inside.jpg" width="450" height="800" loading="lazy"><figcaption>00:03</figcaption></figure></a><h3>위에서 본 가방 안</h3><p>짐을 다 넣고 입구를 벌려 주세요. 위에서 남은 공간이 보이게 찍습니다.</p></li><li><a class="shot" href="brand-film/tote.mp4#t=7.75" aria-label="롱샴 끝까지 닫히는 지퍼 장면부터 재생"><figure><img alt="끝까지 닫히는 지퍼" src="brand-film/zip.jpg" width="450" height="800" loading="lazy"><figcaption>00:08</figcaption></figure></a><h3>끝까지 닫히는 지퍼</h3><p>손잡이 가까이에서 지퍼를 닫아 주세요. 잠기는 소리까지 녹음합니다.</p></li><li><a class="shot" href="brand-film/tote.mp4#t=10.13" aria-label="롱샴 어깨에 멨을 때 장면부터 재생"><figure><img alt="어깨에 멨을 때" src="brand-film/look.jpg" width="450" height="800" loading="lazy"><figcaption>00:10</figcaption></figure></a><h3>어깨에 멨을 때</h3><p>거울 앞에서 가방을 멘 뒤 옆으로 돌아 가방이 몸에 닿는 위치를 보여주세요.</p></li></ol><details class="month"><summary><span>패션 숏폼 <em>월 10편</em> 기획안 보기</span></summary><p>같은 제품으로 한 달을 구성한 예시입니다. 첫 번째 주제만 영상으로 제작했습니다.</p><ol><li><span>01</span>태블릿과 우산을 넣어도 지퍼가 잠길까?</li><li><span>02</span>두꺼운 코트 위로 어깨에 메면</li><li><span>03</span>지하철 개찰구 앞에서 카드 찾기</li><li><span>04</span>가방을 열었을 때 안주머니 위치</li><li><span>05</span>긴 물병을 세워 넣어 보기</li><li><span>06</span>짐이 없을 때와 꽉 찼을 때의 옆모습</li><li><span>07</span>카페 의자에 걸면 바닥에 닿을까?</li><li><span>08</span>한 손에 커피를 들고 열쇠 꺼내기</li><li><span>09</span>여행 가방 안에 접어 넣는 순서</li><li><span>10</span>출근할 때와 주말에 넣는 짐 비교</li></ol></details></article></div></section>
   <section class="block paper" id="how" aria-labelledby="how-title">
     <div class="wrap process">
       <div>
         <p class="kicker"><i></i>PROCESS</p>
-        <h2 id="how-title">제품 링크부터<br>숏폼 납품까지.</h2>
-        <div class="profile">
+        <h2 id="how-title">매달 이렇게<br>함께 만듭니다.</h2>
+        <dl class="scope"><div><dt>라스트아더</dt><dd>기획 · 대본 · 촬영 가이드 · 편집</dd></div><div><dt>브랜드</dt><dd>자료 제공 · 직접 촬영 · 검수 · 게시</dd></div></dl><div class="profile">
           <img src="brand-film/director.webp" alt="라스트아더 대표" loading="lazy" width="186" height="232">
           <div><strong>라스트아더 대표</strong><p>구독자 8.5만 명의 유튜브 채널을 운영합니다. 법무법인 마케팅 총괄로 일하며 변호사 숏폼도 직접 기획하고 편집해 왔습니다.</p></div>
         </div>
       </div>
       <ol class="steps">
-        <li><h3>제품과 고객을 파악합니다</h3><p>제품 링크와 자주 받는 문의를 보내주세요. 고객이 구매를 망설이는 이유를 짚어 보고 한 달에 만들 숏폼 10편의 주제를 정합니다.</p></li>
-        <li><h3>대본과 촬영 가이드를 드립니다</h3><p>휴대폰을 어디에 두고, 어떤 순서로 제품을 보여줄지 장면별로 정리한 스토리보드를 보내드립니다.</p></li>
+        <li><h3>제품 링크를 보내주세요</h3><p>리뷰와 문의에서 고객이 망설이는 지점을 찾습니다. 이번 달에 알리고 싶은 제품과 판매 일정을 듣고 10편의 주제를 함께 정합니다.</p></li>
+        <li><h3>대본과 촬영 가이드를 드립니다</h3><p>첫 장면과 대사, 휴대폰 위치, 손동작까지 스토리보드에 담습니다. 같은 장소에서 찍을 장면은 한 번에 촬영하도록 묶어드립니다.</p></li>
         <li><h3>촬영은 브랜드에서 직접 해주세요</h3><p>가이드에 맞춰 휴대폰으로 찍은 원본을 보내주세요. 이미 촬영해 둔 영상이 있다면 먼저 살펴보고 필요한 장면만 요청드립니다.</p></li>
-        <li><h3>편집본을 확인하고 완성합니다</h3><p>구글 드라이브로 편집본을 보내드립니다. 제품 정보와 표현을 확인해 주시면 의견을 반영해 세로형 MP4 파일로 납품합니다.</p></li>
+        <li><h3>편집본을 확인하고 완성합니다</h3><p>구글 드라이브로 편집본을 공유합니다. 제품 정보와 표현을 검토해 주시면 합의한 수정 사항을 반영해 9:16 세로형 MP4로 납품합니다.</p></li>
       </ol>
     </div>
   </section>
@@ -139,17 +129,19 @@
       <div><p class="kicker"><i></i>FAQ</p><h2 id="faq-title">자주 묻는 질문</h2></div>
       <div class="questions">
         <details><summary>몇 편부터 의뢰할 수 있나요?</summary><p>정기 제작은 월 10편부터 진행합니다. 제품 출시일과 촬영 가능한 날짜에 맞춰 납품 일정을 함께 정합니다.</p></details>
+        <details><summary>납기와 수정 횟수는 어떻게 정하나요?</summary><p>원본을 보내실 날짜와 출시일을 기준으로 편집본 전달일, 최종 납품일을 정합니다. 기본 수정 횟수와 추가 비용이 발생하는 범위는 계약 전에 견적서에서 확인하실 수 있습니다.</p></details>
+        <details><summary>실제 의뢰 영상도 모두 AI로 만드나요?</summary><p>위 여섯 편은 AI로 연출한 예시입니다. 의뢰하실 때는 제품의 실제 모습과 사용법을 보여줄 원본부터 확인합니다. AI를 활용할 장면은 제작 전에 협의합니다.</p></details>
         <details><summary>제품 사진만 있어도 되나요?</summary><p>상세페이지와 보유하신 사진부터 보내주세요. AI로 연출할 장면과 제품의 색상, 크기, 사용법을 정확히 보여주기 위해 직접 찍어야 할 장면을 구분해 안내드립니다.</p></details>
-        <details><summary>직접 출연하거나 촬영해야 하나요?</summary><p>얼굴을 공개하기 어려우시면 손과 제품만으로 기획할 수 있습니다. 실사 촬영이 필요할 때는 브랜드에서 직접 촬영해 주셔야 합니다. 방문 촬영은 제공하지 않습니다.</p></details>
+        <details><summary>얼굴을 꼭 보여줘야 하나요?</summary><p>얼굴을 공개하기 어려우시면 손과 제품만으로 기획할 수 있습니다. 실사 촬영이 필요할 때는 브랜드에서 직접 촬영해 주셔야 합니다. 방문 촬영은 제공하지 않습니다.</p></details>
         <details><summary>완성된 영상을 광고에 쓸 수 있나요?</summary><p>유료 광고에 사용하실 예정이라면 상담 때 알려주세요. 음원과 출연자 등의 사용 범위를 확인해 견적에 반영합니다. 게시와 광고 집행은 브랜드에서 진행합니다.</p></details>
       </div>
     </div>
   </section>
   <section id="contact">
     <div class="wrap">
-      <div><p class="kicker"><i></i>CONTACT</p><h2>제품 링크 하나만<br class="mobile"> 보내주세요.</h2>
-        <p>카카오톡으로 제품 링크를 보내주시면<br class="mobile"> 어떤 장면부터 담으면 좋을지 함께 이야기해요.</p></div>
-      <a class="cta" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#talk"/></svg>카카오톡으로 상담하기<svg class="ne" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <div><p class="kicker"><i></i>CONTACT</p><h2>우리 제품은<br>어떤 장면부터 찍을까요?</h2>
+        <p>카카오톡에 제품 링크 하나만 남겨주세요.<br>보유하신 자료로 어디까지 만들 수 있을지 안내해 드립니다.</p></div>
+      <a class="cta" href="https://open.kakao.com/o/sovdTP2i" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#talk"/></svg>제품 링크로 상담하기<svg class="ne" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </section>
 </main>
@@ -163,7 +155,7 @@
     <div class="frame"><video playsinline controls preload="none" aria-labelledby="film-name"></video>
       <a class="fallback" hidden>영상 파일 직접 열기 ↗</a>
     </div>
-    <div class="player-foot"><button type="button" data-go="-1" aria-label="이전 영상"><svg class="reverse" aria-hidden="true"><use href="#arrow"/></svg>이전</button><span id="position"></span><button type="button" data-go="1" aria-label="다음 영상">다음<svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
+    <div class="player-foot"><button type="button" data-go="-1" aria-label="이전 영상"><svg class="reverse" aria-hidden="true"><use href="#arrow"/></svg>이전</button><button type="button" id="see-plan">기획안 보기</button><span id="position" class="sr"></span><button type="button" data-go="1" aria-label="다음 영상">다음<svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
   </div>
 </dialog>
 </body>
