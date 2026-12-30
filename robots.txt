@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://martin-q288.github.io/last-ardor/sitemap.xml
